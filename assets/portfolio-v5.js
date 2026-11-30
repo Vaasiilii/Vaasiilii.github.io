@@ -244,10 +244,12 @@ function mediaOf(x){
    const sheet=drawingPreviews([{url:v.pdf,label:'Technical drawing'}]);
    return '<article class="case-variant'+(v.chosen?' is-selected':'')+'"><header><span>'+E(v.name)+'</span>'+(v.chosen?'<span class="case-selected">Selected</span>':'')+'</header><h5>'+E(v.heading)+'</h5><div class="case-variant-media"><div class="case-variant-scheme">'+plan+'<span class="case-media-caption">Pedestrian-flow diagram</span></div><div class="case-variant-sheet">'+sheet+'</div></div><div class="case-variant-summary"><div class="case-variant-quantity"><strong>'+E(v.volume)+' <small>m³</small></strong><span>Reported total quantity</span></div><p>'+E(v.description)+'</p></div></article>';
   }).join('');
+  const contextItems=x.gallery||[];
+  const contextWall='<div class="case-context-column">'+imageCards(contextItems.filter((item,index)=>index===0||index===2),'visual','Site photographs and pedestrian plan')+'</div><div class="case-context-column">'+imageCards(contextItems.filter((item,index)=>index===1),'visual','Aerial site view')+drawing(c.topography)+'</div>';
   const nav=[['context','Site & demand'],['alternatives','Alternatives'],['structure','Structure'],['analysis','FE analysis'],['results','Results'],['construction','Construction'],['documents','Documents']].map(([key,label])=>'<a href="#'+E(base+'-'+key)+'">'+E(label)+'</a>').join('');
   const stages=(c.construction_steps||[]).map(t=>'<li>'+E(t)+'</li>').join('');
   return '<div class="project-media-groups case-study"><div class="case-metrics">'+kpis+'</div><nav class="case-nav" aria-label="Case study sections">'+nav+'</nav>'+
-   panel('context','01 / Site & pedestrian demand',note(c.context_note)+'<div class="case-context">'+visualisations+drawing(c.topography)+'</div>',true)+
+   panel('context','01 / Site & pedestrian demand',note(c.context_note)+'<div class="case-context">'+contextWall+'</div>',true)+
    panel('alternatives','02 / Design alternatives','<div class="case-variants">'+variants+'</div>'+note(c.comparison_note),true)+
    panel('structure','03 / Selected structural solution',drawing(c.structure),true)+
    panel('analysis','04 / Finite-element model & load cases',softwareNote+note(c.model_note)+'<div class="case-model">'+imageCards(c.model,'technical','Finite-element model')+'</div><h5 class="case-subhead">Design load combinations / ULS</h5>'+imageCards(c.design_loads,'technical','Design load combinations')+'<h5 class="case-subhead">Characteristic load combinations / SLS</h5>'+imageCards(c.characteristic_loads,'technical','Characteristic load combinations'))+
