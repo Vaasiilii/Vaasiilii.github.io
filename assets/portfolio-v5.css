@@ -1375,3 +1375,32 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
  .project-drawing-preview-card,
  .case-variant .case-plan{transition:none}
 }
+
+
+/* Remove artificial white panels from engineering drawings and calculation images. */
+.evidence-image.is-technical img,
+.evidence-image-frame img,
+.case-drawing .evidence-image img,
+.case-context .evidence-image img,
+.case-variant .case-plan img,
+.project-drawing-preview-frame canvas{
+ background:transparent!important;
+ border:0!important;
+ padding:0!important;
+ mix-blend-mode:multiply;
+}
+.evidence-image-frame,
+.project-drawing-preview-frame,
+.case-drawing,
+.case-variant .case-plan{
+ background:transparent!important;
+}
+.case-drawing .evidence-image img{
+ box-shadow:none;
+}
+.project-drawing-preview-frame{
+ border:0!important;
+}
+.project-drawing-preview-frame canvas{
+ box-shadow:none;
+}
