@@ -2,68 +2,191 @@
   {
     "name": "AutoCAD",
     "category": "CAD",
-    "description": "Structural drawings and engineering documentation",
-    "methods": "2D drafting, detailing and coordinated drawing packages",
-    "gallery": [],
+    "description": "2D structural drafting and engineering documentation",
+    "methods": "Drawing layouts, detailing and coordinated industrial-gallery documentation",
+    "gallery": [
+      {
+        "url": "media/images/autocad-fish-processing-gallery-sheet-03.webp",
+        "caption": "Industrial pedestrian gallery — working drawing",
+        "project_slug": "fish-processing-facility-internal-gallery"
+      }
+    ],
     "documents": [],
-    "show_media": false,
+    "show_media": true,
+    "visible": true
+  },
+  {
+    "name": "Revit",
+    "category": "BIM",
+    "description": "Building information modelling for infrastructure and structural assemblies",
+    "methods": "Road-culvert modelling, embankment coordination, plans, sections and component details",
+    "gallery": [
+      {
+        "url": "media/images/road-culvert-revit-model.webp",
+        "caption": "Circular road culvert — Revit model",
+        "project_slug": "road-culvert-revit-bim"
+      },
+      {
+        "url": "media/images/road-culvert-revit-embankment.webp",
+        "caption": "Culvert and road embankment — Revit model",
+        "project_slug": "road-culvert-revit-bim"
+      }
+    ],
+    "documents": [],
+    "show_media": true,
     "visible": true
   },
   {
     "name": "Tekla Structures",
     "category": "BIM / STRUCTURES",
     "description": "Steel structural modelling and detailing",
-    "methods": "Steel elements, assemblies and model-based documentation; selected academic staircase project may be added",
-    "gallery": [],
+    "methods": "Steel elements, assemblies, model-based drawings and GOST (Russia) reports",
+    "gallery": [
+      {
+        "url": "media/images/tekla-ladder-visualization-01.webp",
+        "caption": "Steel staircase — model perspective 1",
+        "project_slug": "steel-staircase-tekla-bim"
+      },
+      {
+        "url": "media/images/tekla-ladder-visualization-02.webp",
+        "caption": "Steel staircase — model perspective 2",
+        "project_slug": "steel-staircase-tekla-bim"
+      }
+    ],
     "documents": [],
-    "show_media": false,
-    "visible": true
-  },
-  {
-    "name": "Revit",
-    "category": "BIM",
-    "description": "Building information modelling",
-    "methods": "Three-dimensional modelling and coordination; further portfolio examples can be attached",
-    "gallery": [],
-    "documents": [],
-    "show_media": false,
+    "show_media": true,
     "visible": true
   },
   {
     "name": "SOFiSTiK",
     "category": "STRUCTURAL ANALYSIS",
     "description": "Structural calculations and finite-element modelling",
-    "methods": "Structural analysis for bridge and building engineering; steelwork and bridge models",
-    "gallery": [],
+    "methods": "Beam and shell models, force and displacement diagrams for bridge and industrial structures",
+    "gallery": [
+      {
+        "url": "media/images/fish-processing-gallery-sofistik-model.webp",
+        "caption": "Industrial pedestrian gallery — finite-element model",
+        "project_slug": "fish-processing-facility-internal-gallery"
+      },
+      {
+        "url": "media/images/orto-calculation-fe-model.webp",
+        "caption": "Orthotropic-deck bridge — shell-element model",
+        "project_slug": "orthotropic-deck-bridge-superstructure"
+      },
+      {
+        "url": "media/images/bridge-support-deformed-model.webp",
+        "caption": "Bridge intermediate support — deformed model",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      }
+    ],
     "documents": [],
-    "show_media": false,
+    "show_media": true,
     "visible": true
   },
   {
-    "name": "SCAD Office / LIRA-SAPR",
+    "name": "SCAD Office",
     "category": "STRUCTURAL ANALYSIS",
-    "description": "Structural design and verification models",
-    "methods": "Force and displacement checks, design verification, industrial and civil structures",
-    "gallery": [],
+    "description": "Finite-element analysis of steel structures",
+    "methods": "Steel-frame analysis, deformed shapes, axial forces, bending moments and shear forces",
+    "gallery": [
+      {
+        "url": "media/images/container-tipper-hangar-deformed-model.webp",
+        "caption": "Container tipper hangar — deformed steel frame",
+        "project_slug": "container-tipper-hangar"
+      },
+      {
+        "url": "media/images/container-tipper-hangar-bending-moment-my.webp",
+        "caption": "Container tipper hangar — bending-moment diagram My",
+        "project_slug": "container-tipper-hangar"
+      },
+      {
+        "url": "media/images/container-tipper-hangar-axial-force-n.webp",
+        "caption": "Container tipper hangar — axial-force diagram N",
+        "project_slug": "container-tipper-hangar"
+      }
+    ],
     "documents": [],
-    "show_media": false,
+    "show_media": true,
+    "visible": true
+  },
+  {
+    "name": "LIRA-SAPR 2021",
+    "category": "STRUCTURAL ANALYSIS",
+    "description": "Structural assessment of existing reinforced-concrete elements",
+    "methods": "Beam and slab analysis, internal-force diagrams and strength verification",
+    "gallery": [
+      {
+        "url": "media/images/floor-assessment-beam-internal-forces.webp",
+        "caption": "Existing floor — beam internal-force diagrams",
+        "project_slug": "industrial-floor-assessment"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-bending-mx.webp",
+        "caption": "Existing floor — slab bending moment Mx",
+        "project_slug": "industrial-floor-assessment"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-shear-qx.webp",
+        "caption": "Existing floor — slab shear-force diagram Qx",
+        "project_slug": "industrial-floor-assessment"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-shear-qy.webp",
+        "caption": "Existing floor — slab shear-force diagram Qy",
+        "project_slug": "industrial-floor-assessment"
+      }
+    ],
+    "documents": [],
+    "show_media": true,
     "visible": true
   },
   {
     "name": "PLAXIS 2D",
     "category": "GEOTECHNICS",
-    "description": "Introductory geotechnical finite-element analysis",
-    "methods": "Staged excavation analysis, ground response and pore pressure; academic excavation study",
-    "gallery": [],
+    "description": "Geotechnical finite-element analysis",
+    "methods": "Staged excavation analysis, soil–structure interaction and ground-response assessment",
+    "gallery": [
+      {
+        "url": "media/images/plaxis-slide-6.webp",
+        "caption": "Excavation — staged finite-element model",
+        "project_slug": "excavation-plaxis-geotechnical-model"
+      },
+      {
+        "url": "media/images/plaxis-slide-11.webp",
+        "caption": "Excavation — finite-element response results",
+        "project_slug": "excavation-plaxis-geotechnical-model"
+      }
+    ],
     "documents": [],
-    "show_media": false,
+    "show_media": true,
+    "visible": true
+  },
+  {
+    "name": "PARIS",
+    "category": "STRUCTURAL ANALYSIS",
+    "description": "Finite-element analysis for bridge structures",
+    "methods": "Bridge-superstructure and support-foundation modelling",
+    "gallery": [
+      {
+        "url": "media/images/alarchin-visual-1.webp",
+        "caption": "Alarchin Bridge — rehabilitation visualisation",
+        "project_slug": "alarchin-bridge-rehabilitation"
+      },
+      {
+        "url": "media/images/alarchin-calculation-1.webp",
+        "caption": "Alarchin Bridge — finite-element model",
+        "project_slug": "alarchin-bridge-rehabilitation"
+      }
+    ],
+    "documents": [],
+    "show_media": true,
     "visible": true
   },
   {
     "name": "Independent modelling",
     "category": "EXPERIMENTS",
     "description": "Small personal 3D-modelling and design prototypes",
-    "methods": "Reserved for personal models and practical experiments, including small household objects; evidence to be added",
+    "methods": "Independent modelling experiments and practical prototypes",
     "gallery": [],
     "documents": [],
     "show_media": false,
