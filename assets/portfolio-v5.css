@@ -1592,3 +1592,93 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 .software-drawing-heading{margin:0 0 14px;font-size:11px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 .software-drawing-grid{max-width:1120px;margin:0}
 .software-drawing-preview-card{width:100%}
+
+
+/* Classic portfolio refinement — unified navigation, reading rhythm and evidence. */
+#research .topic-list{margin:8px 0 0;border-top:1px solid var(--line)}
+#research .topic{grid-template-columns:104px minmax(0,1fr);gap:14px;padding:20px 0;align-items:start}
+#research .topic-index{font-size:14px;line-height:1.5;padding-top:1px;font-variant-numeric:tabular-nums}
+#research .topic h3{font-size:20px;line-height:1.35;letter-spacing:-.025em;font-weight:530}
+#research .topic p{font-size:15px;line-height:1.55;margin-top:5px;max-width:850px}
+#projects .project-entry>summary{grid-template-columns:104px minmax(0,1fr) 98px 20px;gap:14px}
+#projects .project-entry .project-index{font-variant-numeric:tabular-nums}
+#projects .project-expanded{padding-left:118px}
+#research .topic[id],#research-areas,#publications,#conference-abstracts,.education-entry[id],.software-entry[id],.additional-card[id]{scroll-margin-top:calc(var(--head,80px) + 24px)}
+.section-menu{position:relative;display:flex;align-items:center;gap:3px;min-width:0}
+.section-menu>a{flex:1;min-width:0}
+.section-menu-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:23px;height:27px;border:0;background:transparent;color:var(--muted);font-size:17px;line-height:1;cursor:pointer;border-radius:4px;padding:0}
+.section-menu-toggle:hover,.section-menu-toggle:focus-visible,.section-menu-toggle[aria-expanded="true"]{background:#e8eef0;color:var(--accent)}
+.section-menu-panel{position:absolute;z-index:110;top:calc(100% + 8px);left:0;display:flex;flex-direction:column;min-width:235px;width:max-content;max-width:min(340px,85vw);max-height:min(64vh,520px);overflow:auto;overscroll-behavior:contain;padding:7px;background:var(--paper,#fafaf8);border:1px solid var(--line);border-radius:7px;box-shadow:0 14px 32px rgba(20,35,43,.12)}
+.section-menu-panel[hidden]{display:none!important}
+.section-menu-panel>a{display:block!important;min-height:0!important;padding:10px 9px!important;border:0!important;border-radius:4px;font-size:13px!important;font-weight:480!important;line-height:1.42!important;white-space:normal!important;text-align:left;color:var(--secondary);text-decoration:none}
+.section-menu-panel>a:hover,.section-menu-panel>a:focus-visible{background:#eaf0f1;color:var(--accent)}
+.side-index-links .section-menu{width:100%;flex-wrap:wrap}
+.side-index-links .section-menu>a{min-width:0}
+.side-index-links .section-menu-toggle{width:24px}
+.side-index-links .section-menu-panel{position:static;flex-basis:100%;width:100%;min-width:0;max-width:none;max-height:230px;padding:2px 0 5px 15px;border:0;border-left:1px solid var(--line);border-radius:0;box-shadow:none;background:transparent}
+.side-index-links .section-menu-panel>a{font-size:12px!important;padding:7px 4px!important}
+.side-index-links .section-menu-panel>a+a{border-top:1px solid var(--line)!important}
+@media(min-width:1550px){.side-index-links .section-menu-panel{position:absolute;left:auto;right:calc(100% + 9px);top:0;min-width:245px;width:290px;max-height:55vh;background:var(--paper,#fafaf8);border:1px solid var(--line);border-radius:7px;box-shadow:0 12px 25px rgba(20,35,43,.10);padding:7px}}
+@media(max-width:1020px){
+ .site-header .nav .section-menu{width:100%;flex-wrap:wrap}
+ .site-header .nav .section-menu>a{flex:1}
+ .site-header .nav .section-menu-toggle{width:36px;height:36px}
+ .site-header .nav .section-menu-panel{position:static;flex-basis:100%;width:100%;min-width:0;max-width:none;max-height:270px;box-shadow:none;margin-bottom:8px}
+}
+@media(max-width:780px){
+ #research .topic{grid-template-columns:45px minmax(0,1fr);gap:11px;padding:17px 0}
+ #research .topic h3{font-size:18px}
+ #research .topic p{font-size:14px}
+ #projects .project-entry>summary{grid-template-columns:45px minmax(0,1fr) 19px;gap:4px 11px}
+ #projects .project-expanded{padding-left:56px}
+}
+@media(max-width:390px){
+ #research .topic{grid-template-columns:40px minmax(0,1fr);gap:9px}
+ #projects .project-entry>summary{grid-template-columns:40px minmax(0,1fr) 18px;gap:4px 9px}
+ #projects .project-expanded{padding-left:49px}
+}
+/* Keep each alternative legible as its own paired elevation / section. */
+.ortho-variant-pair{padding:14px 0 20px}
+.ortho-variant-pair+.ortho-variant-pair{border-top:1px solid var(--line);padding-top:24px}
+.ortho-variant-pair h5,.analysis-model-feature h5,.analysis-model-heading{font-size:12px;font-weight:620;letter-spacing:.055em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.analysis-model-feature{max-width:850px;margin:8px auto 28px}
+.analysis-model-feature .evidence-gallery:not(.evidence-carousel-track){display:grid;grid-template-columns:minmax(0,1fr)!important}
+.analysis-model-heading{border-top:1px solid var(--line);padding-top:19px}
+.floor-context-section .evidence-gallery:not(.evidence-carousel-track){align-items:start}
+/* Drawing galleries use one full sheet per view, not a series of oversized separate cards. */
+.drawing-carousel .evidence-carousel-track,.credential-carousel .evidence-carousel-track{--gallery-visible:1!important;display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:start;min-width:0}
+.drawing-carousel .evidence-carousel-track>.project-drawing-preview-card,.credential-carousel .evidence-carousel-track>.credential-image{flex:0 0 100%!important;min-width:0;scroll-snap-align:start}
+.drawing-carousel .project-drawing-preview-frame{min-height:180px!important}
+.drawing-carousel .project-drawing-preview-frame canvas{max-width:100%;max-height:620px}
+.credential-gallery,.credential-carousel{width:100%;min-width:0}
+.credential-image{width:100%;display:block;text-align:left}
+.credential-image img{display:block;width:100%;max-height:350px;object-fit:contain}
+.credential-image .evidence-image-frame{display:block;background:transparent}
+.credential-image small{display:block;margin-top:8px;color:var(--muted);font-size:12px}
+.achievement-certificate{margin-top:18px;max-width:520px}
+.achievement-certificate .education-diploma-placeholder{min-height:145px}
+.editorial-about .about-research,.editorial-about .about-research>p,.editorial-about .about-research .about-competencies{max-width:none;width:100%}
+/* Software evidence shares a quiet, transparent surface and keeps one case together. */
+.software-project-card{border:0;background:transparent}
+.software-project-card:hover{transform:translateY(-3px)}
+.software-project-image,.software-project-image-button{background:transparent;border:0;position:relative;aspect-ratio:4/3}
+.software-project-image img{object-fit:contain;background:transparent;mix-blend-mode:multiply}
+.software-project-caption{padding:9px 0 12px;border-top:1px solid var(--line)}
+.software-project-image .rotating-media-image[hidden],.showcase-image-region .rotating-media-image[hidden]{display:none!important}
+.software-drawing-group{border-top:1px solid var(--line)}
+.software-drawing-group>summary{display:flex;gap:10px;align-items:center;padding:14px 0;cursor:pointer;list-style:none;font-size:14px}
+.software-drawing-group>summary>span:first-child{flex:1}
+.software-drawing-group>summary small{color:var(--muted);font-size:12px;white-space:nowrap}
+.software-drawing-group>.drawing-carousel{margin-bottom:18px}
+.software-tekla-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:22px;align-items:start}
+.software-tekla-layout .software-project-gallery{grid-template-columns:minmax(0,1fr);margin:12px 0}
+.software-tekla-layout .software-drawing-block{margin:12px 0}
+.software-tekla-layout .project-drawing-preview-frame canvas{max-height:600px}
+@media(max-width:780px){.software-tekla-layout{grid-template-columns:minmax(0,1fr)}.software-tekla-layout .software-project-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Selected Works — larger image area, restrained rounding and full drawing fit. */
+@media(min-width:1021px){.intro-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(26px,3vw,50px)}}
+.showcase{border-radius:13px;overflow:hidden;background:#f2f5f5}
+.showcase-image-region{background:transparent}
+.showcase-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;padding:8px;display:block}
+.showcase-controls button{border-radius:7px}
+@media(prefers-reduced-motion:reduce){.software-project-card,.showcase-slide,.section-menu-panel{transition:none!important}}
