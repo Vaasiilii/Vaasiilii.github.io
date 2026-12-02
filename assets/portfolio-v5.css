@@ -1688,7 +1688,7 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 .section-menu{position:relative;z-index:30;isolation:isolate}
 .section-menu>a[aria-haspopup="true"]::after{content:none!important;display:none!important}
 .section-menu-panel{
- position:absolute;z-index:140;top:calc(100% + 11px);left:0;
+ position:absolute;z-index:140;top:100%;left:0;
  display:block;width:290px;min-width:0;max-width:min(360px,calc(100vw - 36px));
  max-height:min(66vh,560px);overflow:auto;overscroll-behavior:contain;
  padding:13px 14px;background:rgba(250,250,248,.985);
@@ -1747,12 +1747,12 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 .site-header .nav>.section-menu{align-self:stretch;display:flex;align-items:center}
 .site-header .nav>.section-menu>a{display:flex;align-items:center;height:100%;white-space:nowrap}
 .site-header .nav>.section-menu-projects>.section-menu-panel{width:540px;max-width:min(540px,calc(100vw - 36px))}
-.site-header .nav>.section-menu:not(.section-menu-projects)>.section-menu-panel{top:calc(100% + 13px)}
+.site-header .nav>.section-menu:not(.section-menu-projects)>.section-menu-panel{top:100%}
 .site-header .nav>.section-menu:nth-last-of-type(-n+2)>.section-menu-panel{left:auto;right:0}
 .side-index-links .section-menu{position:relative;width:100%;z-index:auto}
 .side-index-links .section-menu>a{width:100%;display:flex;align-items:center;min-height:41px}
 .side-index-links .section-menu-panel{
- position:absolute;top:-9px;left:auto;right:calc(100% + 13px);
+ position:absolute;top:-9px;left:auto;right:100%;
  width:540px;max-width:min(540px,calc(100vw - 230px));
  max-height:min(62vh,510px);padding:15px 17px;
  background:rgba(250,250,248,.99);border:1px solid #e0e5e5;
@@ -1805,4 +1805,10 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 }
 @media(prefers-reduced-motion:reduce){
  .section-menu-panel,.section-menu-panel a{transition:none!important}
+}
+
+@media (hover:none) and (pointer:coarse){
+ .section-menu:not(.is-open):focus-within>.section-menu-panel{
+  opacity:0;visibility:hidden;pointer-events:none;transform:translateY(5px)
+ }
 }
