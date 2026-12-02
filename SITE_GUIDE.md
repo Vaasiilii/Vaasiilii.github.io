@@ -189,3 +189,12 @@
 - Clicking an image opens a confirmation dialog. Only after the visitor selects **Open project** does the site expand and scroll to the related project.
 - Projects use stable anchors in the form `#project-{slug}`.
 - For wide technical drawings, set `grouped_documents: true`, mark selected drawing records with `highlight: true`, and set `drawing_previews_stacked: true` to display the previews one above another.
+
+
+## Software evidence and floor-assessment results — 2 December 2026
+
+- Software galleries map AutoCAD, Revit, Tekla Structures, SOFiSTiK, SCAD Office, LIRA-SAPR 2021, PLAXIS 2D and PARIS images to visible project slugs. Each image uses the existing confirmation dialog before opening its project.
+- SCAD Office is assigned to the Container Tipper Hangar; LIRA-SAPR 2021 is assigned to the Existing Floor Structural Assessment. The previous combined SCAD / LIRA software entry is split into separate programs.
+- The Revit road-culvert model and Tekla staircase pilot are added as separate project records, with source-based descriptions and available model images / drawing files.
+- The floor-assessment project now shows beam and slab actions, resistances, utilisation and remaining reserve in a readable table. The governing slab Mx check is 20.0 / 25.19 kN·m, with 20% reported reserve; the source report recommends a six-roller, three-axle trolley.
+- The asset manifest includes the newly uploaded model images and drawing PDFs. Source values are transcribed from the technical conclusion; no new independent structural certification is claimed.
