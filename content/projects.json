@@ -982,6 +982,58 @@
     "gallery_carousel": true
   },
   {
+    "slug": "road-culvert-revit-bim",
+    "title": "Road Culvert / Revit BIM Model & Structural Design",
+    "kind": "Academic",
+    "discipline": "Road infrastructure · hydraulic engineering · reinforced concrete · BIM",
+    "year": "2023",
+    "summary": "BIM model and drawing set for a circular reinforced-concrete road culvert beneath an embankment, developed in Autodesk Revit as part of an academic design project.",
+    "role": "Developed the Revit model and drawing set; completed the hydraulic sizing and reinforced-concrete section checks for the selected culvert.",
+    "methods": "Autodesk Revit · hydraulic sizing · circular reinforced-concrete culvert · drawing documentation",
+    "challenge": "Select a culvert configuration capable of passing a design flow of 4.2 m³/s beneath a 5.0 m embankment while satisfying hydraulic and structural criteria.",
+    "approach": "Compared circular and rectangular culvert options and selected a circular pipe with a 2.0 m internal diameter. Developed the Revit model with the embankment, end structures, plans, longitudinal and transverse sections, and component details.",
+    "outcome": "Selected a circular culvert with a 2.0 m internal diameter. The reported design bending moment is 33.76 kN·m; six Ø14 mm bars were adopted (As = 9.23 cm²) against a required 7.466 cm². The reported section resistance is 38.48 kN·m, and the calculated crack opening is 0.022 cm against a 0.03 cm limit.",
+    "cover_image": "media/images/road-culvert-revit-model.webp",
+    "image_alt": "Autodesk Revit model of a circular reinforced-concrete road culvert",
+    "gallery": [
+      {
+        "url": "media/images/road-culvert-revit-model.webp",
+        "caption": "Circular reinforced-concrete culvert — Revit model",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/road-culvert-revit-embankment.webp",
+        "caption": "Culvert with road embankment and end structures — Revit model",
+        "white_canvas": true
+      }
+    ],
+    "drawings": [
+      {
+        "label": "Sheet 1 — overall visualisation",
+        "url": "media/docs/road-culvert-revit-sheet-01-visualisation.pdf"
+      },
+      {
+        "label": "Sheet 2 — plans",
+        "url": "media/docs/road-culvert-revit-sheet-02-plans.pdf"
+      },
+      {
+        "label": "Sheet 3 — cross-section",
+        "url": "media/docs/road-culvert-revit-sheet-03-cross-section.pdf"
+      },
+      {
+        "label": "Sheet 4 — longitudinal section",
+        "url": "media/docs/road-culvert-revit-sheet-04-longitudinal-section.pdf"
+      },
+      {
+        "label": "Sheet 5 — component details",
+        "url": "media/docs/road-culvert-revit-sheet-05-component-details.pdf"
+      }
+    ],
+    "gallery_carousel": true,
+    "show_media": true,
+    "visible": true
+  },
+  {
     "slug": "timber-chapel-structural-design",
     "title": "Timber Chapel / Structural Design & Analysis",
     "kind": "Professional",
@@ -1126,7 +1178,7 @@
     "challenge": "Fit the elevated pedestrian route into the existing industrial building while preserving the operating envelope required for a scissor lift beneath the gallery and between surrounding structures.",
     "approach": "Coordinated the gallery layout with the existing building constraints and equipment movement. Developed the steel supporting frame, bracing, staircases, platforms, guardrails and connection details. Prepared a finite-element model and structural analysis illustrations in SOFiSTiK.",
     "outcome": "Developed a coordinated steel-gallery arrangement and a drawing package covering the structural layout, sections, stairs, platforms, bracing and connection details. The key design constraint was maintaining space for scissor-lift operation.",
-    "methods": "Structural steel design · spatial coordination · equipment-clearance coordination · finite-element analysis · SOFiSTiK · connection detailing",
+    "methods": "Autodesk AutoCAD · SOFiSTiK finite-element analysis · industrial pedestrian-gallery design · steel detailing and engineering drawings",
     "gallery": [
       {
         "url": "media/images/fish-processing-gallery-sofistik-model.webp",
@@ -1224,9 +1276,9 @@
     "year": "2026",
     "summary": "Structural design of a dedicated steel hangar for a container tipper at an existing industrial site, coordinated with adjacent road widening and existing underground services.",
     "role": "Structural design and calculation of the steel frame, roof trusses, connections and foundation slab.",
-    "methods": "Steel frame design · roof truss analysis · connection detailing · reinforced-concrete base slab · finite-element analysis",
+    "methods": "SCAD Office · steel-frame finite-element analysis · roof-truss analysis · connection detailing · reinforced-concrete base slab",
     "challenge": "Develop a structural arrangement within a constrained industrial site while accounting for adjacent road widening and the existing sewer alignment.",
-    "approach": "Developed the column layout, structural framing and roof-truss arrangement; detailed steel connections and the reinforced-concrete base slab. Prepared calculation illustrations for axial forces, bending moments, shear forces and deformations.",
+    "approach": "Developed the column layout, structural framing and roof-truss arrangement; analysed the steel frame in SCAD Office; detailed steel connections and the reinforced-concrete base slab. Prepared calculation illustrations for axial forces, bending moments, shear forces and deformations.",
     "outcome": "Prepared a six-sheet structural drawing package and calculation illustrations for the steel frame and roof system. The available material does not include a final equipment-clearance verification or comparative site-layout assessment.",
     "cover_image": "media/images/container-tipper-hangar-deformed-model.webp",
     "image_alt": "Finite-element deformation view of the container tipper hangar steel frame",
@@ -1288,7 +1340,8 @@
     "show_media": true,
     "featured": false,
     "visible": true,
-    "drawing_previews_stacked": true
+    "drawing_previews_stacked": true,
+    "calculation_software": "SCAD Office — finite-element analysis of the steel frame and roof trusses."
   },
   {
     "slug": "industrial-floor-assessment",
@@ -1297,32 +1350,127 @@
     "discipline": "Existing structures · reinforced concrete · structural assessment",
     "year": "2026",
     "summary": "Assessment of an existing reinforced-concrete floor under temporary loading from moving an additional section of freeze-drying equipment.",
-    "role": "Performed the verification calculations for the existing reinforced-concrete beams and slab.",
-    "methods": "Existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
-    "challenge": "Determine whether the existing floor and its supporting beams can accommodate concentrated loads from a transport trolley carrying an additional freeze-drying unit.",
-    "approach": "Collected permanent and imposed loads, modelled the support reactions from the original four-roller, two-axle trolley, determined internal forces in the existing beams and slab, and checked the critical bending and shear effects. The alternative six-roller, three-axle arrangement was assessed as a way to reduce local loading.",
-    "outcome": "The slab bending check in the Mx direction governed the assessment. The technical conclusion recommends replacing the four-roller, two-axle trolley with a six-roller, three-axle arrangement.",
+    "role": "Performed the verification calculations for the existing reinforced-concrete beams and slab using LIRA-SAPR 2021.",
+    "methods": "LIRA-SAPR 2021 · existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
+    "challenge": "Assess the existing floor at level +5.500 for temporary loading from a transport trolley carrying an additional section of freeze-drying equipment.",
+    "approach": "Collected permanent and trolley loads; analysed the existing beams Bm1 and Bm2 and the 150 mm reinforced-concrete slab; extracted bending moments and shear forces; compared the calculated actions with the reported section resistances.",
+    "outcome": "The technical report recommends replacing the four-roller, two-axle trolley with a six-roller, three-axle trolley because the slab bending check Mx has the lowest reported reserve (20%).",
     "cover_image": "media/images/floor-assessment-slab-bending-mx.webp",
     "image_alt": "Bending-moment result Mx for the existing reinforced-concrete floor slab",
     "calculations": [
       {
         "url": "media/images/floor-assessment-beam-internal-forces.webp",
-        "caption": "Internal-force diagrams for the existing supporting beams"
+        "caption": "LIRA-SAPR 2021 — beams Bm1 and Bm2: bending-moment M (kN·m) and shear-force Q (kN) diagrams. Governing support values for Bm2: M = 551 kN·m; Q = 260 kN."
       },
       {
         "url": "media/images/floor-assessment-slab-bending-mx.webp",
-        "caption": "Slab bending moments Mx — governing verification"
+        "caption": "Slab bending moment Mx — contour scale −20.0 to +16.1 kN·m; governing absolute action used in the check: 20.0 kN·m."
       },
       {
         "url": "media/images/floor-assessment-slab-shear-qx.webp",
-        "caption": "Slab shear-force distribution Qx"
+        "caption": "Slab shear force Qx — contour scale −54 to +54 kN; verification: 54 kN against 245.7 kN resistance."
       },
       {
         "url": "media/images/floor-assessment-slab-shear-qy.webp",
-        "caption": "Slab shear-force distribution Qy"
+        "caption": "Slab shear force Qy — contour scale −44.8 to +44.8 kN; verification: 44.8 kN against 226.8 kN resistance."
       }
     ],
-    "calculation_summary": "The governing check was slab bending in the Mx direction; the technical conclusion recommends a six-roller, three-axle trolley to reduce the local effect of the equipment load.",
+    "calculation_summary": "The governing verification is slab bending about the X axis: Mx = 20.0 kN·m against a reported resistance of 25.19 kN·m. This corresponds to 79.4% utilisation and a 20% remaining reserve.",
+    "show_media": true,
+    "visible": true,
+    "calculation_software": "LIRA-SAPR 2021 — finite-element analysis and verification of the existing reinforced-concrete beams and slab.",
+    "calculation_note": "Beam checks show reported reserves of 66–86%. Slab shear reserves are 78% for Qx and 80% for Qy. The report also lists My = 13.8 kN·m and Mxy = 3.42 kN·m, without separate resistance comparisons for these components in its summary table. Moments M are shown in kN·m and shear forces Q in kN. Reserve percentages are reproduced from the technical conclusion; utilisation percentages are calculated as action divided by resistance.",
+    "calculation_results": [
+      {
+        "group": "Beams",
+        "check": "Bm1 · midspan",
+        "result": "M = 216 kN·m; Q = 262 kN",
+        "limit": "Mᵤₗₜ = 952 kN·m; Qᵤₗₜ = 1,295 kN",
+        "utilisation": "M 22.7%; Q 20.2%",
+        "reserve": "M 77%; Q 79%",
+        "location": "Beam Bm1, axis B/2, midspan."
+      },
+      {
+        "group": "Beams",
+        "check": "Bm1 · support",
+        "result": "M = 237 kN·m; Q = 172 kN",
+        "limit": "Mᵤₗₜ = 1,265 kN·m; Qᵤₗₜ = 1,295 kN",
+        "utilisation": "M 18.7%; Q 13.3%",
+        "reserve": "M 81%; Q 86%",
+        "location": "Beam Bm1, axis B/2, support section."
+      },
+      {
+        "group": "Beams",
+        "check": "Bm2 · midspan",
+        "result": "M = 230 kN·m",
+        "limit": "Mᵤₗₜ = 1,185 kN·m",
+        "utilisation": "19.4%",
+        "reserve": "80%",
+        "location": "Beam Bm2, axes A–B/13–14, midspan. The source table reports zero shear at this section."
+      },
+      {
+        "group": "Beams",
+        "check": "Bm2 · support",
+        "result": "M = 551 kN·m; Q = 260 kN",
+        "limit": "Mᵤₗₜ = 1,663 kN·m; Qᵤₗₜ = 1,337 kN",
+        "utilisation": "M 33.1%; Q 19.4%",
+        "reserve": "M 66%; Q 80%",
+        "location": "Beam Bm2, axes A–B/13–14, support section."
+      },
+      {
+        "group": "Slab",
+        "check": "Bending moment Mx",
+        "result": "20.0 kN·m",
+        "limit": "25.19 kN·m",
+        "utilisation": "79.4%",
+        "reserve": "20%",
+        "location": "Governing slab bending check between beams Bm2 and Bm4."
+      },
+      {
+        "group": "Slab",
+        "check": "Shear force Qx",
+        "result": "54 kN",
+        "limit": "245.7 kN",
+        "utilisation": "22.0%",
+        "reserve": "78%",
+        "location": "Slab shear verification in the X direction."
+      },
+      {
+        "group": "Slab",
+        "check": "Shear force Qy",
+        "result": "44.8 kN",
+        "limit": "226.8 kN",
+        "utilisation": "19.8%",
+        "reserve": "80%",
+        "location": "Slab shear verification in the Y direction."
+      }
+    ]
+  },
+  {
+    "slug": "steel-staircase-tekla-bim",
+    "title": "Steel Staircase / Tekla Structures BIM Pilot",
+    "kind": "Professional",
+    "discipline": "BIM · steel structures · industrial access systems",
+    "year": "2025",
+    "summary": "Trial BIM model of a steel access staircase connecting level 0.000 to an internal pedestrian gallery, developed during professional practice as part of a BIM implementation study.",
+    "role": "Developed the trial Tekla Structures model and drawing of the steel staircase.",
+    "methods": "Tekla Structures · steel modelling · assemblies · model-based drawings · GOST (Russia) reports",
+    "challenge": "Test a model-based workflow for a small steel structure and review the coordination of staircase and railing components.",
+    "approach": "Built a three-dimensional model of the staircase in Tekla Structures and used the built-in GOST (Russia) tables. Model review identified an inaccuracy in the railing attachment detail.",
+    "outcome": "Produced a trial staircase model and drawing. The practice report records an identified inaccuracy in the railing attachment; the model is presented as a BIM pilot rather than a construction-approved design.",
+    "gallery": [
+      {
+        "url": "media/images/tekla-ladder-visualization-01.webp",
+        "caption": "Steel staircase — Tekla Structures model, perspective 1",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/tekla-ladder-visualization-02.webp",
+        "caption": "Steel staircase — Tekla Structures model, perspective 2",
+        "white_canvas": true
+      }
+    ],
+    "gallery_carousel": true,
     "show_media": true,
     "visible": true
   }
