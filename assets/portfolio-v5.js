@@ -466,31 +466,66 @@ function achievements(rows){
 
 const targets=[['research','Research','I'],['projects','Projects','II'],['education','Education','III'],['about','About','IV'],['achievements','Achievements','V'],['software','Software','VI'],['additional','Additional','VII']];
 function setupSectionMenus(){
+ const projectGroups=[
+  {heading:'Academic projects',items:$$('#academic-projects + .project-list .project-entry').map(x=>[x.id,$('.project-title',x).textContent,$('.project-index',x)?.textContent||''])},
+  {heading:'Professional projects',items:$$('#professional-projects + .project-list .project-entry').map(x=>[x.id,$('.project-title',x).textContent,$('.project-index',x)?.textContent||''])}
+ ].filter(group=>group.items.length);
  const map={
   research:[['research-areas','Research areas'],['publications','Publications'],['conference-abstracts','Conference abstracts']],
-  projects:[['academic-projects','Academic projects'],...$$('#projects .project-entry').filter(x=>x.closest('.project-list')===document.querySelector('#academic-projects + .project-list')).map(x=>[x.id,$('.project-title',x).textContent]),['professional-projects','Professional projects'],...$$('#professional-projects + .project-list .project-entry').map(x=>[x.id,$('.project-title',x).textContent])],
-  education:$$('.education-entry').map(x=>[x.id,$('.education-title',x).textContent]),
+  projects:projectGroups,
+  education:$$('.education-entry').map((x,i)=>[x.id,$('.education-title',x).textContent,String(i+1).padStart(2,'0')]),
   about:[['about','Overview'],['contact','Contact']],
-  achievements:$$('#achievements .additional-card').map(x=>[x.id,$('h3',x).textContent]),
-  software:$$('.software-entry').map(x=>[x.id,$('.software-name',x).textContent]),
-  additional:$$('#additional .additional-card').map(x=>[x.id,$('h3',x).textContent])
+  achievements:$$('#achievements .additional-card').map((x,i)=>[x.id,$('h3',x).textContent,String(i+1).padStart(2,'0')]),
+  software:$$('.software-entry').map((x,i)=>[x.id,$('.software-name',x).textContent,String(i+1).padStart(2,'0')]),
+  additional:$$('#additional .additional-card').map((x,i)=>[x.id,$('h3',x).textContent,String(i+1).padStart(2,'0')])
  };
+ function renderItems(items){
+  return items.filter(([target])=>document.getElementById(target)).map(([target,label,index])=>'<a href="#'+E(target)+'">'+(index?'<span class="section-menu-item-index">'+E(index)+'</span>':'')+'<span class="section-menu-item-label">'+E(label)+'</span></a>').join('');
+ }
+ function renderPanel(id,items){
+  if(id==='projects'){
+   const groups=items.map(group=>'<section class="section-menu-group"><h3 class="section-menu-group-title">'+E(group.heading)+'<span>'+String(group.items.length).padStart(2,'0')+'</span></h3><div class="section-menu-group-items">'+renderItems(group.items)+'</div></section>').join('');
+   return '<div class="section-menu-groups section-menu-groups-projects">'+groups+'</div>';
+  }
+  return '<div class="section-menu-group-items section-menu-items-flat">'+renderItems(items)+'</div>';
+ }
  function install(root){
   if(!root)return;
   Array.from(root.children).filter(el=>el.matches('a[href^="#"]')).forEach(a=>{
-   const id=a.getAttribute('href').slice(1),items=(map[id]||[]).filter(([target])=>document.getElementById(target));
-   if(!items.length)return;
-   const wrap=document.createElement('div');wrap.className='section-menu';
+   const id=a.getAttribute('href').slice(1),raw=map[id];
+   if(!raw||!raw.length)return;
+   const groups=id==='projects'?raw:null;
+   const items=groups?groups:raw.filter(([target])=>document.getElementById(target));
+   const hasItems=groups?groups.some(g=>g.items.some(([target])=>document.getElementById(target))):items.length>0;
+   if(!hasItems)return;
+   const wrap=document.createElement('div');wrap.className='section-menu section-menu-'+id;
    a.before(wrap);wrap.append(a);
-   const btn=document.createElement('button');btn.type='button';btn.className='section-menu-toggle';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Show '+a.textContent.trim()+' subsections');btn.textContent='⌄';
-   const panel=document.createElement('div');panel.className='section-menu-panel';panel.hidden=true;
-   panel.innerHTML=items.map(([target,label])=>'<a href="#'+E(target)+'">'+E(label)+'</a>').join('');
-   wrap.append(btn,panel);
-   const set=open=>{panel.hidden=!open;btn.setAttribute('aria-expanded',String(open))};
-   btn.addEventListener('click',()=>{const open=panel.hidden;$$('.section-menu-panel',root).forEach(p=>{p.hidden=true;p.previousElementSibling?.setAttribute('aria-expanded','false')});set(open)});
-   panel.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
-   document.addEventListener('click',e=>{if(!wrap.contains(e.target))set(false)});
-   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){set(false);btn.focus()}});
+   const panel=document.createElement('div');
+   panel.className='section-menu-panel'+(id==='projects'?' section-menu-panel-projects':'');
+   panel.id='section-menu-'+id+'-'+(root.id||'side');
+   panel.setAttribute('aria-label',a.textContent.trim()+' subsections');
+   panel.innerHTML=renderPanel(id,items);
+   a.setAttribute('aria-haspopup','true');
+   a.setAttribute('aria-expanded','false');
+   a.setAttribute('aria-controls',panel.id);
+   wrap.append(panel);
+   const set=open=>{
+    wrap.classList.toggle('is-open',Boolean(open));
+    a.setAttribute('aria-expanded',String(Boolean(open)));
+   };
+   const touch=()=>window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+   wrap.addEventListener('pointerenter',event=>{if(event.pointerType!=='touch'&&!touch())set(true)});
+   wrap.addEventListener('pointerleave',event=>{if(event.pointerType!=='touch'&&!touch())set(false)});
+   wrap.addEventListener('focusin',()=>set(true));
+   wrap.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!wrap.contains(document.activeElement))set(false)}));
+   a.addEventListener('click',event=>{
+    if(!touch())return;
+    if(!wrap.classList.contains('is-open')){event.preventDefault();set(true)}
+    else set(false);
+   });
+   panel.addEventListener('click',event=>{if(event.target.closest('a'))set(false)});
+   document.addEventListener('pointerdown',event=>{if(!wrap.contains(event.target))set(false)});
+   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&wrap.classList.contains('is-open')){set(false);a.focus()}});
   });
  }
  install($('#site-nav'));install($('.side-index-links'));
