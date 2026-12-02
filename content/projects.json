@@ -824,7 +824,7 @@
     "year": "2024",
     "summary": "Course project for a bridge with prestressed-concrete spans. Three intermediate-pier schemes and three abutment schemes were compared; the selected support arrangements were developed through load collection, pile-foundation calculations and reinforced-concrete member design.",
     "role": "Individual academic course project — bridge support design, SPbGASU, 2024.",
-    "methods": "SOFiSTiK Report · finite-element analysis · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete pier columns.",
+    "methods": "Revit — bridge-support drawings and detailing · SOFiSTiK Report · finite-element analysis · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete pier columns",
     "challenge": "Develop and compare three alternatives for intermediate pier No. 4 and three alternatives for abutment No. 9. Select feasible arrangements and verify the selected intermediate support under permanent, traffic, pedestrian and environmental actions.",
     "approach": "Compared three intermediate-pier schemes and three abutment schemes. Selected intermediate-pier Variant 1, a precast-monolithic three-column arrangement with a prestressed cap beam, based on the report's cost and constructability assessment. Selected abutment Variant 1, a backfilled trestle-type support, because it had the lowest reported construction cost; Variant 3 used only 0.98 m³ less concrete but was reported as four times more expensive. Collected permanent actions, A14 and N14 traffic loads, pedestrian loading, braking, wind, ice and vessel-impact actions. Built SOFiSTiK calculation models for the cap beam and pier columns and checked the pile foundation, cap beam and columns.",
     "outcome": "For the selected intermediate support, the report states that the pile-foundation settlement is 0.687 cm against an allowable 8.62 cm. The cap-beam shear-resistance check and pier-column section-strength check are also reported as satisfied. The selected pier and abutment arrangements are documented in the drawing album.",
@@ -1043,7 +1043,7 @@
     "challenge": "Develop a stable timber structural system for a temporary chapel within the historic cemetery setting, coordinating the roof structure, spatial bracing, connection details and a foundation solution without deep excavation.",
     "approach": "Developed the timber post-and-beam frame, roof trusses and ridge beams, longitudinal and transverse bracing, dome framing and steel connection details. Prepared structural calculation diagrams for three load cases (F1–F3) and detailed drawing sheets covering layouts, sections, joints and truss elements.",
     "outcome": "Produced a coordinated structural drawing package and calculation illustrations for the timber frame and roof system. The published portfolio materials are limited to structural design outputs; the explanatory note is not included.",
-    "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · SOFiSTiK force diagrams · shallow foundations",
+    "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · LIRA-SAPR 2021 force diagrams · shallow foundations",
     "calculations": [
       {
         "url": "media/images/timber-chapel-force-F1-M.webp",
@@ -1091,7 +1091,7 @@
         "white_canvas": true
       }
     ],
-    "calculation_software": "SOFiSTiK — structural analysis and force-diagram output for the timber structural system.",
+    "calculation_software": "LIRA-SAPR 2021 — structural analysis of the timber frame and extraction of internal-force diagrams for load cases F1–F3.",
     "calculation_summary": "The calculation illustrations show bending moments, axial forces and shear forces for three load cases (F1, F2 and F3). The portfolio presents the available analysis diagrams without publishing the explanatory note or unverified numerical summaries.",
     "drawings": [
       {
@@ -1445,33 +1445,5 @@
         "location": "Slab shear verification in the Y direction."
       }
     ]
-  },
-  {
-    "slug": "steel-staircase-tekla-bim",
-    "title": "Steel Staircase / Tekla Structures BIM Pilot",
-    "kind": "Professional",
-    "discipline": "BIM · steel structures · industrial access systems",
-    "year": "2025",
-    "summary": "Trial BIM model of a steel access staircase connecting level 0.000 to an internal pedestrian gallery, developed during professional practice as part of a BIM implementation study.",
-    "role": "Developed the trial Tekla Structures model and drawing of the steel staircase.",
-    "methods": "Tekla Structures · steel modelling · assemblies · model-based drawings · GOST (Russia) reports",
-    "challenge": "Test a model-based workflow for a small steel structure and review the coordination of staircase and railing components.",
-    "approach": "Built a three-dimensional model of the staircase in Tekla Structures and used the built-in GOST (Russia) tables. Model review identified an inaccuracy in the railing attachment detail.",
-    "outcome": "Produced a trial staircase model and drawing. The practice report records an identified inaccuracy in the railing attachment; the model is presented as a BIM pilot rather than a construction-approved design.",
-    "gallery": [
-      {
-        "url": "media/images/tekla-ladder-visualization-01.webp",
-        "caption": "Steel staircase — Tekla Structures model, perspective 1",
-        "white_canvas": true
-      },
-      {
-        "url": "media/images/tekla-ladder-visualization-02.webp",
-        "caption": "Steel staircase — Tekla Structures model, perspective 2",
-        "white_canvas": true
-      }
-    ],
-    "gallery_carousel": true,
-    "show_media": true,
-    "visible": true
   }
 ]
