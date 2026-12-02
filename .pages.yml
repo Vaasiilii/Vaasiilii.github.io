@@ -412,6 +412,22 @@ content:
             options:
               media: docs
               extensions: [pdf]
+      - {name: drawings_title, label: Drawing section title, type: string}
+      - name: drawings
+        label: Technical drawings with PDF previews
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - {name: label, label: Drawing title, type: string}
+          - name: url
+            label: PDF drawing
+            type: file
+            options:
+              media: docs
+              extensions: [pdf]
       - {name: show_media, label: Show uploaded materials, type: boolean}
       - {name: visible, label: Display on website, type: boolean}
 
