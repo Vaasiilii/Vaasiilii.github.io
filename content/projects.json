@@ -1361,8 +1361,39 @@
     "featured": false,
     "visible": true,
     "drawing_previews_stacked": true,
-    "calculation_software": "SCAD Office — finite-element analysis of the steel frame and roof trusses.",
-    "software_used": "SCAD Office — structural analysis; AutoCAD (DWG) — drawings"
+    "calculation_software": "SCAD Office — finite-element analysis of the steel frame and roof trusses; Mathcad 14.1 — member strength and stability checks.",
+    "software_used": "SCAD Office — structural analysis; Mathcad 14.1 — member strength and stability checks; AutoCAD (DWG) — technical drawings.",
+    "calculation_summary": "Mathcad 14.1 worksheets report axial-compression utilisation α of 1.37–6.82% for three checked members. The submitted slenderness condition λ ≤ 180 − 60α is satisfied in all three worksheets. The SG1 upper chord is close to its stated slenderness limit, at 99.62% utilisation.",
+    "calculation_results": [
+      {
+        "group": "Mathcad 14.1 · Stability",
+        "check": "SG1 — upper chord of small trusses · 50×50×5",
+        "result": "N = 3.9 kN · λ = 177.78",
+        "limit": "λlim = 178.45",
+        "utilisation": "99.62% · slenderness",
+        "reserve": "0.38% · slenderness",
+        "location": "l = 3.20 m · α = 2.58% · φ = 0.754"
+      },
+      {
+        "group": "Mathcad 14.1 · Stability",
+        "check": "K1 · 150×150×5",
+        "result": "N = 6.7 kN · λ = 136.05",
+        "limit": "λlim = 179.18",
+        "utilisation": "75.93% · slenderness",
+        "reserve": "24.07% · slenderness",
+        "location": "l = 8.00 m · α = 1.37% · φ = 0.754"
+      },
+      {
+        "group": "Mathcad 14.1 · Stability",
+        "check": "R1 · 150×150×5",
+        "result": "N = 35 kN · λ = 146.26",
+        "limit": "λlim = 175.91",
+        "utilisation": "83.14% · slenderness",
+        "reserve": "16.86% · slenderness",
+        "location": "l = 8.60 m · α = 6.82% · φ = 0.754"
+      }
+    ],
+    "calculation_note": "B2 is excluded pending verification: the file name refers to 50×5, the worksheet heading states 100×100×5, but the entered section properties A = 8.36 cm², W = 10.79 cm³ and i = 1.8 cm match the 50×50×5 section used for SG1. Confirm the intended profile and recalculate before using this result. Values shown above are transcribed from the submitted Mathcad 14.1 worksheets; they are not an independent structural verification."
   },
   {
     "slug": "industrial-floor-assessment",
