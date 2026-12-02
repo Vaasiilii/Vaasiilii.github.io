@@ -3,7 +3,7 @@
     "name": "AutoCAD",
     "category": "CAD",
     "description": "2D structural drafting and engineering documentation",
-    "methods": "Drawing layouts, detailing and coordinated industrial-gallery documentation",
+    "methods": "DWG drawing production · layouts, sections, reinforcement and connection details for bridges, tunnels, timber and industrial steel structures",
     "gallery": [
       {
         "url": "media/images/autocad-fish-processing-gallery-sheet-03.webp",
@@ -13,13 +13,142 @@
     ],
     "documents": [],
     "show_media": true,
-    "visible": true
+    "visible": true,
+    "drawings_title": "Selected AutoCAD drawings",
+    "drawings": [
+      {
+        "label": "Main superstructure and connection details",
+        "url": "media/docs/alarchin-drawing-superstructure.pdf",
+        "project_slug": "alarchin-bridge-rehabilitation"
+      },
+      {
+        "label": "Abutments and intermediate supports",
+        "url": "media/docs/alarchin-drawing-supports.pdf",
+        "project_slug": "alarchin-bridge-rehabilitation"
+      },
+      {
+        "label": "Urban pedestrian tunnel — detailed structural sections",
+        "url": "media/docs/tunnel-drawing-detailed-sections.pdf",
+        "project_slug": "urban-shallow-tunnel"
+      },
+      {
+        "label": "Variant 01 — cantilever erection of precast segments",
+        "url": "media/docs/concrete-bridge-drawing-01.pdf",
+        "project_slug": "concrete-bridge-construction"
+      },
+      {
+        "label": "Variant 02 — cast-in-place cantilever construction (selected)",
+        "url": "media/docs/concrete-bridge-drawing-02.pdf",
+        "project_slug": "concrete-bridge-construction"
+      },
+      {
+        "label": "Temporary bracket system — layout, sections and connection details",
+        "url": "media/docs/concrete-bridge-drawing-03.pdf",
+        "project_slug": "concrete-bridge-construction"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 1 (selected; general arrangement)",
+        "url": "media/docs/bridge-support-sheet-02-general-arrangement.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-03-pier-variant-02.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-04-pier-variant-03.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 1 (selected)",
+        "url": "media/docs/bridge-support-sheet-05-abutment-variant-01.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-06-abutment-variant-02.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-07-abutment-variant-03.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Prestressing layout, reinforcement rows and anchorage details",
+        "url": "media/docs/bridge-support-sheet-08-prestressing.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Cap-beam formwork drawing",
+        "url": "media/docs/bridge-support-sheet-09-cap-beam-formwork.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Cap-beam reinforcement — blocks R1, R2 and R3",
+        "url": "media/docs/bridge-support-sheet-10-cap-beam-reinforcement.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Pier-column reinforcement scheme and reinforcement schedule",
+        "url": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
+      },
+      {
+        "label": "Bracing, roof trusses and ridge-beam layout",
+        "url": "media/docs/timber-chapel-sheet-03-bracing-trusses-and-ridge-beams-layout.pdf",
+        "project_slug": "timber-chapel-structural-design"
+      },
+      {
+        "label": "Timber-frame connection details",
+        "url": "media/docs/timber-chapel-sheet-07-timber-frame-connection-details.pdf",
+        "project_slug": "timber-chapel-structural-design"
+      },
+      {
+        "label": "Timber roof trusses F1, F2 and F3",
+        "url": "media/docs/timber-chapel-sheet-11-timber-trusses-f1-f2-f3.pdf",
+        "project_slug": "timber-chapel-structural-design"
+      },
+      {
+        "label": "Internal gallery structural layout",
+        "url": "media/docs/fish-processing-gallery-sheet-03-internal-gallery-structural-layout.pdf",
+        "project_slug": "fish-processing-facility-internal-gallery"
+      },
+      {
+        "label": "Gallery sections 01–07",
+        "url": "media/docs/fish-processing-gallery-sheet-04-gallery-sections-01-to-07.pdf",
+        "project_slug": "fish-processing-facility-internal-gallery"
+      },
+      {
+        "label": "Gallery connections and guardrails",
+        "url": "media/docs/fish-processing-gallery-sheet-05-gallery-connections-and-guardrails.pdf",
+        "project_slug": "fish-processing-facility-internal-gallery"
+      },
+      {
+        "label": "Column layout and structural plans · PDF",
+        "url": "media/docs/container-tipper-hangar-sheet-01-column-layout-and-structural-plans.pdf",
+        "project_slug": "container-tipper-hangar"
+      },
+      {
+        "label": "Frame elevations and sections · PDF",
+        "url": "media/docs/container-tipper-hangar-sheet-02-frame-elevations-and-sections.pdf",
+        "project_slug": "container-tipper-hangar"
+      },
+      {
+        "label": "Steel connections and joints · PDF",
+        "url": "media/docs/container-tipper-hangar-sheet-03-steel-connections-and-joints.pdf",
+        "project_slug": "container-tipper-hangar"
+      }
+    ],
+    "drawing_mode": "groups"
   },
   {
     "name": "Revit",
     "category": "BIM",
     "description": "Building information modelling for infrastructure and structural assemblies",
-    "methods": "Road-culvert BIM modelling · bridge-support drawings and detailing · plans, sections, reinforcement and prestressing sheets",
+    "methods": "Road-culvert BIM modelling and documentation · bridge pier and abutment visualisation (sheets 12–13)",
     "gallery": [
       {
         "url": "media/images/road-culvert-revit-model.webp",
@@ -35,47 +164,17 @@
     "documents": [],
     "show_media": true,
     "visible": true,
-    "drawings_title": "Bridge supports — technical drawings",
+    "drawings_title": "Bridge supports — Revit visualisation sheets 12–13",
     "drawings": [
       {
-        "label": "Intermediate pier No. 4 — Variant 1 (selected; general arrangement)",
-        "url": "media/docs/bridge-support-sheet-02-general-arrangement.pdf"
+        "label": "Selected intermediate pier — Revit visualisation sheet",
+        "url": "media/docs/bridge-support-visualisation-pier.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
       },
       {
-        "label": "Intermediate pier No. 4 — Variant 2",
-        "url": "media/docs/bridge-support-sheet-03-pier-variant-02.pdf"
-      },
-      {
-        "label": "Intermediate pier No. 4 — Variant 3",
-        "url": "media/docs/bridge-support-sheet-04-pier-variant-03.pdf"
-      },
-      {
-        "label": "Abutment No. 9 — Variant 1 (selected)",
-        "url": "media/docs/bridge-support-sheet-05-abutment-variant-01.pdf"
-      },
-      {
-        "label": "Abutment No. 9 — Variant 2",
-        "url": "media/docs/bridge-support-sheet-06-abutment-variant-02.pdf"
-      },
-      {
-        "label": "Abutment No. 9 — Variant 3",
-        "url": "media/docs/bridge-support-sheet-07-abutment-variant-03.pdf"
-      },
-      {
-        "label": "Intermediate-support cap beam — prestressing layout and anchorage details",
-        "url": "media/docs/bridge-support-sheet-08-prestressing.pdf"
-      },
-      {
-        "label": "Intermediate-support cap beam — formwork drawing",
-        "url": "media/docs/bridge-support-sheet-09-cap-beam-formwork.pdf"
-      },
-      {
-        "label": "Intermediate-support cap beam — reinforcement, blocks R1–R3",
-        "url": "media/docs/bridge-support-sheet-10-cap-beam-reinforcement.pdf"
-      },
-      {
-        "label": "Pier columns — reinforcement scheme and schedule",
-        "url": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf"
+        "label": "Selected abutment — Revit visualisation sheet",
+        "url": "media/docs/bridge-support-visualisation-abutment.pdf",
+        "project_slug": "bridge-substructure-pier-abutment-design"
       }
     ]
   },
@@ -96,7 +195,14 @@
     ],
     "documents": [],
     "show_media": true,
-    "visible": true
+    "visible": true,
+    "optional_drawings": [
+      {
+        "label": "Steel staircase — model-based drawing, plans, sections and schedules",
+        "url": "media/docs/tekla-staircase-drawing-public.pdf"
+      }
+    ],
+    "drawings_title": "Model-based technical drawing"
   },
   {
     "name": "SOFiSTiK",
@@ -112,12 +218,68 @@
       {
         "url": "media/images/orto-calculation-fe-model.webp",
         "caption": "Orthotropic-deck bridge — shell-element model",
-        "project_slug": "orthotropic-deck-bridge-superstructure"
+        "project_slug": "orthotropic-deck-bridge-superstructure",
+        "slides": [
+          {
+            "url": "media/images/orto-calculation-fe-model.webp",
+            "caption": "SOFiSTiK shell-element finite-element model of the bridge superstructure, with the mesh displayed"
+          },
+          {
+            "url": "media/images/orto-result-point-b-full.webp",
+            "caption": "Stress distribution at point B — longitudinal rib at the transverse-beam connection, full member view"
+          },
+          {
+            "url": "media/images/orto-result-point-b-detail.webp",
+            "caption": "Stress distribution at point B — local region around the verification point"
+          },
+          {
+            "url": "media/images/orto-result-point-c-full.webp",
+            "caption": "Stress distribution at point C — lower fibre at midspan, full longitudinal-rib view"
+          },
+          {
+            "url": "media/images/orto-result-point-c-detail.webp",
+            "caption": "Stress distribution at point C — local region around the verification point"
+          }
+        ]
       },
       {
         "url": "media/images/bridge-support-deformed-model.webp",
         "caption": "Bridge intermediate support — deformed model",
-        "project_slug": "bridge-substructure-pier-abutment-design"
+        "project_slug": "bridge-substructure-pier-abutment-design",
+        "slides": [
+          {
+            "url": "media/images/bridge-support-cap-beam-loads.webp",
+            "caption": "SOFiSTiK model — load arrangement on the intermediate-support cap beam"
+          },
+          {
+            "url": "media/images/bridge-support-column-loads.webp",
+            "caption": "SOFiSTiK model — load arrangement for the pier columns"
+          },
+          {
+            "url": "media/images/bridge-support-column-permanent-loads.webp",
+            "caption": "SOFiSTiK model — permanent-load arrangement for the pier columns"
+          },
+          {
+            "url": "media/images/bridge-support-deformed-model.webp",
+            "caption": "Deformed finite-element model of the intermediate support"
+          },
+          {
+            "url": "media/images/bridge-support-cap-beam-moment.webp",
+            "caption": "Bending-moment diagram My — cap beam"
+          },
+          {
+            "url": "media/images/bridge-support-cap-beam-shear.webp",
+            "caption": "Shear-force diagram Qy — cap beam"
+          },
+          {
+            "url": "media/images/bridge-support-column-moment.webp",
+            "caption": "Bending-moment diagram My — pier columns"
+          },
+          {
+            "url": "media/images/bridge-support-column-axial.webp",
+            "caption": "Axial-force diagram N — pier columns"
+          }
+        ]
       }
     ],
     "documents": [],
@@ -153,9 +315,52 @@
   {
     "name": "LIRA-SAPR 2021",
     "category": "STRUCTURAL ANALYSIS",
-    "description": "Structural assessment of existing reinforced-concrete elements",
-    "methods": "Beam and slab analysis, internal-force diagrams and strength verification",
+    "description": "Structural analysis of timber and reinforced-concrete systems",
+    "methods": "Timber truss analysis · existing concrete beam and slab assessment · internal forces and resistance checks",
     "gallery": [
+      {
+        "url": "media/images/timber-chapel-force-F1-M.webp",
+        "caption": "Timber chapel — truss internal forces",
+        "project_slug": "timber-chapel-structural-design",
+        "slides": [
+          {
+            "url": "media/images/timber-chapel-force-F1-M.webp",
+            "caption": "Truss / model F1 — bending-moment diagram M"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F1-N.webp",
+            "caption": "Truss / model F1 — axial-force diagram N"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F1-Q.webp",
+            "caption": "Truss / model F1 — shear-force diagram Q"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F2-M.webp",
+            "caption": "Truss / model F2 — bending-moment diagram M"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F2-N.webp",
+            "caption": "Truss / model F2 — axial-force diagram N"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F2-Q.webp",
+            "caption": "Truss / model F2 — shear-force diagram Q"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F3-M.webp",
+            "caption": "Truss / model F3 — bending-moment diagram M"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F3-N.webp",
+            "caption": "Truss / model F3 — axial-force diagram N"
+          },
+          {
+            "url": "media/images/timber-chapel-force-F3-Q.webp",
+            "caption": "Truss / model F3 — shear-force diagram Q"
+          }
+        ]
+      },
       {
         "url": "media/images/floor-assessment-beam-internal-forces.webp",
         "caption": "Existing floor — beam internal-force diagrams",
@@ -189,12 +394,7 @@
     "gallery": [
       {
         "url": "media/images/plaxis-slide-6.webp",
-        "caption": "Excavation — staged finite-element model",
-        "project_slug": "excavation-plaxis-geotechnical-model"
-      },
-      {
-        "url": "media/images/plaxis-slide-11.webp",
-        "caption": "Excavation — finite-element response results",
+        "caption": "Excavation — staged soil–structure finite-element model",
         "project_slug": "excavation-plaxis-geotechnical-model"
       }
     ],
@@ -210,13 +410,18 @@
     "gallery": [
       {
         "url": "media/images/alarchin-visual-1.webp",
-        "caption": "Alarchin Bridge — rehabilitation visualisation",
-        "project_slug": "alarchin-bridge-rehabilitation"
-      },
-      {
-        "url": "media/images/alarchin-calculation-1.webp",
-        "caption": "Alarchin Bridge — finite-element model",
-        "project_slug": "alarchin-bridge-rehabilitation"
+        "caption": "Alarchin Bridge rehabilitation — visualisation and finite-element model",
+        "project_slug": "alarchin-bridge-rehabilitation",
+        "slides": [
+          {
+            "url": "media/images/alarchin-visual-1.webp",
+            "caption": "Alarchin Bridge — rehabilitation visualisation"
+          },
+          {
+            "url": "media/images/alarchin-calculation-1.webp",
+            "caption": "Alarchin Bridge — finite-element model"
+          }
+        ]
       }
     ],
     "documents": [],
