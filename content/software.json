@@ -19,7 +19,7 @@
     "name": "Revit",
     "category": "BIM",
     "description": "Building information modelling for infrastructure and structural assemblies",
-    "methods": "Road-culvert modelling, embankment coordination, plans, sections and component details",
+    "methods": "Road-culvert BIM modelling · bridge-support drawings and detailing · plans, sections, reinforcement and prestressing sheets",
     "gallery": [
       {
         "url": "media/images/road-culvert-revit-model.webp",
@@ -34,23 +34,64 @@
     ],
     "documents": [],
     "show_media": true,
-    "visible": true
+    "visible": true,
+    "drawings_title": "Bridge supports — technical drawings",
+    "drawings": [
+      {
+        "label": "Intermediate pier No. 4 — Variant 1 (selected; general arrangement)",
+        "url": "media/docs/bridge-support-sheet-02-general-arrangement.pdf"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-03-pier-variant-02.pdf"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-04-pier-variant-03.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 1 (selected)",
+        "url": "media/docs/bridge-support-sheet-05-abutment-variant-01.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-06-abutment-variant-02.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-07-abutment-variant-03.pdf"
+      },
+      {
+        "label": "Intermediate-support cap beam — prestressing layout and anchorage details",
+        "url": "media/docs/bridge-support-sheet-08-prestressing.pdf"
+      },
+      {
+        "label": "Intermediate-support cap beam — formwork drawing",
+        "url": "media/docs/bridge-support-sheet-09-cap-beam-formwork.pdf"
+      },
+      {
+        "label": "Intermediate-support cap beam — reinforcement, blocks R1–R3",
+        "url": "media/docs/bridge-support-sheet-10-cap-beam-reinforcement.pdf"
+      },
+      {
+        "label": "Pier columns — reinforcement scheme and schedule",
+        "url": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf"
+      }
+    ]
   },
   {
     "name": "Tekla Structures",
     "category": "BIM / STRUCTURES",
     "description": "Steel structural modelling and detailing",
-    "methods": "Steel elements, assemblies, model-based drawings and GOST (Russia) reports",
+    "methods": "Steel staircase modelling · steel elements and assemblies · model-based drawings · GOST (Russia) reports",
     "gallery": [
       {
         "url": "media/images/tekla-ladder-visualization-01.webp",
-        "caption": "Steel staircase — model perspective 1",
-        "project_slug": "steel-staircase-tekla-bim"
+        "caption": "Steel staircase — model perspective 1"
       },
       {
         "url": "media/images/tekla-ladder-visualization-02.webp",
-        "caption": "Steel staircase — model perspective 2",
-        "project_slug": "steel-staircase-tekla-bim"
+        "caption": "Steel staircase — model perspective 2"
       }
     ],
     "documents": [],
