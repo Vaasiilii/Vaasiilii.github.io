@@ -516,8 +516,8 @@ function setupSectionMenus(){
    const touch=()=>window.matchMedia('(hover: none) and (pointer: coarse)').matches;
    wrap.addEventListener('pointerenter',event=>{if(event.pointerType!=='touch'&&!touch())set(true)});
    wrap.addEventListener('pointerleave',event=>{if(event.pointerType!=='touch'&&!touch())set(false)});
-   wrap.addEventListener('focusin',()=>set(true));
-   wrap.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!wrap.contains(document.activeElement))set(false)}));
+   wrap.addEventListener('focusin',()=>{if(!touch())set(true)});
+   wrap.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!touch()&&!wrap.contains(document.activeElement))set(false)}));
    a.addEventListener('click',event=>{
     if(!touch())return;
     if(!wrap.classList.contains('is-open')){event.preventDefault();set(true)}
