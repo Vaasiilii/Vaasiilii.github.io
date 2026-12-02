@@ -355,7 +355,8 @@ function software(rows,projects){
   return cards?'<div class="software-project-gallery">'+cards+'</div>':'';
  };
  const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>'<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+(x.show_media===true?projectGallery(x.gallery):'')+'</div></details>').join('');
- return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla · SOFiSTiK · PARIS · PLAXIS · SCAD Office / LIRA-SAPR','<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p><div class="software-list">'+list+'</div>');
+ const hasProjectImages=(rows||[]).some(x=>x.visible!==false&&x.show_media===true&&(x.gallery||[]).some(item=>url(item.url)&&projectBySlug.has(item.project_slug)));
+ return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla · SOFiSTiK · PLAXIS · SCAD Office / LIRA-SAPR',(hasProjectImages?'<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p>':'')+'<div class="software-list">'+list+'</div>');
 }
 function about(p){
  const groups=(p.about_sections||[]).filter(x=>x.title||x.body||x.points?.length);
