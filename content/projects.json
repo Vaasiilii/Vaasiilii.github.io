@@ -7,7 +7,7 @@
     "year": "2026",
     "summary": "Major rehabilitation design for a protected bridge crossing the Griboyedov Canal in Saint Petersburg.",
     "role": "Independent graduate qualification project",
-    "methods": "Finite-element analysis (PARIS) · rehabilitation design · steel / concrete · drawings",
+    "methods": "Finite-element modelling · rehabilitation design · steel and reinforced-concrete structural design",
     "challenge": "Develop a rehabilitation scheme for an existing heritage bridge while addressing structural performance, site constraints and conservation requirements.",
     "approach": "Developed structural models, examined the existing bridge configuration and designed rehabilitation interventions. Prepared calculation and drawing documentation.",
     "outcome": "Graduate qualification work defended with Excellent (A). The bridge also serves as a case study in lifecycle-management research.",
@@ -130,7 +130,8 @@
     ],
     "calculation_note": "The intermediate-support pile utilisation is 0.973, close to the calculated pile resistance; it should not be interpreted as a large reserve.",
     "recognition": "Nominee awarded a Silver Certificate — Golden Trezzini Awards 2026, Best Project of Building or Facility by Student.",
-    "recognition_url": "https://www.goldtrezzini.ru/en/nominees/alarchin-bridge-en"
+    "recognition_url": "https://www.goldtrezzini.ru/en/nominees/alarchin-bridge-en",
+    "software_used": "PARIS — structural analysis; AutoCAD — technical drawings"
   },
   {
     "slug": "orthotropic-deck-bridge-superstructure",
@@ -140,7 +141,7 @@
     "year": "2025",
     "summary": "Three bridge superstructure schemes were compared; the selected steel bridge uses four main I-girders and an orthotropic deck, with a 473.57 m total length and a (42.30 + 6 × 63.00 + 42.30 m) span arrangement.",
     "role": "Individual academic course project — bridge superstructure design and structural analysis.",
-    "methods": "SOFiSTiK Structural Desktop / SOFiPLUS-X / ASE / MAXIMA / Eigenvalues / TEDDY · Microsoft Excel · BridgeInfluenceAreas · finite-element modelling · staged launching analysis.",
+    "methods": "Finite-element modelling · beam-grillage and shell-element analysis · staged launching analysis",
     "challenge": "Develop three alternative superstructure schemes for a road bridge with a 420 m navigable opening and two 60 × 10 m navigation clearances; select and develop one configuration for detailed design.",
     "approach": "Developed three schemes: a four-I-girder steel superstructure, a twin steel-box-girder alternative with reinforced-concrete approach spans, and a combined box-girder/arch scheme. Variant 1 was selected as the most economically advantageous. The selected scheme was developed through checks of the orthotropic deck, main girders, fatigue, serviceability, local stability, connections, bearings and expansion joints. Beam-grillage and shell finite-element models were built in SOFiSTiK; moving-load positioning and load processing used BridgeInfluenceAreas and Microsoft Excel. A separate construction-stage model examined longitudinal launching and natural vibration.",
     "outcome": "Variant 1 was selected as the most economically advantageous. The reported main-girder and orthotropic-deck strength and stability checks satisfy their stated resistance criteria. The separate launching analysis identifies a temporary-support requirement in span No. 7 and a first-mode period exceeding the stated limit at one launching position.",
@@ -328,7 +329,14 @@
     "featured": false,
     "visible": true,
     "show_media": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "SOFiSTiK (SSD, SOFiPLUS-X, ASE, MAXIMA, Eigenvalues, TEDDY); Microsoft Excel; BridgeInfluenceAreas",
+    "showcase_images": [
+      "media/images/orto-visualization-01.webp",
+      "media/images/orto-visualization-02.webp",
+      "media/images/orto-visualization-03.webp",
+      "media/images/orto-visualization-04.webp"
+    ]
   },
   {
     "slug": "excavation-plaxis-geotechnical-model",
@@ -338,7 +346,7 @@
     "year": "2025",
     "summary": "PLAXIS 2D finite-element analysis of a sheet-pile-supported excavation, including staged construction, soil–structure interaction and the assessment of adjacent-building settlements.",
     "role": "Individual academic project — geotechnical modelling and excavation-support design.",
-    "methods": "PLAXIS 2D · finite-element modelling · soil–structure interaction · staged excavation · pore-pressure analysis",
+    "methods": "Finite-element modelling · soil–structure interaction · staged excavation · pore-pressure analysis",
     "challenge": "Assess the behaviour of a sheet-pile-supported excavation in a built-up environment, accounting for the construction sequence, pore-pressure response and effects on neighbouring foundations.",
     "approach": "Developed a two-dimensional finite-element model in PLAXIS 2D using the engineering-geological profile and selected support layout. Analysed the excavation in construction stages, including installation of the sheet-pile wall and struts, sequential excavation, pore-pressure response, and deformation of the surrounding soil and nearby foundations. Selected the sheet-pile and strut sections through iterative checks.",
     "outcome": "Selected Larsen AZ 38 sheet piles and welded steel pipe struts Ø820 × 16 mm. The reported maximum sheet-pile bending moment is 602.2 kN·m, with a verification ratio of 0.4686 (<1.0).",
@@ -414,7 +422,8 @@
     ],
     "calculation_note": "The selected support system comprises Larsen AZ 38 sheet piles and Ø820 × 16 mm welded steel pipe struts. The presentation also checks adjacent-building settlement against a 30 mm criterion and the relative settlement difference between free-standing foundations (0.0010).",
     "grouped_documents": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "PLAXIS 2D"
   },
   {
     "slug": "urban-shallow-tunnel",
@@ -424,7 +433,7 @@
     "year": "2024",
     "summary": "Academic design of a shallow pedestrian underpass in Saint Petersburg, from pedestrian-flow observations and three layout alternatives to structural analysis and construction planning.",
     "role": "Individual academic design project — site investigation, alternative development, structural modelling, calculation documentation and construction planning.",
-    "methods": "Pedestrian-flow survey · comparative design · SOFiSTiK / SOFiPLUS-X / SSD / Report Browser · Winkler foundation model · reinforced-concrete design · cut-and-cover construction",
+    "methods": "Pedestrian-flow survey · comparative design · Winkler foundation model · reinforced-concrete design · cut-and-cover construction",
     "challenge": "Design a grade-separated pedestrian connection at the Savushkina Street / Lipovaya Alley intersection near Staraya Derevnya transport interchange, addressing pedestrian–vehicle conflicts, accessibility and future pedestrian demand.",
     "approach": "Undertook short-duration pedestrian counts, estimated design demand, developed three H-shaped alternatives, compared the reported construction quantities, modelled the selected tunnel lining with a Winkler elastic foundation in SOFiSTiK, and developed detailed sections and a construction sequence.",
     "outcome": "Selected Variant 1, a precast reinforced-concrete H-shaped tunnel with a 33.80 m main passage, four passenger lifts and 0.88 m of overburden. The report includes load combinations, internal-force diagrams, sectional checks and a construction scheme. Academic design study; not a constructed project.",
@@ -641,7 +650,8 @@
         "Backfill and compact in layers; extract sheet piles",
         "Reinstate pavement, footpaths and landscaping"
       ]
-    }
+    },
+    "software_used": "SOFiSTiK (SOFiPLUS-X, SSD, Report Browser); AutoCAD (DWG)"
   },
   {
     "slug": "concrete-bridge-construction",
@@ -651,7 +661,7 @@
     "year": "2025",
     "summary": "Construction-method comparison for a prestressed concrete box-girder bridge across a ravine, with a 180 m central span. Detailed design and verification of the temporary steel bracket system for the selected cantilever concreting method.",
     "role": "Individual academic course project — construction technology for reinforced-concrete bridges.",
-    "methods": "SOFiSTiK Structural Desktop · SOFiPLUS-X · ASE / TEDDY · Combine Results · construction sequencing · temporary steelwork design",
+    "methods": "Construction sequencing · temporary steelwork design · finite-element analysis",
     "challenge": "Compare construction methods for a five-span prestressed concrete box-girder bridge with a variable-depth section (9 m at supports and 5 m at midspan), and design temporary works for the selected method.",
     "approach": "Compared cantilever erection of precast segments (five stages) with cast-in-place balanced cantilever construction (three stages). Developed construction sequences, site preparation and quantities of temporary works. Built a finite-element model of the temporary bracket system in SOFiSTiK, applied characteristic and design loads, combined results, and checked the crossbeam and brace for strength and the brace for stability.",
     "outcome": "Cast-in-place cantilever construction was selected in the course report due to equipment cost and procurement risks associated with precast segment erection. The reported strength checks for the 60B1 crossbeam and 35B1 brace, and the brace stability check, satisfy the stated resistance criteria.",
@@ -814,7 +824,8 @@
     "featured": false,
     "visible": true,
     "show_media": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "SOFiSTiK (SSD, SOFiPLUS-X, ASE, TEDDY, Combine Results); AutoCAD (DWG)"
   },
   {
     "slug": "bridge-substructure-pier-abutment-design",
@@ -824,7 +835,7 @@
     "year": "2024",
     "summary": "Course project for a bridge with prestressed-concrete spans. Three intermediate-pier schemes and three abutment schemes were compared; the selected support arrangements were developed through load collection, pile-foundation calculations and reinforced-concrete member design.",
     "role": "Individual academic course project — bridge support design, SPbGASU, 2024.",
-    "methods": "Revit — bridge-support drawings and detailing · SOFiSTiK Report · finite-element analysis · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete pier columns",
+    "methods": "Variant comparison · finite-element modelling · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete columns",
     "challenge": "Develop and compare three alternatives for intermediate pier No. 4 and three alternatives for abutment No. 9. Select feasible arrangements and verify the selected intermediate support under permanent, traffic, pedestrian and environmental actions.",
     "approach": "Compared three intermediate-pier schemes and three abutment schemes. Selected intermediate-pier Variant 1, a precast-monolithic three-column arrangement with a prestressed cap beam, based on the report's cost and constructability assessment. Selected abutment Variant 1, a backfilled trestle-type support, because it had the lowest reported construction cost; Variant 3 used only 0.98 m³ less concrete but was reported as four times more expensive. Collected permanent actions, A14 and N14 traffic loads, pedestrian loading, braking, wind, ice and vessel-impact actions. Built SOFiSTiK calculation models for the cap beam and pier columns and checked the pile foundation, cap beam and columns.",
     "outcome": "For the selected intermediate support, the report states that the pile-foundation settlement is 0.687 cm against an allowable 8.62 cm. The cap-beam shear-resistance check and pier-column section-strength check are also reported as satisfied. The selected pier and abutment arrangements are documented in the drawing album.",
@@ -833,11 +844,11 @@
     "gallery": [
       {
         "url": "media/images/bridge-support-visualisation-pier.webp",
-        "caption": "Selected intermediate pier — three-dimensional visualisation, Variant 1"
+        "caption": "Revit — intermediate pier, sheet 12–13 visualisation set"
       },
       {
         "url": "media/images/bridge-support-visualisation-abutment.webp",
-        "caption": "Selected abutment — three-dimensional visualisation, Variant 1"
+        "caption": "Revit — abutment, sheet 12–13 visualisation set"
       }
     ],
     "design_alternative_drawings": [
@@ -979,7 +990,12 @@
     "featured": false,
     "visible": true,
     "show_media": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "Revit — visualisations, sheets 12–13; AutoCAD (DWG) — other drawing sheets; SOFiSTiK — structural analysis",
+    "showcase_images": [
+      "media/images/bridge-support-visualisation-pier.webp",
+      "media/images/bridge-support-visualisation-abutment.webp"
+    ]
   },
   {
     "slug": "road-culvert-revit-bim",
@@ -989,7 +1005,7 @@
     "year": "2023",
     "summary": "BIM model and drawing set for a circular reinforced-concrete road culvert beneath an embankment, developed in Autodesk Revit as part of an academic design project.",
     "role": "Developed the Revit model and drawing set; completed the hydraulic sizing and reinforced-concrete section checks for the selected culvert.",
-    "methods": "Autodesk Revit · hydraulic sizing · circular reinforced-concrete culvert · drawing documentation",
+    "methods": "Hydraulic sizing · reinforced-concrete culvert design · BIM modelling and drawing documentation",
     "challenge": "Select a culvert configuration capable of passing a design flow of 4.2 m³/s beneath a 5.0 m embankment while satisfying hydraulic and structural criteria.",
     "approach": "Compared circular and rectangular culvert options and selected a circular pipe with a 2.0 m internal diameter. Developed the Revit model with the embankment, end structures, plans, longitudinal and transverse sections, and component details.",
     "outcome": "Selected a circular culvert with a 2.0 m internal diameter. The reported design bending moment is 33.76 kN·m; six Ø14 mm bars were adopted (As = 9.23 cm²) against a required 7.466 cm². The reported section resistance is 38.48 kN·m, and the calculated crack opening is 0.022 cm against a 0.03 cm limit.",
@@ -1031,7 +1047,9 @@
     ],
     "gallery_carousel": true,
     "show_media": true,
-    "visible": true
+    "visible": true,
+    "software_used": "Autodesk Revit",
+    "drawing_carousel": true
   },
   {
     "slug": "timber-chapel-structural-design",
@@ -1041,58 +1059,58 @@
     "summary": "Structural design of a temporary single-storey timber chapel at Mitrofanevskoye Cemetery in Saint Petersburg. The scope covers the timber frame, roof trusses, bracing, connection details and shallow foundation arrangement.",
     "role": "Structural design, structural analysis and preparation of working drawings.",
     "challenge": "Develop a stable timber structural system for a temporary chapel within the historic cemetery setting, coordinating the roof structure, spatial bracing, connection details and a foundation solution without deep excavation.",
-    "approach": "Developed the timber post-and-beam frame, roof trusses and ridge beams, longitudinal and transverse bracing, dome framing and steel connection details. Prepared structural calculation diagrams for three load cases (F1–F3) and detailed drawing sheets covering layouts, sections, joints and truss elements.",
+    "approach": "Developed the timber post-and-beam frame, roof trusses and ridge beams, longitudinal and transverse bracing, dome framing and steel connection details. Prepared structural calculation diagrams for three truss models (F1–F3) and detailed drawing sheets covering layouts, sections, joints and truss elements.",
     "outcome": "Produced a coordinated structural drawing package and calculation illustrations for the timber frame and roof system. The published portfolio materials are limited to structural design outputs; the explanatory note is not included.",
-    "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · LIRA-SAPR 2021 force diagrams · shallow foundations",
+    "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · shallow foundations",
     "calculations": [
       {
         "url": "media/images/timber-chapel-force-F1-M.webp",
-        "caption": "Load case F1 — bending-moment diagram M",
+        "caption": "Truss / model F1 — bending-moment diagram M",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F1-N.webp",
-        "caption": "Load case F1 — axial-force diagram N",
+        "caption": "Truss / model F1 — axial-force diagram N",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F1-Q.webp",
-        "caption": "Load case F1 — shear-force diagram Q",
+        "caption": "Truss / model F1 — shear-force diagram Q",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F2-M.webp",
-        "caption": "Load case F2 — bending-moment diagram M",
+        "caption": "Truss / model F2 — bending-moment diagram M",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F2-N.webp",
-        "caption": "Load case F2 — axial-force diagram N",
+        "caption": "Truss / model F2 — axial-force diagram N",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F2-Q.webp",
-        "caption": "Load case F2 — shear-force diagram Q",
+        "caption": "Truss / model F2 — shear-force diagram Q",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F3-M.webp",
-        "caption": "Load case F3 — bending-moment diagram M",
+        "caption": "Truss / model F3 — bending-moment diagram M",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F3-N.webp",
-        "caption": "Load case F3 — axial-force diagram N",
+        "caption": "Truss / model F3 — axial-force diagram N",
         "white_canvas": true
       },
       {
         "url": "media/images/timber-chapel-force-F3-Q.webp",
-        "caption": "Load case F3 — shear-force diagram Q",
+        "caption": "Truss / model F3 — shear-force diagram Q",
         "white_canvas": true
       }
     ],
-    "calculation_software": "LIRA-SAPR 2021 — structural analysis of the timber frame and extraction of internal-force diagrams for load cases F1–F3.",
-    "calculation_summary": "The calculation illustrations show bending moments, axial forces and shear forces for three load cases (F1, F2 and F3). The portfolio presents the available analysis diagrams without publishing the explanatory note or unverified numerical summaries.",
+    "calculation_software": "LIRA-SAPR 2021 — structural analysis and internal-force diagrams for timber trusses F1–F3.",
+    "calculation_summary": "The calculation illustrations show bending moments, axial forces and shear forces for three truss models (F1, F2 and F3). The portfolio presents the available analysis diagrams without publishing the explanatory note or unverified numerical summaries.",
     "drawings": [
       {
         "label": "Timber post and wall-plate layout",
@@ -1166,7 +1184,9 @@
     "featured": false,
     "visible": true,
     "show_media": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "LIRA-SAPR 2021 — structural analysis; AutoCAD (DWG) — drawings",
+    "cover_image": "media/images/timber-chapel-force-F1-M.webp"
   },
   {
     "slug": "fish-processing-facility-internal-gallery",
@@ -1178,13 +1198,7 @@
     "challenge": "Fit the elevated pedestrian route into the existing industrial building while preserving the operating envelope required for a scissor lift beneath the gallery and between surrounding structures.",
     "approach": "Coordinated the gallery layout with the existing building constraints and equipment movement. Developed the steel supporting frame, bracing, staircases, platforms, guardrails and connection details. Prepared a finite-element model and structural analysis illustrations in SOFiSTiK.",
     "outcome": "Developed a coordinated steel-gallery arrangement and a drawing package covering the structural layout, sections, stairs, platforms, bracing and connection details. The key design constraint was maintaining space for scissor-lift operation.",
-    "methods": "Autodesk AutoCAD · SOFiSTiK finite-element analysis · industrial pedestrian-gallery design · steel detailing and engineering drawings",
-    "gallery": [
-      {
-        "url": "media/images/fish-processing-gallery-sofistik-model.webp",
-        "caption": "SOFiSTiK finite-element model of the internal steel pedestrian gallery"
-      }
-    ],
+    "methods": "Finite-element modelling · industrial gallery design · equipment-clearance coordination · steel detailing",
     "calculations": [
       {
         "url": "media/images/fish-processing-gallery-bending-moment-my.webp",
@@ -1266,7 +1280,13 @@
     "featured": false,
     "visible": true,
     "show_media": true,
-    "gallery_carousel": true
+    "gallery_carousel": true,
+    "software_used": "SOFiSTiK — structural analysis; AutoCAD (DWG) — drawings",
+    "analysis_model": {
+      "url": "media/images/fish-processing-gallery-sofistik-model.webp",
+      "caption": "SOFiSTiK finite-element model of the internal steel pedestrian gallery"
+    },
+    "cover_image": "media/images/fish-processing-gallery-sofistik-model.webp"
   },
   {
     "slug": "container-tipper-hangar",
@@ -1276,7 +1296,7 @@
     "year": "2026",
     "summary": "Structural design of a dedicated steel hangar for a container tipper at an existing industrial site, coordinated with adjacent road widening and existing underground services.",
     "role": "Structural design and calculation of the steel frame, roof trusses, connections and foundation slab.",
-    "methods": "SCAD Office · steel-frame finite-element analysis · roof-truss analysis · connection detailing · reinforced-concrete base slab",
+    "methods": "Steel-frame finite-element analysis · roof-truss analysis · connection detailing · reinforced-concrete base slab",
     "challenge": "Develop a structural arrangement within a constrained industrial site while accounting for adjacent road widening and the existing sewer alignment.",
     "approach": "Developed the column layout, structural framing and roof-truss arrangement; analysed the steel frame in SCAD Office; detailed steel connections and the reinforced-concrete base slab. Prepared calculation illustrations for axial forces, bending moments, shear forces and deformations.",
     "outcome": "Prepared a six-sheet structural drawing package and calculation illustrations for the steel frame and roof system. The available material does not include a final equipment-clearance verification or comparative site-layout assessment.",
@@ -1341,7 +1361,8 @@
     "featured": false,
     "visible": true,
     "drawing_previews_stacked": true,
-    "calculation_software": "SCAD Office — finite-element analysis of the steel frame and roof trusses."
+    "calculation_software": "SCAD Office — finite-element analysis of the steel frame and roof trusses.",
+    "software_used": "SCAD Office — structural analysis; AutoCAD (DWG) — drawings"
   },
   {
     "slug": "industrial-floor-assessment",
@@ -1351,7 +1372,7 @@
     "year": "2026",
     "summary": "Assessment of an existing reinforced-concrete floor under temporary loading from moving an additional section of freeze-drying equipment.",
     "role": "Performed the verification calculations for the existing reinforced-concrete beams and slab using LIRA-SAPR 2021.",
-    "methods": "LIRA-SAPR 2021 · existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
+    "methods": "Existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
     "challenge": "Assess the existing floor at level +5.500 for temporary loading from a transport trolley carrying an additional section of freeze-drying equipment.",
     "approach": "Collected permanent and trolley loads; analysed the existing beams Bm1 and Bm2 and the 150 mm reinforced-concrete slab; extracted bending moments and shear forces; compared the calculated actions with the reported section resistances.",
     "outcome": "The technical report recommends replacing the four-roller, two-axle trolley with a six-roller, three-axle trolley because the slab bending check Mx has the lowest reported reserve (20%).",
@@ -1443,6 +1464,19 @@
         "utilisation": "19.8%",
         "reserve": "80%",
         "location": "Slab shear verification in the Y direction."
+      }
+    ],
+    "software_used": "LIRA-SAPR 2021",
+    "optional_context_images": [
+      {
+        "url": "media/images/floor-assessment-beam-layout.webp",
+        "caption": "Existing floor — beam layout and trolley loading positions (source report, Fig. 2.1.2)",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/floor-assessment-slab-layout.webp",
+        "caption": "Existing slab strip between Bm2 and Bm4 — loading layout (Fig. 2.1.3)",
+        "white_canvas": true
       }
     ]
   }
