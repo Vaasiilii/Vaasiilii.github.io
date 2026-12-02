@@ -198,3 +198,11 @@
 - The Revit road-culvert model and Tekla staircase pilot are added as separate project records, with source-based descriptions and available model images / drawing files.
 - The floor-assessment project now shows beam and slab actions, resistances, utilisation and remaining reserve in a readable table. The governing slab Mx check is 20.0 / 25.19 kN·m, with 20% reported reserve; the source report recommends a six-roller, three-axle trolley.
 - The asset manifest includes the newly uploaded model images and drawing PDFs. Source values are transcribed from the technical conclusion; no new independent structural certification is claimed.
+
+
+## Software evidence update — 2 December 2026
+
+- Timber Chapel calculation software is LIRA-SAPR 2021; the project methods and calculation-software label now agree.
+- Steel Staircase is no longer a standalone Projects entry. Its two model views remain under Tekla Structures as image-only examples and open in the lightbox.
+- Revit examples include ten bridge-support drawing PDFs: intermediate-pier and abutment variants, cap-beam prestressing and formwork, cap-beam reinforcement, and pier-column reinforcement. The first page of each PDF is rendered as a preview; selecting a card opens the full PDF.
+- Bridge-support project methods distinguish Revit drawing preparation from SOFiSTiK structural analysis. The calculation-software field remains SOFiSTiK.
