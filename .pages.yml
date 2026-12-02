@@ -137,7 +137,8 @@ content:
       - {name: year, label: Year, type: string}
       - {name: summary, label: Short project summary, type: text}
       - {name: role, label: Your own contribution, type: string}
-      - {name: methods, label: Methods / software, type: string}
+      - {name: methods, label: Engineering methods, type: string}
+      - {name: software_used, label: Software used, type: string}
       - {name: challenge, label: Context & challenge, type: text}
       - {name: approach, label: Approach & methods, type: text}
       - {name: outcome, label: Outcomes (only verifiable facts), type: text}
@@ -361,6 +362,17 @@ content:
         label: Competencies
         type: string
         list: true
+      - name: diploma_images
+        label: Public redacted diploma page images
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: Image
+            type: image
+            options:
+              media: images
+          - {name: caption, label: Caption, type: string}
       - name: diploma_url
         label: Upload diploma for expanded panel
         type: file
@@ -412,6 +424,7 @@ content:
             options:
               media: docs
               extensions: [pdf]
+      - {name: drawing_mode, label: Drawing layout (groups or default), type: string}
       - {name: drawings_title, label: Drawing section title, type: string}
       - name: drawings
         label: Technical drawings with PDF previews
@@ -422,6 +435,7 @@ content:
             summary: "{label}"
         fields:
           - {name: label, label: Drawing title, type: string}
+          - {name: project_slug, label: Related project slug, type: string}
           - name: url
             label: PDF drawing
             type: file
@@ -445,6 +459,17 @@ content:
         label: Key achievements
         type: string
         list: true
+      - name: certificate_images
+        label: Public redacted certificate page images
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: Image
+            type: image
+            options:
+              media: images
+          - {name: caption, label: Caption, type: string}
       - name: links
         label: Verified sources
         type: object
