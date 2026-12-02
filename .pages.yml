@@ -209,6 +209,7 @@ content:
           - {name: result, label: Calculated result, type: string}
           - {name: limit, label: Limit / resistance, type: string}
           - {name: utilisation, label: Utilisation, type: string}
+          - {name: reserve, label: Remaining reserve, type: string}
           - {name: settlement, label: Settlement (if applicable), type: string}
           - {name: location, label: Governing location / load combination, type: text}
       - {name: calculation_note, label: Engineering note / interpretation, type: text}
