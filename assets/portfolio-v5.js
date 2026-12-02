@@ -207,6 +207,8 @@ function mediaOf(x){
  const section=(title,body,extra='')=>body?'<section class="project-media-section '+extra+'"><div class="project-media-heading"><h4>'+E(title)+'</h4></div>'+body+'</section>':'';
  const visualisations=imageCards(x.gallery,'visual','Visualisations');
  const designAlternatives=imageCards(x.design_alternatives,'technical','Design alternatives');
+ const designAlternativeDrawings=drawingPreviews(x.design_alternative_drawings||[]);
+ const designAlternativeMedia=designAlternativeDrawings||designAlternatives;
  const calculationImages=imageCards(x.calculations,'technical','Calculation illustrations');
  const softwareNote=x.calculation_software?'<p class="project-calculation-software"><strong>Calculation software:</strong> '+E(x.calculation_software)+'</p>':'';
  const calculations=calculationImages?softwareNote+calculationImages:'';
@@ -259,7 +261,7 @@ function mediaOf(x){
  }
  const html=[
   section('Visualisations',visualisations,'visualisations-section'),
-  section('Design alternatives',designAlternatives,'design-alternatives-section'),
+  section('Design alternatives',designAlternativeMedia,'design-alternatives-section'),
   section('Calculation illustrations',calculations,'calculations-section'),
   groupedDocuments?section('Technical drawings',selected,'drawings-section'):'',
   disclosure('Critical calculation results',results,'results-section project-results-disclosure'),
