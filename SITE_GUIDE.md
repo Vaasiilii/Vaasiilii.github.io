@@ -180,3 +180,12 @@
 - Separate 2024 academic case study `urban-shallow-tunnel` with optional `case_study` object; the original project cards are unchanged.
 - Four key metrics, context photographs and plan, three comparative design cards, large drawing previews, two six-image FE carousels, reported calculation results with source caveats, construction sequence and documents. Manual navigation, keyboard/fullscreen viewing and mobile adaptation.
 - Source report: 53 pages, Russian. Drawing album: 8 PDF pages (7 numbered sheets plus cover). Public copies redact only the student record number; duplicate five-page partial drawing album omitted. Verify all 30 Git blob hashes in asset-manifest.json before merging the upload branch.
+
+
+## Software evidence galleries and project links
+
+- Software gallery images are stored in `content/software.json` under each program's `gallery` list.
+- Each image needs `url`, `caption` and `project_slug`. The slug must match a visible entry in `content/projects.json`.
+- Clicking an image opens a confirmation dialog. Only after the visitor selects **Open project** does the site expand and scroll to the related project.
+- Projects use stable anchors in the form `#project-{slug}`.
+- For wide technical drawings, set `grouped_documents: true`, mark selected drawing records with `highlight: true`, and set `drawing_previews_stacked: true` to display the previews one above another.

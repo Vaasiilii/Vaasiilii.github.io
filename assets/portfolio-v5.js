@@ -91,6 +91,56 @@ function setupDisclosures(){
  byHash();
 }
 const safeId=s=>String(s||'').replace(/[^a-zA-Z0-9_-]/g,'');
+function setupProjectNavigation(){
+ const dialog=document.createElement('dialog');
+ dialog.className='project-navigation-dialog';
+ dialog.setAttribute('aria-labelledby','project-navigation-title');
+ dialog.innerHTML='<div class="project-navigation-dialog__content"><span class="project-navigation-dialog__eyebrow">RELATED PROJECT</span><h2 id="project-navigation-title">Open this project?</h2><p class="project-navigation-dialog__message"></p><div class="project-navigation-dialog__actions"><button type="button" class="project-navigation-dialog__button" data-project-navigation-cancel>Cancel</button><button type="button" class="project-navigation-dialog__button is-primary" data-project-navigation-open>Open project</button></div></div>';
+ document.body.append(dialog);
+ const message=$('.project-navigation-dialog__message',dialog);
+ const cancel=$('[data-project-navigation-cancel]',dialog);
+ const open=$('[data-project-navigation-open]',dialog);
+ let pendingId='',trigger=null,closeReason='cancel';
+ const close=()=>{if(typeof dialog.close==='function'&&dialog.open)dialog.close();else dialog.removeAttribute('open')};
+ const scrollToProject=id=>{
+  const entry=document.getElementById(id);
+  if(!entry||!entry.matches('details.project-entry'))return;
+  entry.open=true;
+  const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(()=>entry.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}));
+ };
+ document.addEventListener('click',event=>{
+  const anchor=event.target.closest('a[data-confirm-project]');if(!anchor)return;
+  const href=anchor.getAttribute('href')||'';if(!href.startsWith('#project-'))return;
+  event.preventDefault();pendingId=href.slice(1);trigger=anchor;closeReason='cancel';
+  message.textContent='Do you want to open "'+(anchor.dataset.projectTitle||'this project')+'" in the Projects section?';
+  if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
+  cancel.focus();
+ });
+ cancel.addEventListener('click',close);
+ open.addEventListener('click',()=>{
+  const id=pendingId;if(!id)return;
+  closeReason='navigate';close();
+  if(location.hash!=='#'+id)history.pushState(null,'','#'+id);
+  scrollToProject(id);pendingId='';
+ });
+ dialog.addEventListener('click',event=>{if(event.target===dialog){closeReason='cancel';close()}});
+ dialog.addEventListener('close',()=>{
+  if(closeReason!=='navigate'&&trigger&&document.contains(trigger))trigger.focus();
+  trigger=null;pendingId='';closeReason='cancel';
+ });
+ const openFromHash=()=>{
+  const id=decodeURIComponent(location.hash.replace(/^#/,''));if(id.startsWith('project-'))scrollToProject(id);
+ };
+ window.addEventListener('hashchange',openFromHash);
+ document.addEventListener('click',event=>{
+  const anchor=event.target.closest('a[href^="#project-"]');
+  if(!anchor||anchor.hasAttribute('data-confirm-project'))return;
+  const id=decodeURIComponent(anchor.getAttribute('href').slice(1));
+  requestAnimationFrame(()=>scrollToProject(id));
+ });
+ openFromHash();
+}
 function intro(p,projects,pubs){return '<section id="home" class="intro-section"><div class="intro-grid"><div class="intro-main"><div class="intro-label">'+E('ACADEMIC & ENGINEERING PORTFOLIO')+'</div><h1>'+E(p.name||'Vasilii Andreev')+'</h1><p class="profession">'+E(p.professional_title||'Civil & Structural Engineer')+'</p><p class="intro-scope">'+E(p.intro_scope||'Structural design of buildings and bridges')+'</p><p class="research-status">'+E(p.postgraduate_label||'Postgraduate Researcher')+'</p></div>'+showcase(projects,pubs)+'</div><div class="intro-foot"><span class="intro-spacer"></span><a class="text-link" href="#research">Explore '+uiIcon('down')+'</a>'+(p.show_cv===true?link(p.resume_url,'Academic CV','text-link'):'')+'</div></section>'}
 function mergeWorks(projects,pubs){
  let pr=(projects||[]).filter(x=>x.visible!==false).slice(0,6).map(x=>({...x,entryType:'project'}));
@@ -197,12 +247,12 @@ function mediaOf(x){
   }).join('');
   return cards?'<div class="project-document-grid '+E(extra)+'">'+cards+'</div>':'';
  };
- const drawingPreviews=(items)=>{
+ const drawingPreviews=(items,stacked=false)=>{
   const cards=items.filter(d=>url(d.url)).map(d=>{
    const href=url(d.url),label=short(d.label||'Technical drawing').replace(/\s*·\s*PDF$/i,'');
    return '<a class="project-document-card project-drawing-preview-card" href="'+E(href)+'" target="_blank" rel="noopener noreferrer" aria-label="'+E('Open PDF: '+label)+'"><span class="project-drawing-preview-frame" data-pdf-preview="'+E(href)+'"><canvas hidden aria-hidden="true"></canvas><span class="project-drawing-preview-status" aria-hidden="true">Loading drawing preview…</span></span><span class="project-drawing-preview-caption"><span class="project-document-title">'+E(label)+'</span><span class="project-document-open" aria-hidden="true">PDF '+uiIcon('external')+'</span></span></a>';
   }).join('');
-  return cards?'<div class="project-document-grid project-drawing-grid">'+cards+'</div>':'';
+  return cards?'<div class="project-document-grid project-drawing-grid'+(stacked?' is-stacked':'')+'">'+cards+'</div>':'';
  };
  const section=(title,body,extra='')=>body?'<section class="project-media-section '+extra+'"><div class="project-media-heading"><h4>'+E(title)+'</h4></div>'+body+'</section>':'';
  const visualisations=imageCards(x.gallery,'visual','Visualisations');
@@ -225,7 +275,7 @@ function mediaOf(x){
  const groupedDocuments=x.grouped_documents===true||x.slug==='alarchin-bridge-rehabilitation';
  const selectedDrawings=groupedDocuments?(x.drawings||[]).filter(d=>d.highlight===true):[];
  const remainingDrawings=groupedDocuments?(x.drawings||[]).filter(d=>d.highlight!==true):[];
- const selected=groupedDocuments?drawingPreviews(selectedDrawings):'';
+ const selected=groupedDocuments?drawingPreviews(selectedDrawings,x.drawing_previews_stacked===true):'';
  const grouped=groupedDocuments?documentGrid([
   ...remainingDrawings,
   ...(x.documents||[]),
@@ -278,7 +328,8 @@ function projects(rows){
   const detail=facts.map(([k,v])=>'<div class="project-fact"><dt>'+E(k)+'</dt><dd>'+E(short(v))+'</dd></div>').join('');
   const recognitionLink=url(x.recognition_url)?'<p class="project-recognition-source"><a href="'+E(url(x.recognition_url))+'" target="_blank" rel="noopener noreferrer">Official award entry '+uiIcon('external')+'</a></p>':'';
   const externalLinks=(x.external_links||[]).filter(d=>url(d.url)).map(d=>'<p class="project-recognition-source"><a href="'+E(url(d.url))+'" target="_blank" rel="noopener noreferrer">'+E(d.label||'Project reference')+' '+uiIcon('external')+'</a></p>').join('');
-  return '<details class="project-entry'+(x.case_study?.metrics?.length?' project-case-entry':'')+'"'+(x.case_study?.metrics?.length?' id="project-'+E(safeId(x.slug))+'"':'')+'><summary><span class="project-index">'+String(i+1).padStart(2,'0')+'</span><span class="project-info"><span class="project-title">'+E(short(x.title))+'</span><span class="project-description">'+E(short(x.summary))+'</span><span class="project-discipline">'+E(x.discipline||'')+'</span></span><span class="project-year">'+E(x.year||'')+'</span><span class="plus" aria-hidden="true"></span></summary><div class="project-expanded"><dl>'+detail+'</dl>'+recognitionLink+mediaOf(x)+(externalLinks?'<div class="project-external-links">'+externalLinks+'</div>':'')+'</div></details>';
+  const projectId='project-'+safeId(x.slug);
+  return '<details class="project-entry'+(x.case_study?.metrics?.length?' project-case-entry':'')+'" id="'+E(projectId)+'"><summary><span class="project-index">'+String(i+1).padStart(2,'0')+'</span><span class="project-info"><span class="project-title">'+E(short(x.title))+'</span><span class="project-description">'+E(short(x.summary))+'</span><span class="project-discipline">'+E(x.discipline||'')+'</span></span><span class="project-year">'+E(x.year||'')+'</span><span class="plus" aria-hidden="true"></span></summary><div class="project-expanded"><dl>'+detail+'</dl>'+recognitionLink+mediaOf(x)+(externalLinks?'<div class="project-external-links">'+externalLinks+'</div>':'')+'</div></details>';
  }).join('');
  const academic=group('Academic'),professional=group('Professional');
  return '<section class="site-section" id="projects">'+heading('II','Projects')+(academic?'<div class="subsection-head" id="academic-projects"><h3>Academic projects</h3></div><div class="project-list">'+academic+'</div>':'')+(professional?'<div class="subsection-head project-group" id="professional-projects"><h3>Professional projects</h3></div><div class="project-list">'+professional+'</div>':'')+'</section>';
@@ -292,9 +343,19 @@ function education(rows){
  }).join('');
  return collapsible('III','Education','education','Specialist degree with honours · Postgraduate studies · Professional retraining','<div class="education-list">'+cards+'</div>')
 }
-function software(rows){
- const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>'<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+mediaOf(x)+'</div></details>').join('');
- return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla · SOFiSTiK · SCAD · LIRA-SAPR · PLAXIS','<div class="software-list">'+list+'</div>')
+function software(rows,projects){
+ const projectBySlug=new Map((projects||[]).map(p=>[p.slug,p]));
+ const projectGallery=items=>{
+  const cards=(items||[]).map(item=>{
+   const src=url(item.url),project=projectBySlug.get(item.project_slug);
+   if(!src||!project)return '';
+   const caption=short(item.caption||project.title),href='#project-'+safeId(project.slug);
+   return '<a class="software-project-card" href="'+E(href)+'" data-confirm-project data-project-title="'+E(project.title)+'" aria-label="'+E('Open project: '+project.title)+'"><span class="software-project-image"><img src="'+E(src)+'" alt="'+E(caption)+'" loading="lazy"></span><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>View project '+uiIcon('right')+'</small></span></a>';
+  }).join('');
+  return cards?'<div class="software-project-gallery">'+cards+'</div>':'';
+ };
+ const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>'<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+(x.show_media===true?projectGallery(x.gallery):'')+'</div></details>').join('');
+ return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla · SOFiSTiK · PARIS · PLAXIS · SCAD Office / LIRA-SAPR','<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p><div class="software-list">'+list+'</div>');
 }
 function about(p){
  const groups=(p.about_sections||[]).filter(x=>x.title||x.body||x.points?.length);
@@ -544,13 +605,14 @@ async function main(){
  const names=['profile','projects','publications','education','software','achievements','additional'];
  const values=await Promise.all(names.map(n=>fetch('content/'+n+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(n+' '+r.status);return r.json()})));
  const d=Object.fromEntries(names.map((k,i)=>[k,values[i]]));
- $('#app').innerHTML=intro(d.profile,d.projects,d.publications)+research(d.profile,d.publications)+projects(d.projects)+education(d.education)+about(d.profile)+achievements(d.achievements)+software(d.software)+additional(d.additional);
+ $('#app').innerHTML=intro(d.profile,d.projects,d.publications)+research(d.profile,d.publications)+projects(d.projects)+education(d.education)+about(d.profile)+achievements(d.achievements)+software(d.software,d.projects)+additional(d.additional);
  $('#header-contact').href='#contact';
  $('#copyright-year').textContent=new Date().getFullYear();
  const safeInit=(name,fn)=>{try{fn()}catch(error){console.error('Portfolio '+name+' initialization failed:',error)}};
  safeInit('slideshow',()=>carouselStart(d.profile.showcase_autoplay));
  safeInit('CV links',()=>setupCvLinks(d.profile));
  safeInit('section controls',()=>setupDisclosures());
+ safeInit('project navigation',()=>setupProjectNavigation());
  safeInit('publication controls',()=>setupPublications());
  safeInit('case navigation',()=>{
   const openCase=()=>{

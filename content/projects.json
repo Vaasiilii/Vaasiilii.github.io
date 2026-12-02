@@ -1256,11 +1256,13 @@
       },
       {
         "url": "media/docs/container-tipper-hangar-sheet-02-frame-elevations-and-sections.pdf",
-        "label": "Frame elevations and sections · PDF"
+        "label": "Frame elevations and sections · PDF",
+        "highlight": true
       },
       {
         "url": "media/docs/container-tipper-hangar-sheet-03-steel-connections-and-joints.pdf",
-        "label": "Steel connections and joints · PDF"
+        "label": "Steel connections and joints · PDF",
+        "highlight": true
       },
       {
         "url": "media/docs/container-tipper-hangar-sheet-04-main-roof-truss-f1.pdf",
@@ -1285,6 +1287,43 @@
     "grouped_documents": true,
     "show_media": true,
     "featured": false,
+    "visible": true,
+    "drawing_previews_stacked": true
+  },
+  {
+    "slug": "industrial-floor-assessment",
+    "title": "Industrial Facility / Existing Floor Structural Assessment",
+    "kind": "Professional",
+    "discipline": "Existing structures · reinforced concrete · structural assessment",
+    "year": "2026",
+    "summary": "Assessment of an existing reinforced-concrete floor under temporary loading from moving an additional section of freeze-drying equipment.",
+    "role": "Performed the verification calculations for the existing reinforced-concrete beams and slab.",
+    "methods": "Existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
+    "challenge": "Determine whether the existing floor and its supporting beams can accommodate concentrated loads from a transport trolley carrying an additional freeze-drying unit.",
+    "approach": "Collected permanent and imposed loads, modelled the support reactions from the original four-roller, two-axle trolley, determined internal forces in the existing beams and slab, and checked the critical bending and shear effects. The alternative six-roller, three-axle arrangement was assessed as a way to reduce local loading.",
+    "outcome": "The slab bending check in the Mx direction governed the assessment. The technical conclusion recommends replacing the four-roller, two-axle trolley with a six-roller, three-axle arrangement.",
+    "cover_image": "media/images/floor-assessment-slab-bending-mx.webp",
+    "image_alt": "Bending-moment result Mx for the existing reinforced-concrete floor slab",
+    "calculations": [
+      {
+        "url": "media/images/floor-assessment-beam-internal-forces.webp",
+        "caption": "Internal-force diagrams for the existing supporting beams"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-bending-mx.webp",
+        "caption": "Slab bending moments Mx — governing verification"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-shear-qx.webp",
+        "caption": "Slab shear-force distribution Qx"
+      },
+      {
+        "url": "media/images/floor-assessment-slab-shear-qy.webp",
+        "caption": "Slab shear-force distribution Qy"
+      }
+    ],
+    "calculation_summary": "The governing check was slab bending in the Mx direction; the technical conclusion recommends a six-roller, three-axle trolley to reduce the local effect of the equipment load.",
+    "show_media": true,
     "visible": true
   }
 ]
