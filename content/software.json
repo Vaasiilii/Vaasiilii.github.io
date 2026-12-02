@@ -313,6 +313,16 @@
     "visible": true
   },
   {
+    "name": "Mathcad 14.1",
+    "category": "ENGINEERING CALCULATIONS",
+    "description": "Parametric worksheets for steel-member strength and stability checks",
+    "methods": "Axial-compression verification · section properties · member slenderness · stability checks",
+    "gallery": [],
+    "documents": [],
+    "show_media": false,
+    "visible": true
+  },
+  {
     "name": "LIRA-SAPR 2021",
     "category": "STRUCTURAL ANALYSIS",
     "description": "Structural analysis of timber and reinforced-concrete systems",
