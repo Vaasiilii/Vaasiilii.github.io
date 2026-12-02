@@ -366,14 +366,30 @@ function software(rows,projects){
  const projectBySlug=new Map((projects||[]).map(p=>[p.slug,p]));
  const projectGallery=items=>{
   const cards=(items||[]).map(item=>{
-   const src=url(item.url),project=projectBySlug.get(item.project_slug);
-   if(!src||!project)return '';
-   const caption=short(item.caption||project.title),href='#project-'+safeId(project.slug);
-   return '<a class="software-project-card" href="'+E(href)+'" data-confirm-project data-project-title="'+E(project.title)+'" aria-label="'+E('Open project: '+project.title)+'"><span class="software-project-image"><img src="'+E(src)+'" alt="'+E(caption)+'" loading="lazy"></span><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>View project '+uiIcon('right')+'</small></span></a>';
+   const src=url(item.url);
+   if(!src)return '';
+   const project=projectBySlug.get(item.project_slug);
+   const caption=short(item.caption||(project&&project.title)||'Software example');
+   if(project){
+    const href='#project-'+safeId(project.slug);
+    return '<a class="software-project-card" href="'+E(href)+'" data-confirm-project data-project-title="'+E(project.title)+'" aria-label="'+E('Open project: '+project.title)+'"><span class="software-project-image"><img src="'+E(src)+'" alt="'+E(caption)+'" loading="lazy"></span><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>View project '+uiIcon('right')+'</small></span></a>';
+   }
+   return '<div class="software-project-card is-image-only"><button type="button" class="software-project-image software-project-image-button" data-lightbox-src="'+E(src)+'" data-lightbox-caption="'+E(caption)+'" data-lightbox-alt="'+E(caption)+'" aria-label="'+E('Open image: '+caption)+'"><img src="'+E(src)+'" alt="'+E(caption)+'" loading="lazy"></button><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>Open image</small></span></div>';
   }).join('');
   return cards?'<div class="software-project-gallery">'+cards+'</div>':'';
  };
- const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>'<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+(x.show_media===true?projectGallery(x.gallery):'')+'</div></details>').join('');
+ const drawingPreviews=items=>{
+  const cards=(items||[]).filter(d=>url(d.url)).map(d=>{
+   const href=url(d.url),label=short(d.label||'Technical drawing').replace(/\s*·\s*PDF$/i,'');
+   return '<a class="project-document-card project-drawing-preview-card software-drawing-preview-card" href="'+E(href)+'" target="_blank" rel="noopener noreferrer" aria-label="'+E('Open PDF: '+label)+'"><span class="project-drawing-preview-frame" data-pdf-preview="'+E(href)+'"><canvas hidden aria-hidden="true"></canvas><span class="project-drawing-preview-status" aria-hidden="true">Loading drawing preview…</span></span><span class="project-drawing-preview-caption"><span class="project-document-title">'+E(label)+'</span><span class="project-document-open" aria-hidden="true">PDF '+uiIcon('external')+'</span></span></a>';
+  }).join('');
+  return cards?'<div class="project-document-grid project-drawing-grid software-drawing-grid">'+cards+'</div>':'';
+ };
+ const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>{
+  const gallery=x.show_media===true?projectGallery(x.gallery):'';
+  const drawings=x.show_media===true&&x.drawings?.length?'<div class="software-drawing-block"><h5 class="software-drawing-heading">'+E(x.drawings_title||'Technical drawings')+'</h5>'+drawingPreviews(x.drawings)+'</div>':'';
+  return '<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+gallery+drawings+'</div></details>';
+ }).join('');
  const hasProjectImages=(rows||[]).some(x=>x.visible!==false&&x.show_media===true&&(x.gallery||[]).some(item=>url(item.url)&&projectBySlug.has(item.project_slug)));
  return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla Structures · SOFiSTiK · SCAD Office · LIRA-SAPR 2021 · PLAXIS 2D · PARIS',(hasProjectImages?'<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p>':'')+'<div class="software-list">'+list+'</div>');
 }
