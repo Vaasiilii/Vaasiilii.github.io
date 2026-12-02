@@ -484,5 +484,167 @@
     "size_mb": 0.366,
     "bytes": 384188,
     "git_sha": "b98d13efc7eb662d9381bec0700537e08a8ec715"
+  },
+  {
+    "project": "fish-processing-facility-internal-gallery",
+    "source": "autocad-fish-processing-gallery-sheet-03.webp",
+    "site_path": "media/images/autocad-fish-processing-gallery-sheet-03.webp",
+    "size_mb": 0.722
+  },
+  {
+    "project": "fish-processing-facility-internal-gallery",
+    "source": "fish-processing-gallery-sofistik-model.webp",
+    "site_path": "media/images/fish-processing-gallery-sofistik-model.webp",
+    "size_mb": 0.253
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-deformed-model.webp",
+    "site_path": "media/images/container-tipper-hangar-deformed-model.webp",
+    "size_mb": 0.247
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-axial-force-n.webp",
+    "site_path": "media/images/container-tipper-hangar-axial-force-n.webp",
+    "size_mb": 0.354
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-bending-moment-my.webp",
+    "site_path": "media/images/container-tipper-hangar-bending-moment-my.webp",
+    "size_mb": 0.308
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-shear-force-qz.webp",
+    "site_path": "media/images/container-tipper-hangar-shear-force-qz.webp",
+    "size_mb": 0.244
+  },
+  {
+    "project": "industrial-floor-assessment",
+    "source": "floor-assessment-beam-internal-forces.webp",
+    "site_path": "media/images/floor-assessment-beam-internal-forces.webp",
+    "size_mb": 0.103
+  },
+  {
+    "project": "industrial-floor-assessment",
+    "source": "floor-assessment-slab-bending-mx.webp",
+    "site_path": "media/images/floor-assessment-slab-bending-mx.webp",
+    "size_mb": 0.168
+  },
+  {
+    "project": "industrial-floor-assessment",
+    "source": "floor-assessment-slab-shear-qx.webp",
+    "site_path": "media/images/floor-assessment-slab-shear-qx.webp",
+    "size_mb": 0.152
+  },
+  {
+    "project": "industrial-floor-assessment",
+    "source": "floor-assessment-slab-shear-qy.webp",
+    "site_path": "media/images/floor-assessment-slab-shear-qy.webp",
+    "size_mb": 0.16
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-model.webp",
+    "site_path": "media/images/road-culvert-revit-model.webp",
+    "size_mb": 0.256
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-embankment.webp",
+    "site_path": "media/images/road-culvert-revit-embankment.webp",
+    "size_mb": 0.046
+  },
+  {
+    "project": "steel-staircase-tekla-bim",
+    "source": "tekla-ladder-visualization-01.webp",
+    "site_path": "media/images/tekla-ladder-visualization-01.webp",
+    "size_mb": 0.048
+  },
+  {
+    "project": "steel-staircase-tekla-bim",
+    "source": "tekla-ladder-visualization-02.webp",
+    "site_path": "media/images/tekla-ladder-visualization-02.webp",
+    "size_mb": 0.044
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-deformed-model.webp",
+    "site_path": "media/images/bridge-support-deformed-model.webp",
+    "size_mb": 0.366
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-complete-drawing-set-6-sheets.pdf",
+    "site_path": "media/docs/container-tipper-hangar-complete-drawing-set-6-sheets.pdf",
+    "size_mb": 1.172
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-01-column-layout-and-structural-plans.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-01-column-layout-and-structural-plans.pdf",
+    "size_mb": 0.199
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-02-frame-elevations-and-sections.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-02-frame-elevations-and-sections.pdf",
+    "size_mb": 0.308
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-03-steel-connections-and-joints.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-03-steel-connections-and-joints.pdf",
+    "size_mb": 0.091
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-04-main-roof-truss-f1.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-04-main-roof-truss-f1.pdf",
+    "size_mb": 0.397
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-05-secondary-truss-pf1.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-05-secondary-truss-pf1.pdf",
+    "size_mb": 0.051
+  },
+  {
+    "project": "container-tipper-hangar",
+    "source": "container-tipper-hangar-sheet-06-reinforced-concrete-base-slab.pdf",
+    "site_path": "media/docs/container-tipper-hangar-sheet-06-reinforced-concrete-base-slab.pdf",
+    "size_mb": 0.134
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-sheet-01-visualisation.pdf",
+    "site_path": "media/docs/road-culvert-revit-sheet-01-visualisation.pdf",
+    "size_mb": 0.561
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-sheet-02-plans.pdf",
+    "site_path": "media/docs/road-culvert-revit-sheet-02-plans.pdf",
+    "size_mb": 0.076
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-sheet-03-cross-section.pdf",
+    "site_path": "media/docs/road-culvert-revit-sheet-03-cross-section.pdf",
+    "size_mb": 0.078
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-sheet-04-longitudinal-section.pdf",
+    "site_path": "media/docs/road-culvert-revit-sheet-04-longitudinal-section.pdf",
+    "size_mb": 0.105
+  },
+  {
+    "project": "road-culvert-revit-bim",
+    "source": "road-culvert-revit-sheet-05-component-details.pdf",
+    "site_path": "media/docs/road-culvert-revit-sheet-05-component-details.pdf",
+    "size_mb": 0.028
   }
 ]
