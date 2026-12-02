@@ -642,5 +642,178 @@
         "Reinstate pavement, footpaths and landscaping"
       ]
     }
+  },
+  {
+    "slug": "concrete-bridge-construction",
+    "title": "Prestressed Concrete Bridge / Construction Technology",
+    "kind": "Academic",
+    "discipline": "Bridge construction methods · temporary steelworks · finite-element analysis",
+    "year": "2025",
+    "summary": "Construction-method comparison for a prestressed concrete box-girder bridge across a ravine, with a 180 m central span. Detailed design and verification of the temporary steel bracket system for the selected cantilever concreting method.",
+    "role": "Individual academic course project — construction technology for reinforced-concrete bridges.",
+    "methods": "SOFiSTiK Structural Desktop · SOFiPLUS-X · ASE / TEDDY · Combine Results · construction sequencing · temporary steelwork design",
+    "challenge": "Compare construction methods for a five-span prestressed concrete box-girder bridge with a variable-depth section (9 m at supports and 5 m at midspan), and design temporary works for the selected method.",
+    "approach": "Compared cantilever erection of precast segments (five stages) with cast-in-place balanced cantilever construction (three stages). Developed construction sequences, site preparation and quantities of temporary works. Built a finite-element model of the temporary bracket system in SOFiSTiK, applied characteristic and design loads, combined results, and checked the crossbeam and brace for strength and the brace for stability.",
+    "outcome": "Cast-in-place cantilever construction was selected in the course report due to equipment cost and procurement risks associated with precast segment erection. The reported strength checks for the 60B1 crossbeam and 35B1 brace, and the brace stability check, satisfy the stated resistance criteria.",
+    "cover_image": "media/images/concrete-bridge-calculation-01.webp",
+    "image_alt": "SOFiSTiK finite-element model of the temporary steel bracket system",
+    "calculations": [
+      {
+        "url": "media/images/concrete-bridge-calculation-01.webp",
+        "caption": "Finite-element model of the temporary steel bracket system",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-02.webp",
+        "caption": "Characteristic loads from precast concrete segments",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-03.webp",
+        "caption": "Design loads from precast concrete segments",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-04.webp",
+        "caption": "Characteristic self-weight of the bracket system",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-05.webp",
+        "caption": "Design self-weight of the bracket system",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-06.webp",
+        "caption": "Deformed model under concrete segment self-weight (display scale 1:100)",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-07.webp",
+        "caption": "Deformed model under bracket self-weight (display scale 10000:1)",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-08.webp",
+        "caption": "Bending moments — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-09.webp",
+        "caption": "Bending moments — design loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-10.webp",
+        "caption": "Shear forces — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-11.webp",
+        "caption": "Shear forces — design loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-12.webp",
+        "caption": "Axial forces — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-13.webp",
+        "caption": "Axial forces — design loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-14.webp",
+        "caption": "Crossbeam and brace bending moments — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-15.webp",
+        "caption": "Crossbeam and brace bending moments — design loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-16.webp",
+        "caption": "Crossbeam and brace shear forces — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-17.webp",
+        "caption": "Crossbeam and brace shear forces — design loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-18.webp",
+        "caption": "Crossbeam and brace axial forces — characteristic loads",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/concrete-bridge-calculation-19.webp",
+        "caption": "Crossbeam and brace axial forces — design loads",
+        "white_canvas": true
+      }
+    ],
+    "calculation_software": "SOFiSTiK — SOFiPLUS-X Modeling, Structural Desktop, ASE / TEDDY and Combine Results.",
+    "calculation_summary": "The report uses a characteristic segment load of 616.38 kN and a design segment load of 678.01 kN, distributed between two transverse support points. The temporary steel bracket uses 15KhSND steel with a 60B1 crossbeam and 35B1 brace.",
+    "calculation_results": [
+      {
+        "group": "Temporary works · crossbeam 60B1",
+        "check": "Combined normal stress",
+        "result": "264.54 MPa",
+        "limit": "295.00 MPa",
+        "utilisation": "89.7%",
+        "location": "Explanatory note, Table 6.3.2.1."
+      },
+      {
+        "group": "Temporary works · brace 35B1",
+        "check": "Combined normal stress (absolute value)",
+        "result": "185.94 MPa",
+        "limit": "295.00 MPa",
+        "utilisation": "63.0%",
+        "location": "Explanatory note, Table 6.3.2.1."
+      },
+      {
+        "group": "Temporary works · brace 35B1",
+        "check": "Stability (absolute stress)",
+        "result": "137.90 MPa",
+        "limit": "185.26 MPa",
+        "utilisation": "74.4%",
+        "location": "Explanatory note, Table 6.3.4.1."
+      }
+    ],
+    "calculation_note": "Values are reported academic design checks, not independent verification. Utilisation is calculated as the absolute reported stress divided by the stated resistance.",
+    "drawings": [
+      {
+        "label": "Variant 01 — cantilever erection of precast segments",
+        "url": "media/docs/concrete-bridge-drawing-01.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Variant 02 — cast-in-place cantilever construction (selected)",
+        "url": "media/docs/concrete-bridge-drawing-02.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Temporary bracket system — layout, sections and connection details",
+        "url": "media/docs/concrete-bridge-drawing-03.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Complete drawing set",
+        "url": "media/docs/concrete-bridge-drawings-all.pdf"
+      }
+    ],
+    "documents": [
+      {
+        "label": "Explanatory note — concrete bridge construction technology (26 pages)",
+        "url": "media/docs/concrete-bridge-explanatory-note.pdf"
+      }
+    ],
+    "grouped_documents": true,
+    "featured": false,
+    "visible": true,
+    "show_media": true,
+    "gallery_carousel": true
   }
 ]
