@@ -210,6 +210,22 @@ function research(p,pubs){
  const abstractSection=abstractCards?'<div class="subsection-head conference-abstract-head"><h3>Conference abstracts</h3></div><ol class="paper-list paper-list-abstracts">'+abstractCards+'</ol>':'';
  return '<section class="site-section" id="research">'+heading('I','Research')+'<div class="intro-two"><p class="section-lead">'+E(p.research_statement)+'</p><p class="section-note">'+E(p.research_note)+'</p></div><div class="topic-list">'+topics+'</div><div class="subsection-head"><h3>Publications</h3></div><ol class="paper-list">'+paperCards+'</ol>'+abstractSection+'</section>'
 }
+function floorAssessmentResults(x){
+ const rows=x.calculation_results||[];
+ const table=(items)=>items.length?'<div class="floor-assessment-table-wrap"><table class="floor-assessment-table"><thead><tr><th scope="col">Section / check</th><th scope="col">Calculated action</th><th scope="col">Resistance</th><th scope="col">Utilisation</th><th scope="col">Reserve</th></tr></thead><tbody>'+items.map(r=>'<tr'+(r.check==='Bending moment Mx'?' class="is-governing"':'')+'><th scope="row">'+E(r.check)+'</th><td>'+E(r.result)+'</td><td>'+E(r.limit||'—')+'</td><td>'+E(r.utilisation||'—')+'</td><td>'+E(r.reserve||'—')+'</td></tr>').join('')+'</tbody></table></div>':'';
+ const beams=rows.filter(r=>r.group==='Beams');
+ const slab=rows.filter(r=>r.group==='Slab');
+ const other=rows.filter(r=>r.group==='Additional slab actions');
+ return '<div class="floor-assessment-results-inner">'+
+  '<div class="floor-assessment-governing"><span>Governing verification</span><strong>Slab bending Mx · 20.0 / 25.19 kN·m</strong><small>79.4% utilisation · 20% remaining reserve</small></div>'+
+  (x.calculation_summary?'<p class="floor-assessment-summary">'+E(x.calculation_summary)+'</p>':'')+
+  (beams.length?'<h5>Existing beams · Bm1 and Bm2</h5>'+table(beams):'')+
+  (slab.length?'<h5>Reinforced-concrete slab</h5>'+table(slab):'')+
+  (other.length?'<p class="floor-assessment-other"><strong>Other reported slab actions:</strong> '+other.map(r=>E(r.check)+': '+E(r.result)).join('; ')+'. No separate resistance comparison is provided for these components in the source summary.</p>':'')+
+  (x.outcome?'<p class="floor-assessment-recommendation"><strong>Report recommendation:</strong> '+E(x.outcome)+'</p>':'')+
+  (x.calculation_note?'<p class="floor-assessment-note">'+E(x.calculation_note)+'</p>':'')+
+ '</div>';
+}
 function mediaOf(x){
  if(x.show_media!==true)return '';
  const imageCards=(items,kind,label)=>{
@@ -262,13 +278,15 @@ function mediaOf(x){
  const calculationImages=imageCards(x.calculations,'technical','Calculation illustrations');
  const softwareNote=x.calculation_software?'<p class="project-calculation-software"><strong>Calculation software:</strong> '+E(x.calculation_software)+'</p>':'';
  const calculations=calculationImages?softwareNote+calculationImages:'';
- const resultCards=(x.calculation_results||[]).map(r=>{
-  const metrics=[['Result',r.result],['Limit',r.limit],['Utilisation',r.utilisation],['Settlement',r.settlement]].filter(v=>v[1]).map(([label,value])=>'<div class="project-result-metric"><small>'+E(label)+'</small><strong>'+E(value)+'</strong></div>').join('');
+ const resultRows=x.slug==='industrial-floor-assessment'?[]:(x.calculation_results||[]);
+  const resultCards=resultRows.map(r=>{
+  const metrics=[['Result',r.result],['Limit',r.limit],['Utilisation',r.utilisation],['Reserve',r.reserve],['Settlement',r.settlement]].filter(v=>v[1]).map(([label,value])=>'<div class="project-result-metric"><small>'+E(label)+'</small><strong>'+E(value)+'</strong></div>').join('');
   return '<article class="project-result-card"><span class="project-result-group">'+E(r.group||'')+'</span><h5>'+E(r.check||'')+'</h5><div class="project-result-metrics">'+metrics+'</div><p class="project-result-location">'+E(r.location||'')+'</p></article>';
  }).join('');
  const resultSummary=x.calculation_summary?'<p class="project-results-summary">'+E(x.calculation_summary)+'</p>':'';
  const resultNote=x.calculation_note?'<p class="project-results-note">'+E(x.calculation_note)+'</p>':'';
  const results=resultCards?resultSummary+'<div class="project-results-grid">'+resultCards+'</div>'+resultNote:'';
+  const floorResults=x.slug==='industrial-floor-assessment'?floorAssessmentResults(x):'';
  const drawings=fileCards(x.drawings);
  const documents=fileCards(x.documents);
  const presentation=x.presentation&&url(x.presentation.url)?fileCards([x.presentation]):'';
@@ -313,6 +331,7 @@ function mediaOf(x){
   section('Visualisations',visualisations,'visualisations-section'),
   section('Design alternatives',designAlternativeMedia,'design-alternatives-section'),
   section('Calculation illustrations',calculations,'calculations-section'),
+  floorResults?section('Assessment results',floorResults,'floor-assessment-results'):'',
   groupedDocuments?section('Technical drawings',selected,'drawings-section'):'',
   disclosure('Critical calculation results',results,'results-section project-results-disclosure'),
   groupedDocuments?disclosure('Project documents',grouped,'project-documents-section'):section('Technical drawings',drawings,'drawings-section'),
@@ -356,7 +375,7 @@ function software(rows,projects){
  };
  const list=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>'<details class="software-entry"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+(x.show_media===true?projectGallery(x.gallery):'')+'</div></details>').join('');
  const hasProjectImages=(rows||[]).some(x=>x.visible!==false&&x.show_media===true&&(x.gallery||[]).some(item=>url(item.url)&&projectBySlug.has(item.project_slug)));
- return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla · SOFiSTiK · PLAXIS · SCAD Office / LIRA-SAPR',(hasProjectImages?'<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p>':'')+'<div class="software-list">'+list+'</div>');
+ return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla Structures · SOFiSTiK · SCAD Office · LIRA-SAPR 2021 · PLAXIS 2D · PARIS',(hasProjectImages?'<p class="software-navigation-note">Select a project image to open the related case. The site will ask for confirmation before navigating.</p>':'')+'<div class="software-list">'+list+'</div>');
 }
 function about(p){
  const groups=(p.about_sections||[]).filter(x=>x.title||x.body||x.points?.length);
