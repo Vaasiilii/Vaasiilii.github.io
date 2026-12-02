@@ -167,12 +167,12 @@ function mediaOf(x){
   const cards=valid.map(g=>{
    const src=url(g.url),caption=short(g.caption||x.title||'Project image');
    const image='<img alt="'+E(caption)+'" src="'+E(src)+'" loading="lazy">';
-   const media=g.white_canvas===true?'<span class="evidence-image-frame">'+image+'</span>':image;
+   const media='<span class="evidence-image-frame'+(g.white_canvas===true||kind==='technical'?' is-paper':' is-photo')+'">'+image+'</span>';
    return '<button type="button" class="evidence-image '+(kind==='technical'?'is-technical':'')+'" data-lightbox-src="'+E(src)+'" data-lightbox-caption="'+E(caption)+'" data-lightbox-alt="'+E(caption)+'" aria-label="Open image full screen: '+E(caption)+'">'+media+'<small>'+E(caption)+'</small></button>';
   }).join('');
   if(!cards)return '';
   if(x.gallery_carousel===true&&valid.length<=4)return '<div class="evidence-gallery is-grid-two">'+cards+'</div>';
-  if(x.gallery_carousel!==true||valid.length<2)return '<div class="evidence-gallery">'+cards+'</div>';
+  if(x.gallery_carousel!==true||valid.length<2)return '<div class="evidence-gallery is-grid-two">'+cards+'</div>';
   return '<div class="evidence-carousel" role="region" aria-roledescription="carousel" aria-label="'+E(label||'Project images')+'"><div class="evidence-gallery evidence-carousel-track" tabindex="0" aria-label="Browse images with arrow keys or swipe">'+cards+'</div><div class="evidence-carousel-controls"><span class="evidence-carousel-count" aria-live="polite">1 / '+valid.length+'</span><div class="evidence-carousel-buttons"><button type="button" class="evidence-carousel-prev" aria-label="Previous image" disabled>'+uiIcon('left')+'</button><button type="button" class="evidence-carousel-next" aria-label="Next image">'+uiIcon('right')+'</button></div></div></div>';
  };
  const fileCards=(items)=>{
@@ -283,8 +283,9 @@ function projects(rows){
 function education(rows){
  const cards=(rows||[]).filter(x=>x.visible!==false).map((x,i)=>{
  const courses=(x.subjects||[]).map(s=>'<li>'+E(short(s))+'</li>').join(''),competences=(x.competencies||[]).map(s=>'<li>'+E(short(s))+'</li>').join('');
- const doc=x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.diploma_url))+'#toolbar=0" title="Diploma preview: '+E(x.qualification)+'" loading="lazy"></iframe><a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open diploma '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
- return '<details class="education-entry"><summary><span class="education-date">'+E(x.period)+'</span><span class="edu-primary"><span class="education-title">'+E(x.qualification)+'</span><span class="education-institution">'+E(x.institution)+'</span><span class="education-description">'+E(short(x.details))+'</span></span><span class="plus" aria-hidden="true"></span></summary><div class="education-expanded"><div class="education-learning">'+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div><div class="education-diploma">'+doc+'</div></div></details>'
+ const ongoing=x.in_progress===true||/present|current|ongoing/i.test(x.period||'');
+ const doc=ongoing?'':x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.diploma_url))+'#toolbar=0" title="Diploma preview: '+E(x.qualification)+'" loading="lazy"></iframe><a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open diploma '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
+ return '<details class="education-entry"><summary><span class="education-date">'+E(x.period)+'</span><span class="edu-primary"><span class="education-title">'+E(x.qualification)+'</span><span class="education-institution">'+E(x.institution)+'</span><span class="education-description">'+E(short(x.details))+'</span></span><span class="plus" aria-hidden="true"></span></summary><div class="education-expanded'+(ongoing?' is-ongoing':'')+'"><div class="education-learning">'+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div>'+(doc?'<div class="education-diploma">'+doc+'</div>':'')+'</div></details>'
  }).join('');
  return collapsible('III','Education','education','Specialist degree with honours · Postgraduate studies · Professional retraining','<div class="education-list">'+cards+'</div>')
 }
