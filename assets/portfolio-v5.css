@@ -1404,3 +1404,117 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 .project-drawing-preview-frame canvas{
  box-shadow:none;
 }
+
+/* Shared project media system — native proportions, wall-mounted photographs,
+   transparent technical sheets and one restrained interaction across all cases. */
+:root{--project-media-gap:clamp(20px,2.6vw,38px);--project-media-motion:280ms cubic-bezier(.2,.75,.25,1)}
+.project-media-section .evidence-gallery:not(.evidence-carousel-track):not(.evidence-file-list){
+ grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--project-media-gap);align-items:start
+}
+.project-media-section .evidence-image,.case-study .evidence-image{
+ min-width:0;background:transparent;border:0;overflow:visible;
+ transition:transform var(--project-media-motion),color var(--project-media-motion)
+}
+.project-media-section .evidence-image-frame,.case-study .evidence-image-frame{
+ display:flex;justify-content:center;align-items:flex-start;
+ width:100%;height:auto;aspect-ratio:auto;max-height:none;overflow:visible;
+ background:transparent!important;border:0!important;padding:0!important
+}
+.project-media-section .evidence-image img,.case-study .evidence-image img{
+ display:block;width:auto;max-width:100%;height:auto;aspect-ratio:auto;
+ max-height:480px;object-fit:contain;margin:0 auto;background:transparent!important;
+ padding:0!important;border:0!important;transform:none;
+ transition:transform var(--project-media-motion),box-shadow var(--project-media-motion)
+}
+.project-media-section .evidence-image-frame.is-photo img,.case-study .evidence-image-frame.is-photo img{
+ mix-blend-mode:normal;box-shadow:0 7px 20px rgba(25,34,39,.10)
+}
+.project-media-section .evidence-image-frame.is-paper img,.case-study .evidence-image-frame.is-paper img,
+.case-study .case-drawing .evidence-image img,.case-study .case-plan img{
+ mix-blend-mode:multiply;box-shadow:none!important
+}
+.project-media-section .evidence-image small,.case-study .evidence-image small{
+ margin-top:10px;font-size:12px;line-height:1.5;color:var(--muted);
+ transition:color var(--project-media-motion)
+}
+.project-media-section .evidence-gallery.evidence-carousel-track{
+ --gallery-visible:2;gap:var(--project-media-gap);padding:7px 4px 16px
+}
+.project-media-section .evidence-carousel-track>.evidence-image{
+ flex:0 0 calc((100% - var(--project-media-gap))/2)
+}
+.project-media-section .evidence-carousel-track .evidence-image-frame{min-height:0}
+.case-study .case-context .evidence-gallery:not(.evidence-carousel-track),
+.case-study .case-model .evidence-gallery:not(.evidence-carousel-track){grid-template-columns:minmax(0,1fr)}
+.case-study .case-context .evidence-image img{max-height:none}
+.case-study .case-context .evidence-image,.case-study .case-context-column:last-child .case-drawing{
+ transform:none
+}
+.case-study .case-context-column:last-child .case-drawing .evidence-image{width:100%;margin:0}
+.case-study .case-drawing>.evidence-image img{max-height:740px;width:auto;max-width:100%}
+.case-study .case-variant .case-plan img{max-height:420px;width:auto;max-width:100%}
+.project-drawing-grid .project-drawing-preview-card,.case-variant-sheet .project-drawing-preview-card{
+ background:transparent!important;border:0!important;box-shadow:none!important;
+ overflow:visible;padding:0;min-height:0
+}
+.project-drawing-preview-frame,.case-variant-sheet .project-drawing-preview-frame{
+ background:transparent!important;border:0!important;aspect-ratio:auto!important;
+ min-height:0;overflow:visible
+}
+.project-drawing-preview-frame:not(.is-preview-unavailable){min-height:72px}
+.project-drawing-preview-frame canvas{
+ width:auto;height:auto;max-width:100%;max-height:740px;object-fit:contain;
+ margin:0 auto;mix-blend-mode:multiply;background:transparent!important;box-shadow:none!important
+}
+.project-drawing-preview-frame.is-preview-unavailable{min-height:90px}
+.project-drawing-preview-caption,.case-variant-sheet .project-drawing-preview-caption{
+ padding:10px 0 0;gap:12px
+}
+.project-media-section .project-document-card:not(.project-drawing-preview-card){
+ background:transparent;border:1px solid var(--line);
+ transition:transform var(--project-media-motion),border-color var(--project-media-motion),box-shadow var(--project-media-motion),color var(--project-media-motion)
+}
+.project-media-section .evidence-document,.case-document-link{
+ transition:color var(--project-media-motion),border-color var(--project-media-motion),transform var(--project-media-motion)
+}
+.education-expanded.is-ongoing{grid-template-columns:minmax(0,1fr)}
+@media(hover:hover) and (pointer:fine){
+ .project-media-section .evidence-image:hover,.project-media-section .evidence-image:focus-visible,
+ .case-study .evidence-image:hover,.case-study .evidence-image:focus-visible,
+ .project-drawing-grid .project-drawing-preview-card:hover,.project-drawing-grid .project-drawing-preview-card:focus-visible{
+  transform:translateY(-3px);z-index:2
+ }
+ .project-media-section .evidence-image:hover img,.project-media-section .evidence-image:focus-visible img,
+ .case-study .evidence-image:hover img,.case-study .evidence-image:focus-visible img,
+ .project-drawing-preview-card:hover canvas,.project-drawing-preview-card:focus-visible canvas{
+  transform:scale(1.012)
+ }
+ .project-media-section .evidence-image:hover .is-photo img,.project-media-section .evidence-image:focus-visible .is-photo img,
+ .case-study .evidence-image:hover .is-photo img,.case-study .evidence-image:focus-visible .is-photo img{
+  box-shadow:0 12px 28px rgba(25,34,39,.15)
+ }
+ .project-media-section .project-document-card:not(.project-drawing-preview-card):hover,
+ .project-media-section .project-document-card:not(.project-drawing-preview-card):focus-visible{
+  transform:translateY(-3px);box-shadow:0 8px 20px rgba(25,34,39,.08)
+ }
+ .project-media-section .evidence-image:hover small,.project-media-section .evidence-image:focus-visible small,
+ .project-drawing-preview-card:hover .project-document-title,.project-drawing-preview-card:focus-visible .project-document-title{
+  color:var(--accent)
+ }
+ .case-study .case-context-column:last-child .case-drawing:hover,.case-study .case-context-column:last-child .case-drawing:focus-within{transform:none}
+ .case-study .case-variant .case-plan:hover{box-shadow:none}
+}
+@media(max-width:780px){
+ .project-media-section .evidence-gallery:not(.evidence-carousel-track):not(.evidence-file-list){grid-template-columns:minmax(0,1fr)}
+ .project-media-section .evidence-gallery.evidence-carousel-track{--gallery-visible:1;gap:16px}
+ .project-media-section .evidence-carousel-track>.evidence-image{flex-basis:100%}
+ .project-media-section .evidence-image img,.case-study .evidence-image img{max-height:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .project-media-section .evidence-image,.project-media-section .evidence-image img,
+ .case-study .evidence-image,.case-study .evidence-image img,.case-study .case-drawing,
+ .project-drawing-preview-card,.project-drawing-preview-frame canvas,
+ .project-media-section .project-document-card,.project-media-section .evidence-document,.case-document-link{
+  transition:none!important;transform:none!important
+ }
+}
