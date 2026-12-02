@@ -815,5 +815,170 @@
     "visible": true,
     "show_media": true,
     "gallery_carousel": true
+  },
+  {
+    "slug": "bridge-substructure-pier-abutment-design",
+    "title": "Bridge Substructures / Pier & Abutment Design",
+    "kind": "Academic",
+    "discipline": "Bridge engineering · reinforced concrete · prestressed concrete · pile foundations",
+    "year": "2024",
+    "summary": "Course project for a bridge with prestressed-concrete spans. Three intermediate-pier schemes and three abutment schemes were compared; the selected support arrangements were developed through load collection, pile-foundation calculations and reinforced-concrete member design.",
+    "role": "Individual academic course project — bridge support design, SPbGASU, 2024.",
+    "methods": "SOFiSTiK Report · finite-element analysis · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete pier columns.",
+    "challenge": "Develop and compare three alternatives for intermediate pier No. 4 and three alternatives for abutment No. 9. Select feasible arrangements and verify the selected intermediate support under permanent, traffic, pedestrian and environmental actions.",
+    "approach": "Compared three intermediate-pier schemes and three abutment schemes. Selected intermediate-pier Variant 1, a precast-monolithic three-column arrangement with a prestressed cap beam, based on the report's cost and constructability assessment. Selected abutment Variant 1, a backfilled trestle-type support, because it had the lowest reported construction cost; Variant 3 used only 0.98 m³ less concrete but was reported as four times more expensive. Collected permanent actions, A14 and N14 traffic loads, pedestrian loading, braking, wind, ice and vessel-impact actions. Built SOFiSTiK calculation models for the cap beam and pier columns and checked the pile foundation, cap beam and columns.",
+    "outcome": "For the selected intermediate support, the report states that the pile-foundation settlement is 0.687 cm against an allowable 8.62 cm. The cap-beam shear-resistance check and pier-column section-strength check are also reported as satisfied. The selected pier and abutment arrangements are documented in the drawing album.",
+    "cover_image": "media/images/bridge-support-visualisation-pier.webp",
+    "image_alt": "Three-dimensional visualisation of the selected intermediate bridge pier, Variant 1.",
+    "gallery": [
+      {
+        "url": "media/images/bridge-support-visualisation-pier.webp",
+        "caption": "Selected intermediate pier — three-dimensional visualisation, Variant 1"
+      },
+      {
+        "url": "media/images/bridge-support-visualisation-abutment.webp",
+        "caption": "Selected abutment — three-dimensional visualisation, Variant 1"
+      }
+    ],
+    "design_alternative_drawings": [
+      {
+        "label": "Intermediate pier No. 4 — Variant 1 (selected; general arrangement)",
+        "url": "media/docs/bridge-support-sheet-02-general-arrangement.pdf"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-03-pier-variant-02.pdf"
+      },
+      {
+        "label": "Intermediate pier No. 4 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-04-pier-variant-03.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 1 (selected)",
+        "url": "media/docs/bridge-support-sheet-05-abutment-variant-01.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 2",
+        "url": "media/docs/bridge-support-sheet-06-abutment-variant-02.pdf"
+      },
+      {
+        "label": "Abutment No. 9 — Variant 3",
+        "url": "media/docs/bridge-support-sheet-07-abutment-variant-03.pdf"
+      }
+    ],
+    "calculations": [
+      {
+        "url": "media/images/bridge-support-cap-beam-loads.webp",
+        "caption": "SOFiSTiK model — load arrangement on the intermediate-support cap beam",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-column-loads.webp",
+        "caption": "SOFiSTiK model — load arrangement for the pier columns",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-column-permanent-loads.webp",
+        "caption": "SOFiSTiK model — permanent-load arrangement for the pier columns",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-deformed-model.webp",
+        "caption": "Deformed finite-element model of the intermediate support",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-cap-beam-moment.webp",
+        "caption": "Bending-moment diagram My — cap beam",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-cap-beam-shear.webp",
+        "caption": "Shear-force diagram Qy — cap beam",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-column-moment.webp",
+        "caption": "Bending-moment diagram My — pier columns",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/bridge-support-column-axial.webp",
+        "caption": "Axial-force diagram N — pier columns",
+        "white_canvas": true
+      }
+    ],
+    "calculation_software": "SOFiSTiK — finite-element analysis and structural-force extraction for the intermediate-support cap beam and columns.",
+    "calculation_summary": "The selected intermediate pier is checked under permanent actions, A14 and N14 traffic loads, pedestrian loading, braking, wind, ice and vessel impact. The pile-foundation calculation considers 40 composite driven piles with a 350 × 350 mm section and a length of 10.5 m. The report also develops the prestressed-concrete cap beam and reinforced-concrete pier-column checks.",
+    "calculation_results": [
+      {
+        "group": "Pile foundation · settlement",
+        "check": "Calculated settlement",
+        "result": "6.87 mm",
+        "limit": "86.2 mm",
+        "utilisation": "8.0%",
+        "location": "Explanatory note, p. 51. The report states that the settlement is below the allowable value."
+      },
+      {
+        "group": "Pile foundation · governing load",
+        "check": "Maximum axial force in the outer pile",
+        "result": "445.237 kN",
+        "location": "Load combination No. 3; explanatory note, p. 45."
+      },
+      {
+        "group": "Cap beam · shear resistance",
+        "check": "Shear-resistance verification",
+        "result": "3,920.16 kN",
+        "limit": "3,786.0 kN",
+        "utilisation": "96.6%",
+        "location": "Explanatory note, p. 66. Reported resistance exceeds the design shear force."
+      },
+      {
+        "group": "Pier column · section strength",
+        "check": "Section-strength verification",
+        "result": "3,916.41 kN·m",
+        "limit": "3,965.37 kN·m",
+        "utilisation": "98.8%",
+        "location": "Explanatory note, p. 79. The report states that the strength condition is satisfied."
+      }
+    ],
+    "calculation_note": "Values are transcribed from the 2024 course report. Utilisation for the cap-beam shear and pier-column strength checks is calculated from the reported inequalities. These are academic design results and have not been independently re-verified.",
+    "drawings": [
+      {
+        "label": "Prestressing layout, reinforcement rows and anchorage details",
+        "url": "media/docs/bridge-support-sheet-08-prestressing.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Cap-beam formwork drawing",
+        "url": "media/docs/bridge-support-sheet-09-cap-beam-formwork.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Cap-beam reinforcement — blocks R1, R2 and R3",
+        "url": "media/docs/bridge-support-sheet-10-cap-beam-reinforcement.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Pier-column reinforcement scheme and reinforcement schedule",
+        "url": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf",
+        "highlight": true
+      }
+    ],
+    "documents": [
+      {
+        "label": "Complete drawing album — 14-page PDF",
+        "url": "media/docs/bridge-support-drawings-all.pdf"
+      },
+      {
+        "label": "Explanatory note — bridge support design, 95-page PDF",
+        "url": "media/docs/bridge-support-explanatory-note.pdf"
+      }
+    ],
+    "grouped_documents": true,
+    "featured": false,
+    "visible": true,
+    "show_media": true,
+    "gallery_carousel": true
   }
 ]
