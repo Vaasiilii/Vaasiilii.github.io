@@ -1215,5 +1215,76 @@
     "visible": true,
     "show_media": true,
     "gallery_carousel": true
+  },
+  {
+    "slug": "container-tipper-hangar",
+    "title": "Container Tipper Hangar / Steel Frame & Foundation Design",
+    "kind": "Professional",
+    "discipline": "Industrial structures · structural steel · reinforced-concrete foundations",
+    "year": "2026",
+    "summary": "Structural design of a dedicated steel hangar for a container tipper at an existing industrial site, coordinated with adjacent road widening and existing underground services.",
+    "role": "Structural design and calculation of the steel frame, roof trusses, connections and foundation slab.",
+    "methods": "Steel frame design · roof truss analysis · connection detailing · reinforced-concrete base slab · finite-element analysis",
+    "challenge": "Develop a structural arrangement within a constrained industrial site while accounting for adjacent road widening and the existing sewer alignment.",
+    "approach": "Developed the column layout, structural framing and roof-truss arrangement; detailed steel connections and the reinforced-concrete base slab. Prepared calculation illustrations for axial forces, bending moments, shear forces and deformations.",
+    "outcome": "Prepared a six-sheet structural drawing package and calculation illustrations for the steel frame and roof system. The available material does not include a final equipment-clearance verification or comparative site-layout assessment.",
+    "cover_image": "media/images/container-tipper-hangar-deformed-model.webp",
+    "image_alt": "Finite-element deformation view of the container tipper hangar steel frame",
+    "calculations": [
+      {
+        "url": "media/images/container-tipper-hangar-deformed-model.webp",
+        "caption": "Steel-frame deformation model"
+      },
+      {
+        "url": "media/images/container-tipper-hangar-axial-force-n.webp",
+        "caption": "Axial-force distribution · N"
+      },
+      {
+        "url": "media/images/container-tipper-hangar-bending-moment-my.webp",
+        "caption": "Bending-moment distribution · My"
+      },
+      {
+        "url": "media/images/container-tipper-hangar-shear-force-qz.webp",
+        "caption": "Shear-force distribution · Qz"
+      }
+    ],
+    "drawings": [
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-01-column-layout-and-structural-plans.pdf",
+        "label": "Column layout and structural plans · PDF",
+        "highlight": true
+      },
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-02-frame-elevations-and-sections.pdf",
+        "label": "Frame elevations and sections · PDF"
+      },
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-03-steel-connections-and-joints.pdf",
+        "label": "Steel connections and joints · PDF"
+      },
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-04-main-roof-truss-f1.pdf",
+        "label": "Main roof truss F1 · PDF",
+        "highlight": true
+      },
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-05-secondary-truss-pf1.pdf",
+        "label": "Secondary truss PF1 · PDF"
+      },
+      {
+        "url": "media/docs/container-tipper-hangar-sheet-06-reinforced-concrete-base-slab.pdf",
+        "label": "Reinforced-concrete base slab · PDF"
+      }
+    ],
+    "documents": [
+      {
+        "url": "media/docs/container-tipper-hangar-complete-drawing-set-6-sheets.pdf",
+        "label": "Complete structural drawing set · 6 sheets · PDF"
+      }
+    ],
+    "grouped_documents": true,
+    "show_media": true,
+    "featured": false,
+    "visible": true
   }
 ]
