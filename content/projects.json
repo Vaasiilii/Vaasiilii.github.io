@@ -980,5 +980,240 @@
     "visible": true,
     "show_media": true,
     "gallery_carousel": true
+  },
+  {
+    "slug": "timber-chapel-structural-design",
+    "title": "Timber Chapel / Structural Design & Analysis",
+    "kind": "Professional",
+    "discipline": "Timber structures · structural engineering · temporary buildings",
+    "summary": "Structural design of a temporary single-storey timber chapel at Mitrofanevskoye Cemetery in Saint Petersburg. The scope covers the timber frame, roof trusses, bracing, connection details and shallow foundation arrangement.",
+    "role": "Structural design, structural analysis and preparation of working drawings.",
+    "challenge": "Develop a stable timber structural system for a temporary chapel within the historic cemetery setting, coordinating the roof structure, spatial bracing, connection details and a foundation solution without deep excavation.",
+    "approach": "Developed the timber post-and-beam frame, roof trusses and ridge beams, longitudinal and transverse bracing, dome framing and steel connection details. Prepared structural calculation diagrams for three load cases (F1–F3) and detailed drawing sheets covering layouts, sections, joints and truss elements.",
+    "outcome": "Produced a coordinated structural drawing package and calculation illustrations for the timber frame and roof system. The published portfolio materials are limited to structural design outputs; the explanatory note is not included.",
+    "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · SOFiSTiK force diagrams · shallow foundations",
+    "calculations": [
+      {
+        "url": "media/images/timber-chapel-force-F1-M.webp",
+        "caption": "Load case F1 — bending-moment diagram M",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F1-N.webp",
+        "caption": "Load case F1 — axial-force diagram N",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F1-Q.webp",
+        "caption": "Load case F1 — shear-force diagram Q",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F2-M.webp",
+        "caption": "Load case F2 — bending-moment diagram M",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F2-N.webp",
+        "caption": "Load case F2 — axial-force diagram N",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F2-Q.webp",
+        "caption": "Load case F2 — shear-force diagram Q",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F3-M.webp",
+        "caption": "Load case F3 — bending-moment diagram M",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F3-N.webp",
+        "caption": "Load case F3 — axial-force diagram N",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/timber-chapel-force-F3-Q.webp",
+        "caption": "Load case F3 — shear-force diagram Q",
+        "white_canvas": true
+      }
+    ],
+    "calculation_software": "SOFiSTiK — structural analysis and force-diagram output for the timber structural system.",
+    "calculation_summary": "The calculation illustrations show bending moments, axial forces and shear forces for three load cases (F1, F2 and F3). The portfolio presents the available analysis diagrams without publishing the explanatory note or unverified numerical summaries.",
+    "drawings": [
+      {
+        "label": "Timber post and wall-plate layout",
+        "url": "media/docs/timber-chapel-sheet-02-post-and-mauerlat-layout.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Bracing, roof trusses and ridge-beam layout",
+        "url": "media/docs/timber-chapel-sheet-03-bracing-trusses-and-ridge-beams-layout.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Structural sections 01–02 and 07–09",
+        "url": "media/docs/timber-chapel-sheet-04-sections-01-02-07-08-09.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Structural sections 03–06",
+        "url": "media/docs/timber-chapel-sheet-05-sections-03-04-05-06.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Structural sections 10–14",
+        "url": "media/docs/timber-chapel-sheet-06-sections-10-11-12-13-14.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Timber-frame connection details",
+        "url": "media/docs/timber-chapel-sheet-07-timber-frame-connection-details.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Connection details — fragments 1 and 2",
+        "url": "media/docs/timber-chapel-sheet-08-connection-details-fragments-1-2.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Connection detail — fragment 3, node A",
+        "url": "media/docs/timber-chapel-sheet-09-connection-details-fragment-3-node-a.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Dome structural details",
+        "url": "media/docs/timber-chapel-sheet-10-dome-structural-details.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Timber roof trusses F1, F2 and F3",
+        "url": "media/docs/timber-chapel-sheet-11-timber-trusses-f1-f2-f3.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Beam 6.12 detail",
+        "url": "media/docs/timber-chapel-sheet-12-beam-612-detail.pdf",
+        "highlight": true
+      }
+    ],
+    "documents": [
+      {
+        "label": "Complete structural drawing set — 12 pages",
+        "url": "media/docs/timber-chapel-complete-structural-drawing-set-12-pages.pdf"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Construction coverage — Kanoner, 27 October 2026",
+        "url": "https://kanoner.com/2026/10/27/198304/"
+      }
+    ],
+    "grouped_documents": true,
+    "featured": false,
+    "visible": true,
+    "show_media": true,
+    "gallery_carousel": true
+  },
+  {
+    "slug": "fish-processing-facility-internal-gallery",
+    "title": "Industrial Facility Conversion / Internal Pedestrian Gallery",
+    "kind": "Professional",
+    "discipline": "Industrial structures · structural steel · existing-building adaptation",
+    "summary": "Design of an internal steel pedestrian gallery for an existing industrial facility being converted from telecommunications-equipment production to fish processing.",
+    "role": "Structural design of the internal pedestrian gallery, including the structural analysis and working drawings.",
+    "challenge": "Fit the elevated pedestrian route into the existing industrial building while preserving the operating envelope required for a scissor lift beneath the gallery and between surrounding structures.",
+    "approach": "Coordinated the gallery layout with the existing building constraints and equipment movement. Developed the steel supporting frame, bracing, staircases, platforms, guardrails and connection details. Prepared a finite-element model and structural analysis illustrations in SOFiSTiK.",
+    "outcome": "Developed a coordinated steel-gallery arrangement and a drawing package covering the structural layout, sections, stairs, platforms, bracing and connection details. The key design constraint was maintaining space for scissor-lift operation.",
+    "methods": "Structural steel design · spatial coordination · equipment-clearance coordination · finite-element analysis · SOFiSTiK · connection detailing",
+    "gallery": [
+      {
+        "url": "media/images/fish-processing-gallery-sofistik-model.webp",
+        "caption": "SOFiSTiK finite-element model of the internal steel pedestrian gallery"
+      }
+    ],
+    "calculations": [
+      {
+        "url": "media/images/fish-processing-gallery-bending-moment-my.webp",
+        "caption": "Bending-moment diagram My",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/fish-processing-gallery-axial-force-nx.webp",
+        "caption": "Axial-force diagram Nx",
+        "white_canvas": true
+      },
+      {
+        "url": "media/images/fish-processing-gallery-nodal-displacement-z.webp",
+        "caption": "Nodal displacement diagram — vertical direction Z",
+        "white_canvas": true
+      }
+    ],
+    "calculation_software": "SOFiSTiK — finite-element model and structural-force / displacement output.",
+    "calculation_summary": "The analysis package includes the structural model, bending moments My, axial forces Nx and nodal displacements in the vertical direction. Numerical design conclusions are not added because no calculation report or verified result summary was included in the supplied package.",
+    "drawings": [
+      {
+        "label": "Existing-building column layout",
+        "url": "media/docs/fish-processing-gallery-sheet-02-column-layout-existing-building.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Internal gallery structural layout",
+        "url": "media/docs/fish-processing-gallery-sheet-03-internal-gallery-structural-layout.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery sections 01–07",
+        "url": "media/docs/fish-processing-gallery-sheet-04-gallery-sections-01-to-07.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery connections and guardrails",
+        "url": "media/docs/fish-processing-gallery-sheet-05-gallery-connections-and-guardrails.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Staircases and platforms",
+        "url": "media/docs/fish-processing-gallery-sheet-06-staircases-and-platforms.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery frame detail — fragment B",
+        "url": "media/docs/fish-processing-gallery-sheet-07-gallery-frame-detail-fragment-b.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery connection details 23–30",
+        "url": "media/docs/fish-processing-gallery-sheet-08-gallery-connection-details-23-to-30.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery frame detail — fragment V",
+        "url": "media/docs/fish-processing-gallery-sheet-09-gallery-frame-detail-fragment-v.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery frame detail — fragment G",
+        "url": "media/docs/fish-processing-gallery-sheet-10-gallery-frame-detail-fragment-g.pdf",
+        "highlight": true
+      },
+      {
+        "label": "Gallery bracing detail — fragment D",
+        "url": "media/docs/fish-processing-gallery-sheet-11-gallery-bracing-detail-fragment-d.pdf",
+        "highlight": true
+      }
+    ],
+    "documents": [
+      {
+        "label": "Complete structural drawing set — sheets 02–11",
+        "url": "media/docs/fish-processing-gallery-complete-drawing-set-sheets-02-to-11.pdf"
+      }
+    ],
+    "grouped_documents": true,
+    "featured": false,
+    "visible": true,
+    "show_media": true,
+    "gallery_carousel": true
   }
 ]
