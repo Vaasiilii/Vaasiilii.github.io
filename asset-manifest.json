@@ -558,13 +558,13 @@
     "size_mb": 0.046
   },
   {
-    "project": "steel-staircase-tekla-bim",
+    "project": "Tekla Structures",
     "source": "tekla-ladder-visualization-01.webp",
     "site_path": "media/images/tekla-ladder-visualization-01.webp",
     "size_mb": 0.048
   },
   {
-    "project": "steel-staircase-tekla-bim",
+    "project": "Tekla Structures",
     "source": "tekla-ladder-visualization-02.webp",
     "site_path": "media/images/tekla-ladder-visualization-02.webp",
     "size_mb": 0.044
@@ -646,5 +646,65 @@
     "source": "road-culvert-revit-sheet-05-component-details.pdf",
     "site_path": "media/docs/road-culvert-revit-sheet-05-component-details.pdf",
     "size_mb": 0.028
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-02-general-arrangement.pdf",
+    "site_path": "media/docs/bridge-support-sheet-02-general-arrangement.pdf",
+    "size_mb": 0.311
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-03-pier-variant-02.pdf",
+    "site_path": "media/docs/bridge-support-sheet-03-pier-variant-02.pdf",
+    "size_mb": 0.141
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-04-pier-variant-03.pdf",
+    "site_path": "media/docs/bridge-support-sheet-04-pier-variant-03.pdf",
+    "size_mb": 0.14
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-05-abutment-variant-01.pdf",
+    "site_path": "media/docs/bridge-support-sheet-05-abutment-variant-01.pdf",
+    "size_mb": 0.157
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-06-abutment-variant-02.pdf",
+    "site_path": "media/docs/bridge-support-sheet-06-abutment-variant-02.pdf",
+    "size_mb": 0.162
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-07-abutment-variant-03.pdf",
+    "site_path": "media/docs/bridge-support-sheet-07-abutment-variant-03.pdf",
+    "size_mb": 0.143
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-08-prestressing.pdf",
+    "site_path": "media/docs/bridge-support-sheet-08-prestressing.pdf",
+    "size_mb": 0.047
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-09-cap-beam-formwork.pdf",
+    "site_path": "media/docs/bridge-support-sheet-09-cap-beam-formwork.pdf",
+    "size_mb": 0.03
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-10-cap-beam-reinforcement.pdf",
+    "site_path": "media/docs/bridge-support-sheet-10-cap-beam-reinforcement.pdf",
+    "size_mb": 0.048
+  },
+  {
+    "project": "bridge-substructure-pier-abutment-design",
+    "source": "bridge-support-sheet-11-column-reinforcement.pdf",
+    "site_path": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf",
+    "size_mb": 0.104
   }
 ]
