@@ -18,9 +18,9 @@
   },
   {
     "period": "2020–2026",
-    "qualification": "Specialist Degree in Civil and Structural Engineering, with Honours",
+    "qualification": "Specialist Degree with Honours — Civil and Structural Engineering",
     "institution": "Saint Petersburg State University of Architecture and Civil Engineering",
-    "details": "Bridge and Tunnel Construction · 360 ECTS · ISCED 7 · GPA 4.93/5.00",
+    "details": "Qualification: Engineer (Civil and Structural) · Major: Construction of Bridges and Tunnels · 6 years, full-time · 360 ECTS · ISCED level 7 (Master or equivalent) · GPA 4.93/5.00",
     "subjects": [
       "Steel and reinforced-concrete bridge design",
       "Bridge inspection and testing",
@@ -42,13 +42,13 @@
     "period": "2024–2025",
     "qualification": "Professional Retraining — Programming for BIM Platforms",
     "institution": "Peter the Great St. Petersburg Polytechnic University",
-    "details": "Additional qualification in digital engineering and BIM-platform programming",
+    "details": "Professional retraining diploma · Qualification: Programmer · Programme: Programming for BIM Platforms",
     "subjects": [
       "Programming for BIM platforms",
       "Information modelling and workflow automation"
     ],
     "competencies": [
-      "BIM workflow understanding",
+      "BIM workflows and information modelling",
       "Automation of tasks within information-modelling environments"
     ],
     "diploma_url": "/media/docs/Diploma_BIM_SPbPU_public_verified_compressed.pdf",
@@ -60,7 +60,7 @@
     "period": "2020–2022",
     "qualification": "Professional Retraining — Professional Translation",
     "institution": "Saint Petersburg State University of Architecture and Civil Engineering",
-    "details": "Qualification: translator in the professional field",
+    "details": "Professional retraining diploma · Qualification: Translator · Programme: Translation in Professional Communication · 1,824 academic hours",
     "subjects": [
       "Professional English",
       "Technical translation in engineering and construction"

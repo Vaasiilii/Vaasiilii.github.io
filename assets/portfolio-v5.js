@@ -389,14 +389,10 @@ function education(rows){
   const competences=(x.competencies||[]).map(s=>'<li>'+E(short(s))+'</li>').join('');
   const ongoing=x.in_progress===true||/present|current|ongoing/i.test(x.period||'');
   const images=ongoing?'':documentGallery(x.diploma_images,'Diploma');
-  const doc=ongoing?'':images?images:x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.diploma_url))+'#toolbar=0" title="'+E(x.diploma_label||'Diploma')+': '+E(x.qualification)+'" loading="lazy"></iframe><a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open '+E(x.diploma_label||'diploma')+' '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
-  const specialistDegree=/specialist degree/i.test(x.qualification||'')&&!!doc;
+  const doc=ongoing?'':images?images:x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.diploma_url))+'#toolbar=1&navpanes=0&view=FitH" title="'+E(x.diploma_label||'Diploma')+': '+E(x.qualification)+'" loading="lazy"></iframe><a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open '+E(x.diploma_label||'diploma')+' '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
   const learning='<div class="education-learning">'+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div>';
   const summary='<summary><span class="education-date">'+E(x.period)+'</span><span class="edu-primary"><span class="education-title">'+E(x.qualification)+'</span><span class="education-institution">'+E(x.institution)+'</span><span class="education-description">'+E(short(x.details))+'</span></span><span class="plus" aria-hidden="true"></span></summary>';
-  if(specialistDegree){
-   return '<details class="education-entry is-specialist-degree" id="education-item-'+(i+1)+'">'+summary+'<div class="education-expanded">'+learning+'</div><div class="education-diploma">'+doc+'</div></details>';
-  }
-  return '<details class="education-entry" id="education-item-'+(i+1)+'">'+summary+'<div class="education-expanded'+(ongoing?' is-ongoing':'')+'">'+learning+(doc?'<div class="education-diploma">'+doc+'</div>':'')+'</div></details>';
+  return '<details class="education-entry'+(doc?' has-education-document':'')+'" id="education-item-'+(i+1)+'">'+summary+'<div class="education-expanded'+(ongoing?' is-ongoing':'')+'">'+learning+(doc?'<div class="education-diploma">'+doc+'</div>':'')+'</div></details>';
  }).join('');
  return collapsible('III','Education','education','Specialist degree with honours · Postgraduate studies · Professional retraining','<div class="education-list">'+cards+'</div>')
 }

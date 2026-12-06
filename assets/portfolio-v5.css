@@ -1820,69 +1820,31 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
 
 
 
-/* Only the completed Specialist Degree uses the side-by-side text / diploma layout. */
-.education-entry.is-specialist-degree[open]{
- display:grid;
- grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);
- grid-template-rows:auto minmax(0,1fr);
- grid-template-areas:
-  "specialist-summary specialist-document"
-  "specialist-text specialist-document";
- column-gap:38px;
- align-items:stretch;
+/* Completed qualifications share one text-left / document-right layout. */
+.education-entry.has-education-document > .education-expanded{
+ grid-template-columns:minmax(0,.85fr) minmax(360px,1.15fr);
+ gap:32px;
+ padding:0 0 36px 138px;
+ align-items:start;
 }
-.education-entry.is-specialist-degree[open]>summary{
- grid-area:specialist-summary;
- min-width:0;
-}
-.education-entry.is-specialist-degree[open]>.education-expanded{
- grid-area:specialist-text;
+.education-entry.has-education-document .education-diploma-preview{align-items:stretch}
+.education-entry.has-education-document .education-diploma-preview iframe{
  display:block;
- min-width:0;
- padding:0 20px 36px 138px;
-}
-.education-entry.is-specialist-degree[open]>.education-diploma{
- grid-area:specialist-document;
- display:flex;
- align-items:stretch;
- align-self:stretch;
- min-width:0;
- padding:28px 0 24px;
-}
-.education-entry.is-specialist-degree .education-diploma-preview{
- display:flex;
- flex-direction:column;
- align-items:stretch;
- gap:10px;
  width:100%;
- min-width:0;
- min-height:560px;
-}
-.education-entry.is-specialist-degree .education-diploma-preview iframe{
- display:block;
- flex:1 1 auto;
- width:100%;
- height:auto;
- min-height:560px;
+ height:clamp(640px,78vh,900px);
+ max-width:100%;
  border:1px solid var(--line);
  background:#fff;
 }
-.education-entry.is-specialist-degree .education-diploma-preview a{
- align-self:center;
- margin-top:2px;
+.education-entry.has-education-document .education-diploma-preview a{
+ align-self:flex-start;
+ font-size:14px;
+ line-height:1.5;
 }
-.education-entry.is-specialist-degree:not([open])>:not(summary){display:none}
-@media(max-width:900px){
- .education-entry.is-specialist-degree[open]{
-  grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr);
-  column-gap:22px;
- }
- .education-entry.is-specialist-degree[open]>.education-expanded{padding-left:80px}
+@media(max-width:1100px){
+ .education-entry.has-education-document > .education-expanded{padding-left:0;gap:26px}
 }
-@media(max-width:650px){
- .education-entry.is-specialist-degree[open]{display:block}
- .education-entry.is-specialist-degree[open]>.education-expanded{display:block;padding:0 0 26px}
- .education-entry.is-specialist-degree[open]>.education-diploma{display:flex;padding:0 0 24px}
- .education-entry.is-specialist-degree .education-diploma-preview{min-height:0}
- .education-entry.is-specialist-degree .education-diploma-preview iframe{height:420px;min-height:420px;flex:none}
+@media(max-width:800px){
+ .education-entry.has-education-document > .education-expanded{grid-template-columns:minmax(0,1fr);gap:20px;padding:0 0 28px}
+ .education-entry.has-education-document .education-diploma-preview iframe{height:clamp(480px,75vh,720px)}
 }
