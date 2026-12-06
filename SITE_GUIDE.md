@@ -215,3 +215,16 @@
 Для обложек публикаций используйте только реальные страницы или рисунки из соответствующей работы. `cover_source` хранит исходный файл и страницу, `asset-manifest.json` — соответствие изображения источнику. Не добавляйте нарисованные схемы или условные обложки вместо материалов автора. Публикации без подтвержденного изображения остаются в Research, но пропускаются витриной Selected works.
 
 Выпадающие меню подстраиваются под содержимое; длинные названия ограничены шириной и переносятся. Для коротких меню не задавайте широкую фиксированную панель.
+
+
+## Content review — December 2026
+
+- The homepage shows at most six works, ordered by `showcase_order`. Leave that field blank to keep an item only in the full lists.
+- Research uses `research_question` and `research_context` to distinguish the proposed PhD direction from completed work.
+- Education uses short `details` in the closed row and `qualification_details` in the expanded text column.
+- Project `project_stage` describes the documented design stage; do not infer construction completion from drawings. Add dates only when confirmed.
+- Software links navigate directly to the related project. No confirmation dialog is needed.
+- Award PDFs and education PDFs use the same reader. Missing certificates do not produce a placeholder.
+- Rebuild both public CVs with `python scripts/build-cvs.py` after changing profile, education or publication content. Inspect the resulting two-page PDFs.
+- The programme name follows SPbGASU's English listing: Construction Technology and Management (https://www.spbgasu.ru/en/applicants/areas-of-training/construction-technology-and-management/).
+- `portfolio-social-preview.jpg` is a JPEG conversion of the existing Alarchin Bridge visualisation; it is used by Open Graph and Twitter metadata.

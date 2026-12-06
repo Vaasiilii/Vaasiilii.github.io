@@ -10,7 +10,7 @@
     "Structural Assessment",
     "Lifecycle Research"
   ],
-  "resume_url": "media/docs/Vasilii_Andreev_Academic_CV_Public.pdf",
+  "resume_url": "media/docs/Vasilii_Andreev_PhD_CV.pdf?v=20261206",
   "email": "vasiliiandrv@gmail.com",
   "theme": "ivory",
   "density": "comfortable",
@@ -103,8 +103,10 @@
       ]
     }
   ],
-  "cv_work_url": "media/docs/Vasilii_Andreev_Work_CV.pdf",
-  "cv_phd_url": "media/docs/Vasilii_Andreev_PhD_CV.pdf",
+  "cv_work_url": "media/docs/Vasilii_Andreev_Work_CV.pdf?v=20261206",
+  "cv_phd_url": "media/docs/Vasilii_Andreev_PhD_CV.pdf?v=20261206",
   "show_cv_work": true,
-  "show_cv_phd": true
+  "show_cv_phd": true,
+  "research_question": "How can inspection and monitoring data be combined with structural models to guide maintenance and rehabilitation of existing bridges?",
+  "research_context": "My completed work develops and tests a lifecycle-management assessment algorithm, including an Alarchin Bridge case study. The proposed PhD direction extends this work towards digital twins and structural health monitoring for maintenance decisions."
 }

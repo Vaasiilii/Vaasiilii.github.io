@@ -19,7 +19,8 @@
       "file": "Article_4_Andreev_V_Approbation of the algorithm for evaluating.pdf",
       "page": 1,
       "method": "Original PDF page raster"
-    }
+    },
+    "showcase_order": 3
   },
   {
     "title": "An Algorithm for Assessing the Efficiency and Effectiveness of a Life-Cycle Management System for Bridge Structures",
@@ -41,7 +42,8 @@
       "file": "Article_3_Andreev_V_Algorithm for evaluating the effectiveness.pdf",
       "page": 1,
       "method": "Original PDF page raster"
-    }
+    },
+    "showcase_order": 6
   },
   {
     "title": "An Algorithm for Assessing the Efficiency and Effectiveness of a Life-Cycle Management System for Civil and Industrial Facilities",

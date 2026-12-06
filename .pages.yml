@@ -45,6 +45,8 @@ content:
       - {name: email, label: Public contact email, type: string}
       - {name: research_statement, label: Research introduction, type: text}
       - {name: research_note, label: Research explanatory note, type: text}
+      - {name: research_question, label: Proposed PhD research question, type: text}
+      - {name: research_context, label: Completed work and proposed research direction, type: text}
       - name: research_areas
         label: Research focus cards
         type: object
@@ -105,6 +107,7 @@ content:
     fields:
       - {name: title, label: English title (translated where necessary), type: string, required: true}
       - {name: slug, label: Publication URL slug, type: string}
+      - {name: showcase_order, label: Homepage order (1–6; leave blank to omit), type: number}
       - {name: original_title, label: Original title, type: string}
       - {name: abstract, label: Research overview in English, type: text}
       - {name: authors, label: Authors, type: string}
@@ -135,6 +138,10 @@ content:
       - {name: kind, label: Category, type: select, options: {values: [Academic, Professional]}}
       - {name: discipline, label: Engineering discipline, type: string}
       - {name: year, label: Year, type: string}
+      - {name: project_stage, label: Project stage, type: string}
+      - {name: construction_status, label: Confirmed construction status, type: string}
+      - {name: scope_note, label: Material scope limitation, type: text}
+      - {name: showcase_order, label: Homepage order (1–6; leave blank to omit), type: number}
       - {name: summary, label: Short project summary, type: text}
       - {name: role, label: Your own contribution, type: string}
       - {name: methods, label: Engineering methods, type: string}
@@ -352,6 +359,10 @@ content:
       - {name: period, label: Period, type: string}
       - {name: qualification, label: Qualification, type: string}
       - {name: institution, label: University / institution, type: string}
+      - name: qualification_details
+        label: Expanded qualification facts
+        type: string
+        list: true
       - {name: details, label: Details, type: text}
       - {name: marker, label: Badge (optional), type: string}
       - name: subjects

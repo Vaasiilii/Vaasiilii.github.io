@@ -1,121 +1,181 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:vasiliiandrv@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 164.4023 721.0661 259.0463 731.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 709.0661 125.3783 719.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 4346 >>
-stream
-0.09 0.12 0.14 rg BT /F2 28 Tf 1 0 0 1 49.0 794.0 Tm (VASILII ANDREEV) Tj ET
-0.17 0.45 0.62 rg BT /F1 11.5 Tf 1 0 0 1 49.0 768.0 Tm (CIVIL & STRUCTURAL ENGINEER) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.3 Tf 1 0 0 1 49.0 750.0 Tm (Saint Petersburg, Russia  |  vasiliiandrv@gmail.com) Tj ET
-0.39 0.44 0.48 rg BT /F1 9.1 Tf 1 0 0 1 49.0 738.0 Tm (vaasiilii.github.io  |  ORCID 0009-0003-0270-9355) Tj ET
-0.17 0.45 0.62 RG 1 w 49 724 m 547 724 l S
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 697.0 Tm (PROFESSIONAL PROFILE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 689 m 547 689 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 670.0 Tm (Civil and structural engineer with practical design and structural assessment experience since April 2022. Work) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 655.8 Tm (spans industrial and civil buildings, steel and reinforced-concrete elements, field inspections and verification of) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 641.6 Tm (existing structures.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 612.4 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 604.3999999999999 m 547 604.3999999999999 l S
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 585.4 Tm (URBAN LLC  /  Structural Design Engineer) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 585.4 Tm (2022 - present) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 566.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 566.4 Tm (Progressed from Technician \(2022-2024\) to Structural Design Engineer, Category III \(2024-2026\) and) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 553.4 Tm (Category I \(2026-present\).) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 537.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 537.4 Tm (Structural analysis and design of steel and reinforced-concrete structures for industrial and civil facilities.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 521.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 521.4 Tm (Visual and instrumental inspections; dimensional and geodetic surveys; defect mapping and non-destructive) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 508.4 Tm (assessment.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 492.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 492.4 Tm (Field-data processing, verification calculations, structural-condition assessments and repair or strengthening) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 479.4 Tm (solutions.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 463.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 463.4 Tm (Design and construction documentation in AutoCAD, Revit and Tekla Structures; coordination with architectural) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 450.4 Tm (and building-services disciplines.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 425.4 Tm (SELECTED COMPETENCIES) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 417.39999999999986 m 547 417.39999999999986 l S
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 398.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 398.4 Tm (Structural engineering: design checks, finite-element modelling, verification of existing structures.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 382.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 382.4 Tm (Practical investigations: inspections, measurements, condition assessment, reporting.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 366.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 366.4 Tm (Technical delivery: calculation notes, drawings, interdisciplinary coordination, supporting expertise reviews.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 341.4 Tm (TECHNICAL SOFTWARE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 333.39999999999986 m 547 333.39999999999986 l S
-0.39 0.44 0.48 rg BT /F2 8.1 Tf 1 0 0 1 49.0 314.4 Tm (STRUCTURAL ANALYSIS) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 301.4 Tm (SOFiSTiK; LIRA-SAPR; SCAD Office; introductory PLAXIS 2D) Tj ET
-0.39 0.44 0.48 rg BT /F2 8.1 Tf 1 0 0 1 49.0 281.2 Tm (CAD AND BIM) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 268.2 Tm (AutoCAD; Revit; Tekla Structures; Civil 3D) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 49 35 Tm (Professional CV  |  October 2026) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 516 35 Tm (1 / 2) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://orcid.org/0009-0003-0270-9355)
+>> /Border [ 0 0 0 ] /Rect [ 130.3823 709.0661 250.9373 719.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/#project-industrial-floor-assessment)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 416.4911 173.7821 429.9911 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Length 3372 >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/#project-container-tipper-hangar)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 366.9911 175.4753 380.4911 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/#project-fish-processing-facility-internal-gallery)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 317.4911 186.8381 330.9911 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R ] /Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/citations?user=Lcn4pJkAAAAJ)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 371.5661 121.8863 382.3661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://orcid.org/0009-0003-0270-9355)
+>> /Border [ 0 0 0 ] /Rect [ 129.3923 371.5661 158.3903 382.3661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/vasilii-andreev-4634642a8/)
+>> /Border [ 0 0 0 ] /Rect [ 165.8963 371.5661 199.9163 382.3661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.researchgate.net/profile/Vasilii-Andreev-2)
+>> /Border [ 0 0 0 ] /Rect [ 207.4223 371.5661 265.4453 382.3661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 354.2411 216.4313 366.2411 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ] /Contents 21 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+17 0 obj
+<<
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
+>>
+endobj
+18 0 obj
+<<
+/Author (Vasilii Andreev) /CreationDate (D:20261206125149+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206125149+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Public curriculum vitae, December 2026) /Title (Vasilii Andreev \204 Professional CV) /Trapped /False
+>>
+endobj
+19 0 obj
+<<
+/Count 2 /Kids [ 10 0 R 16 0 R ] /Type /Pages
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1794
+>>
 stream
-0.39 0.44 0.48 rg BT /F2 8 Tf 1 0 0 1 49.0 806.0 Tm (VASILII ANDREEV  /  WORK CV) Tj ET
-0.75 0.79 0.8 RG 0.5 w 49 793 m 547 793 l S
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 763.0 Tm (EDUCATION) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 755 m 547 755 l S
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 736.0 Tm (Specialist Degree in Civil & Structural Engineering, with Honours) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 736.0 Tm (2020 - 2026) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 717.0 Tm (Saint Petersburg State University of Architecture and Civil Engineering \(SPbGASU\). Major: Construction of) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 702.8 Tm (Bridges and Tunnels. Six-year programme, 360 ECTS; ISCED Level 7. GPA 4.93/5.00.) Tj ET
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 682.6 Tm (Professional Retraining: Programming for BIM Platforms) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 682.6 Tm (2024 - 2025) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 663.6 Tm (Peter the Great St. Petersburg Polytechnic University. Qualification: Programmer.) Tj ET
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 643.4 Tm (Professional Retraining: Professional Translation) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 643.4 Tm (2020 - 2022) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 624.4 Tm (SPbGASU. Professional English and technical translation in construction.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 595.2 Tm (RESEARCH AND COMPLEMENTARY EXPERIENCE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 587.1999999999998 m 547 587.1999999999998 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 568.2 Tm (Postgraduate studies in Construction Technology and Management at SPbGASU \(2026-present\). Research) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 554.0 Tm (interests include lifecycle management, digital twins and condition assessment for bridge infrastructure.) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 533.8 Tm (Research experience includes development of lifecycle-management assessment methods and application to bridge) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 519.6 Tm (infrastructure, including the Alarchin Bridge case study.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 490.4 Tm (LANGUAGES) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 482.3999999999997 m 547 482.3999999999997 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 463.4 Tm (Russian - native | English - B2 \(self-assessed\) | German - A2) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 434.2 Tm (ONLINE PROFILES) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 426.1999999999997 m 547 426.1999999999997 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 407.2 Tm (Portfolio: https://vaasiilii.github.io/) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 387.0 Tm (LinkedIn: https://www.linkedin.com/in/vasilii-andreev-4634642a8/) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 366.8 Tm (ResearchGate: https://www.researchgate.net/profile/Vasilii-Andreev) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 346.6 Tm (Google Scholar: https://scholar.google.com/citations?user=Lcn4pJkAAAAJ) Tj ET
-0.39 0.44 0.48 rg BT /F1 9 Tf 1 0 0 1 49.0 326.4 Tm (References available upon request.) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 49 35 Tm (Professional CV  |  October 2026) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 516 35 Tm (2 / 2) Tj ET
-endstream
+Gau0C>B?9''Roe[3%s[/*C72B`\1>&S0:mC=!DN(qQb^<Zjd)B$aTHoHPR/Z:1Rin[:b-q]BAm9k<"S3)ZK'qB=nCm+2PQ.*HVCX($Lru5r=9<](gTFHBtVb5,b'*IkG'tVrtno_aOd<WHu!c\6sT^mWlMO>Hf\b[<1"_hFh9sd5pcmI:%,#o;ZNg[Y)Rof<JR$Y<Lf^JZn/>]a_:=@ToddO)9]]E-]Lq'bu>^)+e7WIg&i7OHLsK^bq,9G"F\2Rc4/Gd6A3@.c'c7)E)3iS#8/eGR$]V_]N!2DMR+=iS(FcL5ptOp!GnB_!S-Sb@9C02dO=MP(En8FR\_<!5jsW5W`)"bPUfRS;&2GB@l_t\3G!3IHRKZF+3C?Q?A,L8]ru[RTfSL?Y-a;K_OF>IYL9Js#c-%cc:jblpE`?K)'q)2"t6/H<j@hV^<2ZV*GfLAL6-ZP&dh/pj*)7$IL/$:rf9p[c(H#`UZ1:6kbSnR'p.9h%@J$`^lEbh/DU2@At1.gLf2cO#"-+XeJs4='`.Q;_;"8^LZnU5d7`h8U(]5VYLRJR#5LcRc9gFrGoHrar?.LW:kdg8-lhFE3gnKh>Hsn==h>D)58a5K[X<o'W.XoYG]-Y#Xe0g#t!Lb0ICVV;F'k>Pe;msMIT$&Cs=_m/c:.<LP-#CcCV+7L_(s7>Dg(eNs4X(AhaJ*jQF&2BGC@$:uTkE*ch8AOP499muV(qZD9g&N&8i?3fIXhdY)1I0g\[#2NKh/fdc/>9p@W`@ZD`$ih3f%`Ft^54]0S96pVH+=6C'aYn`1RHic#oj!q1G$["_>Fo;cg*XI&\f3L'@K@sc8lF*n27J'Qc(Pm&4qrdePnI2;D$#8nf#lJfIFjT,4+>VR57lG%TFE6.D;km:;B[Dl:IiF,@+R7%Z!O:U^GXJ[)D3]psRuG<7Fe^Q+]NSAj_9oa;q&Vkm-AUU2Ml_)adpLTVC"q`ZQ1!sP3Im=%l)O_5PL=#Cei-a^UIt&q8X.#e%.o(bCqGnNa]F*6'(F9Vh0mAMFo>">39'S^-`\I>LLbbX7+Fb_npqZL28^@r/K$jkn8<U"OXo$?:M@jZ&/F*M]j*j)\/MfO-nr9IqAd.ZH)@6lehpnu$:jK2)0!dj<VLtFr'lRAJk%bOEKbJt(aa?*1L'V^_Di[\Qk3#ME^MXN\&d$u=X=qN+.4PCgDr'S_f"/a><"e\p6Oc2*]JW$BsJ/e<LHY&f;LcQa3$HpLjhoe-]h;46(I*X8_e-^a!9R5L6],Gd-mWWi4U<_hm"#&,[hm/7>`!+"q\R,?X8ZSVU-NS#*UIFmZ*apli[0249'^o..ZK\(s:Naf'k[6*,*c!N)b`mIQ87o3sfM,?$,h"]$DfH>EKF&^;LQsk!t-gBe!],gi,k#nsE<'l[+!#Q6IV'h'e6'Iq3rGO6[nYPLV-6;R1s%g6S.UHL)+hCO$]4L63gCRP8K%Kd5P(OM_QN7XC<"Yk`;lhm;;ONP>mh(T(^8g%,:gS)i3X86l]O/+DI%)j7>F&AV!*%7EAffUW^#hOu5RPa;88Cr4:]/O6]-jb(:`('Qg;<(`I`)/Lfu[WDX7Q\b3)JhcP]=gP2R\<LrF8L"6;TcF2eDZAY?#r=[lae;\\HF2V8"P,srE'GHb:$[T+?]JuJDR$BQQC%8l+#)%Ma8M-KgX2\3;JF;S.G<la3U2gfRqX5,9dEA8[e+61'scBNZ\BD>)[+T]j-W4<-unnq^FhO'gY!*#ZD\>.V'ZU!g/\u+,Cch_$l^RF&33fi[ONH@INm%h/5TZE&dp>k"dstZ9)~>endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1680
+>>
+stream
+Gatm;9lo#Z&A@sBoT<ru=W2]tT4F#i[5\^CBD7M2=;kQ[8]/hEAGPuS,JFht;7XJBa@Oe9Dn9;j*a)n1T@J=e"i+ULG>AuV"HkcINo<5YL+'V.kJdcIhfO3Q"<N#>]].6[JD'Fh"P5O52]t:DJRJ^J07X+/a"eXX[u^9(Li7G;!q!a8GWYYS9e=m`kI0h>^4k/[hXEf`["5UeH&,okL5Css8.+QSV3j'8\0u&$r@\[XY;0:d$p5B2PSLAq!\oQ+!KqA_r1V$!qBR]]XCn1&,]F"L`8EEui*aseU%!KRYW^=L`9I2eJOe)BY]O%S?7jnZmS@%@_)?*MipMYRAK';cgP2aBdJ4EpU[`"#iMXLCMS:3hl"oo)`URX4.3.C1c60e0b44<hMAYaf.!H'!JJ8Q"qI,!G>D+>p-H?km&[,<ZC!K_4V-HR2i!6HOn55FEQ3t>=N8!H1Sc^Q#LauW+<@s=;;7YU2A!31:hrFEVn%il:>M.RZjuMYilS+9)\sd^f6M*,1%!\Z,KY3)S-rkm5q$LR@O-4,`VO@r>F]l"T)%cChD`<Wt0$NWD^TDas?mWcYd\:+[@!h$b=.Q:^`"+PZqp>Ca[UqPpn?qj]<J@dr'%fE+?dkO1e^k<9%&Y7.7aJei%F[.;UrN/49_#H,Q)p.5QgLe`gF#u^O(W@p]+8p5b%8L#OsZk>*Ti`ga3c\:F'@Q&L$HO>kmUTc#"-LGL$US'pXEu<k#7C\.[D\[T#+.Bf6EohS#5DpY3>9s_4An0Z?XYnWloi%qp8#SQS`L'16Y74Wk;KkKsqmf%/@s/hF,EiYdsjTJ>P/5"ThroG%jlm1O)D;>S`Cb,Yj*#E:=Je&^6t/$>9<u^P@@iI*ID9$<:NGZPo_CQEe^pgM=iD1FB]%+r?/3du;V[U^L42j.$q$dfiiFVXTEC1V?VR/e=5=MmQOK+!'om/udQ]&d,3M9/gS1TK'H!,,q>T;2)GN5A<tHf-/a>dm0sh=Q/268$'1t=:a>?jpN>0MMl'KFLB7Og@5M"dBlT7l_O#j-Z>)E`GhGl[Q4$anpMeuRa#W)2A5('Q]R([A[59snHH*M/_(A<DC#o;AR(Sf(:/pYMWP'l8B"2Y2JnUhq,aD;4F'Qu$>5Kmg$ft-+")^9pF%$5^EdEOF"V%"Kp8-%4tKdL;-_p9+HC%$!$^NE_Z*"bpVR#*jsV7O$ffVc]T'hn9U"4W5h8t6AEZe0%8=h$hkM%0i2BRE6lkYa(Bp)qf5P/($!bir(0P_FTnIj?l![%;oqoe!5d=Z:Y.:RsG1,uZD=oZsJNrXkTK.S'S`-LuG8dJ_/ss^^KbC>!\RleoJg%NPABekCb25A/&Jb3dVT@@OXgdlU7Q2@b4e6hc<9*Jsn0K&DD4#uMH-_.e0;u[f`XtUYS<UP\2)Fl%$4gOfH[$f\YYZmChen-uA^-'`a[.Wk8W,^a6#bAll.P<'2dhH#Mk3H;k1i';[n37[RjXTKZda(@fcMYh9cI7gkrJNniq*<$`]"Yd+LZ&ED)`5=Jask[97crkKYI@nK8dNsm@+&p3LTP1K<'58oC=ud7cdX?mDn&p7r!qr]B$?c(]D(1rBoGNA^Eg)Rr7,KOEaUF\S/R%G7_Z`8$0lM:4a7Sn:g<6<3$h^$_V)[.8i[T)7?>(Vm"0nHA+C(nbCAY0>ecIrWC,7nDj~>endstream
 endobj
 xref
-0 9
+0 22
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000408 00000 n 
-0000004805 00000 n 
-0000004947 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000502 00000 n 
+0000000682 00000 n 
+0000000871 00000 n 
+0000001087 00000 n 
+0000001299 00000 n 
+0000001529 00000 n 
+0000001783 00000 n 
+0000001990 00000 n 
+0000002180 00000 n 
+0000002387 00000 n 
+0000002594 00000 n 
+0000002775 00000 n 
+0000003028 00000 n 
+0000003098 00000 n 
+0000003427 00000 n 
+0000003495 00000 n 
+0000005381 00000 n 
 trailer
-<< /Root 1 0 R /Size 9 >>
+<<
+/ID 
+[<6029e05edd2490722d695712f82401b2><6029e05edd2490722d695712f82401b2>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 18 0 R
+/Root 17 0 R
+/Size 22
+>>
 startxref
-8370
+7153
 %%EOF

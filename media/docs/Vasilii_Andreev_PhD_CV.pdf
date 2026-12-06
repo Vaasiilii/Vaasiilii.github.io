@@ -1,137 +1,254 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:vasiliiandrv@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 164.4023 721.0661 259.0463 731.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://vaasiilii.github.io/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 709.0661 125.3783 719.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 4828 >>
-stream
-0.09 0.12 0.14 rg BT /F2 28 Tf 1 0 0 1 49.0 794.0 Tm (VASILII ANDREEV) Tj ET
-0.17 0.45 0.62 rg BT /F1 11.5 Tf 1 0 0 1 49.0 768.0 Tm (POSTGRADUATE RESEARCHER / CIVIL & STRUCTURAL ENGINEER) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.3 Tf 1 0 0 1 49.0 750.0 Tm (Saint Petersburg, Russia  |  vasiliiandrv@gmail.com) Tj ET
-0.39 0.44 0.48 rg BT /F1 9.1 Tf 1 0 0 1 49.0 738.0 Tm (vaasiilii.github.io  |  ORCID 0009-0003-0270-9355) Tj ET
-0.17 0.45 0.62 RG 1 w 49 724 m 547 724 l S
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 697.0 Tm (RESEARCH PROFILE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 689 m 547 689 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 670.0 Tm (Civil and structural engineer specializing in bridge and tunnel engineering. Academic and professional interests) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 655.8 Tm (integrate inspection and assessment of existing structures, lifecycle management and digital engineering.) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 635.6 Tm (Proposed doctoral direction: digital-twin-supported management of existing bridges, linking inspection and structural) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 49.0 621.4 Tm (health monitoring data with engineering and deterioration models to support risk- and cost-informed maintenance.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 592.2 Tm (RESEARCH INTERESTS) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 584.1999999999998 m 547 584.1999999999998 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 565.2 Tm (Bridge lifecycle management; digital twins for infrastructure; structural health monitoring; condition assessment;) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 551.0 Tm (remaining-service-life prediction; risk-based maintenance; rehabilitation of existing bridges.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 521.8 Tm (EDUCATION) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 513.7999999999997 m 547 513.7999999999997 l S
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 494.8 Tm (Postgraduate Studies - Construction Technology and Management) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 494.8 Tm (2026 - present) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 475.8 Tm (Saint Petersburg State University of Architecture and Civil Engineering \(SPbGASU\). Research focus: lifecycle) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 461.6 Tm (management, maintenance planning and digital twins.) Tj ET
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 441.4 Tm (Specialist Degree in Civil & Structural Engineering, with Honours) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 441.4 Tm (2020 - 2026) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 422.4 Tm (SPbGASU; major in Construction of Bridges and Tunnels; six-year programme, 360 ECTS, ISCED Level 7. GPA) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 408.2 Tm (4.93/5.00. Thesis: Major Rehabilitation Project for the Alarchin Bridge, a Federal Cultural Heritage Site. Thesis) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 394.0 Tm (grade: Excellent.) Tj ET
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 373.8 Tm (Additional qualifications) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 373.8 Tm (2020 - 2025) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 354.8 Tm (BIM-platform programming \(Peter the Great St. Petersburg Polytechnic University, 2024-2025\); Professional) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.4 Tf 1 0 0 1 49.0 340.6 Tm (Translation in Engineering \(SPbGASU, 2020-2022\).) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 311.4 Tm (RESEARCH EXPERIENCE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 303.3999999999998 m 547 303.3999999999998 l S
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 284.4 Tm (Lifecycle Management and Digital Twins for Infrastructure) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 284.4 Tm (2023 - present) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 265.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 265.4 Tm (Developed an algorithm for assessing effectiveness and performance of lifecycle-management systems for) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 252.4 Tm (construction assets.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 236.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 236.4 Tm (Extended the assessment methodology to bridge infrastructure and applied it to the Alarchin Bridge case study.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 220.4 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 220.4 Tm (Investigated the economic role of digital twins in construction lifecycle management and maintenance) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 207.4 Tm (decision-making.) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 49 35 Tm (Academic / PhD CV  |  October 2026) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 516 35 Tm (1 / 2) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://orcid.org/0009-0003-0270-9355)
+>> /Border [ 0 0 0 ] /Rect [ 130.3823 709.0661 250.9373 719.8661 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 29 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 28 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 8 0 obj
-<< /Length 5224 >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.econom-journal.ru/archive/69447/)
+>> /Border [ 0 0 0 ] /Rect [ 189.7518 710.9661 513.9488 722.3661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.econom-journal.ru/archive/69447/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 698.3661 300.6168 709.7661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.econom-journal.ru/archive/69208/)
+>> /Border [ 0 0 0 ] /Rect [ 189.7518 665.1661 503.9073 676.5661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.econom-journal.ru/archive/69208/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 652.5661 239.3703 663.9661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://kantiana.ru/advanced-building-materials-and-technologies/)
+>> /Border [ 0 0 0 ] /Rect [ 123.7553 619.3661 530.3078 630.7661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://kantiana.ru/advanced-building-materials-and-technologies/)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 606.7661 190.7778 618.1661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://sciff.ru/wp-content/uploads/2026/03/Sciff_1_113.pdf#page=481)
+>> /Border [ 0 0 0 ] /Rect [ 123.7553 573.5661 324.3858 584.9661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://sciff.ru/wp-content/uploads/2026/03/Sciff_1_113.pdf#page=496)
+>> /Border [ 0 0 0 ] /Rect [ 123.7553 540.3661 490.7023 551.7661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://sciff.ru/wp-content/uploads/2026/03/Sciff_1_113.pdf#page=496)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 527.7661 118.9863 539.1661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://disk.bstu.ru/storage/1b40cd9a-d8c1-4ee6-885e-9b45dc20f795.pdf#page=343)
+>> /Border [ 0 0 0 ] /Rect [ 181.2968 507.1661 527.6478 518.5661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://disk.bstu.ru/storage/1b40cd9a-d8c1-4ee6-885e-9b45dc20f795.pdf#page=343)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 494.5661 149.6143 505.9661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.researchgate.net/publication/415165087_Research_theses_Algorithm_for_Assessing_the_Efficiency_and_Effectiveness_of_Life-Cycle_Management_for_Civil_and_Industrial_Facilities_Research_theses)
+>> /Border [ 0 0 0 ] /Rect [ 185.5243 438.3661 521.3303 449.7661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.researchgate.net/publication/415165087_Research_theses_Algorithm_for_Assessing_the_Efficiency_and_Effectiveness_of_Life-Cycle_Management_for_Civil_and_Industrial_Facilities_Research_theses)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 425.7661 283.1748 437.1661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://scholar.google.com/citations?user=Lcn4pJkAAAAJ)
+>> /Border [ 0 0 0 ] /Rect [ 59.85827 207.6661 121.8863 218.4661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://orcid.org/0009-0003-0270-9355)
+>> /Border [ 0 0 0 ] /Rect [ 129.3923 207.6661 158.3903 218.4661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/vasilii-andreev-4634642a8/)
+>> /Border [ 0 0 0 ] /Rect [ 165.8963 207.6661 199.9163 218.4661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.researchgate.net/profile/Vasilii-Andreev-2)
+>> /Border [ 0 0 0 ] /Rect [ 207.4223 207.6661 265.4453 218.4661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/Annots [ 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 
+  18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R ] /Contents 30 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 28 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+26 0 obj
+<<
+/PageMode /UseNone /Pages 28 0 R /Type /Catalog
+>>
+endobj
+27 0 obj
+<<
+/Author (Vasilii Andreev) /CreationDate (D:20261206125149+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206125149+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Public curriculum vitae, December 2026) /Title (Vasilii Andreev \204 Academic / PhD CV) /Trapped /False
+>>
+endobj
+28 0 obj
+<<
+/Count 2 /Kids [ 7 0 R 25 0 R ] /Type /Pages
+>>
+endobj
+29 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1950
+>>
 stream
-0.39 0.44 0.48 rg BT /F2 8 Tf 1 0 0 1 49.0 806.0 Tm (VASILII ANDREEV  /  ACADEMIC CV) Tj ET
-0.75 0.79 0.8 RG 0.5 w 49 793 m 547 793 l S
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 763.0 Tm (RESEARCH PUBLICATIONS) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 755 m 547 755 l S
-0.39 0.44 0.48 rg BT /F1 8.8 Tf 1 0 0 1 49.0 736.0 Tm (Titles below are English renderings of Russian-language publications. Bibliographic details and final issue status should be) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.8 Tf 1 0 0 1 49.0 721.8 Tm (checked against publishers before formal PhD submissions.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 701.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 701.6 Tm (Andreev, V. K., Kornylev, E. N. Algorithm for Assessing the Effectiveness and Performance of Lifecycle) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 688.6 Tm (Management of Bridge Structures. Economics of Construction, No. 7, 2026 \(final publication details to verify\).) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 672.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 672.6 Tm (Andreev, V. K., Kornylev, E. N. Application of a Lifecycle-Management Assessment Algorithm: The Alarchin Bridge) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 659.6 Tm (Case Study. Economics of Construction, No. 8, 2026 \(final publication details to verify\).) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 643.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 643.6 Tm (Andreev, V. K. Digital Twin Technology: Economic Benefits. Questions of Student Science, 1\(113\), 2026, pp.) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 630.6 Tm (481-488.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 614.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 614.6 Tm (Andreev, V. K. Digitalisation of Capital Construction in Russia: Lifecycle Management, Standards and) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 601.6 Tm (Vulnerabilities. Questions of Student Science, 1\(113\), 2026, pp. 496-502.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 585.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 585.6 Tm (Andreev, V. K., Nikulin, A. N. Algorithm for Assessing the Effectiveness and Performance of a Facility Lifecycle) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 572.6 Tm (Management System. High Technologies and Innovations, Belgorod, 2025, pp. 343-349.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 556.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 556.6 Tm (Andreev, V. K. Algorithm for Assessing the Effectiveness of Lifecycle Management of Civil and Industrial) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 543.6 Tm (Facilities. Modern Building Materials and Technologies, Kaliningrad, 2026.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 518.6 Tm (PROFESSIONAL PRACTICE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 510.5999999999999 m 547 510.5999999999999 l S
-0.09 0.12 0.14 rg BT /F2 10.7 Tf 1 0 0 1 49.0 491.6 Tm (URBAN LLC  /  Structural Design Engineer) Tj ET
-0.39 0.44 0.48 rg BT /F1 8.5 Tf 1 0 0 1 430.0 491.6 Tm (2022 - present) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 472.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 472.6 Tm (Career progression: Technician, Category III Engineer, Category I Engineer.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 456.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 456.6 Tm (Structural analysis and design of civil and industrial structures; inspections, measurements, defect assessment) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 443.6 Tm (and verification calculations.) Tj ET
-0.17 0.45 0.62 rg BT /F2 9 Tf 1 0 0 1 52.0 427.6 Tm (-) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.5 Tf 1 0 0 1 65.0 427.6 Tm (Design and construction documentation, engineering coordination, repair and strengthening proposals.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 402.6 Tm (RESEARCH AND DESIGN SOFTWARE) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 394.5999999999999 m 547 394.5999999999999 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 375.6 Tm (SOFiSTiK, SCAD Office, LIRA-SAPR, introductory PLAXIS 2D; AutoCAD, Revit, Tekla Structures, Civil 3D.) Tj ET
-0.17 0.45 0.62 rg BT /F2 10 Tf 1 0 0 1 49.0 346.4 Tm (LANGUAGES AND ACADEMIC PROFILES) Tj ET
-0.76 0.79 0.8 RG 0.6 w 49 338.3999999999999 m 547 338.3999999999999 l S
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 319.4 Tm (Russian - native; English - B2 self-assessed; German - A2.) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 299.2 Tm (ORCID: https://orcid.org/0009-0003-0270-9355) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 279.0 Tm (Google Scholar: https://scholar.google.com/citations?user=Lcn4pJkAAAAJ) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 258.8 Tm (Portfolio: https://vaasiilii.github.io/) Tj ET
-0.09 0.12 0.14 rg BT /F1 9.7 Tf 1 0 0 1 49.0 238.6 Tm (ResearchGate: https://www.researchgate.net/profile/Vasilii-Andreev) Tj ET
-0.39 0.44 0.48 rg BT /F1 9 Tf 1 0 0 1 49.0 218.4 Tm (Academic and professional references available upon request.) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 49 35 Tm (Academic / PhD CV  |  October 2026) Tj ET
-0.50 0.54 0.56 rg BT /F1 8 Tf 1 0 0 1 516 35 Tm (2 / 2) Tj ET
-endstream
+Gau0CgJ['$&:N^lqC0C\Cn[mU_aEFKKlMtR7i#&FGSs/,4WE3X1P02Q5!:.J0GoJ$5a>W@4af>=]).Ee3rU)`29l397W<BcJ71cd%u.4>&7%U6*W7tG4PSDW5%n75s'0rlO.HU8kU6\VdQGQ+?*HK:n@ZI?)*#'ufnO9ZSu",(=uu/KrP$ieRb'+>E-c3QEdP61i-QOf\5:H3!Fm#.g5BNX3e$H]Pell4-4.q!$n!`3%)K\AK=Xa4TF(6u87S+5BEb8Np:`fa*MVGf_elHOK=UZWk>i$KB5Sab)^/=UkV(t8*EU*d+ES5>h<UJR>VdWZ-GCFbCH=OKk[6se-g)hD[R:/`+:-#sKB`/O4GL]&0FWQfB<GTcDL#I3T6l[8Alq93=k-I&Pct$F_suf6)NDVMn7E48&-gTk&Gd2/LcG1ig[QTf#1G!5nY;RmJ2OqWNN[pVC_<Q4mL.K?:eRrK;>/lTECs=c?pY%!poLX\*=-H+)*%d6LLrMXho6mahpX/6dIU&TZ../+_HG"uacl#KcZqu^Wl7EX*8BpZVY7Gu1b7s.F!_[q9Ol%g-BD@6HQDtC+m?Mon)B8UeP0-6p+==1+)\H+!$t@a=cj>rii)"K'J3BSJ4Y!65/%G/6t#a"Lqmu!!$kVbpG*-ci+p;p3<^rRLcWjr$8eB]SC3;VF5S@()+b\^:f0tZ'eeY.Phjg`.8D=&,U[Z%;<3]lYs;6X;pNpgiZ@;Z4H*oRM&ir#^*6f]FY)g8C+U&VHCpV0?Y!_?jnO-QWddefTart3b#Q)bP?`;n\P5sISJN$h1$\fQ*(WCg5m/]Y&-^8lS:$m0"GN(Ob2W(i#&+/a1sg"lWFr:#d9Og%"H?qo!sL'3MnG/CQY#:@B,G@"YUN*MifW?8"cc@8pf-N&@r\@L6Ps/,dC#KJ_f6OgdJ3R<750aG85YKU>LAha$@>W46;2Db1m#*PD2E^Bj@g8Fc+(.ebUDC[RN]>b!%]@r\;3sn77'p*M_qV?6J#5]jC"cDalB6s._6`YS4h&:Dp`r$J3R4&?lfHe5$h$bU+H)&f(`.@#ptNM*K+2o2Ap]TPb_d9h$%L/(d,21,E_kS'igIp"u9MOAPibY#HS%U$C;`M6Wr7A<6>E_)h64pTXJKKf#P1RB'n^CUu5]gOebJ6"B//FN,lEad?fo-.'+^Y&WITPOV[O9L#0<3$u-Aqmi]<NK'NT:G4bi)/RuQ;f`OEHi^knT+GZAXC7;2ZIJ1HS#e%1_h=5SB)\&Z'G@*C'.:UlA;D+2=Zs\HE$MSU71#8q=+e;]!2MAi\8R#8sU8TnZ6ISXNCh;-@DW?hgpGVdZ6\V0c&X5h$8<E:/Fo%Uq=I*R0E0W\a(-C,Ub'nN+E/Squ^/!.[?l=[(.Zfou7aJm8l0BtB5s@Gan^PS[T?7lT0%TP3DJiGN70W<RboTE5'tjF<_.YS(>O,K@Ni)+o8nrXsB0nChg.EsL"m(]82R#IA@Sk75]!HrL\Fe*]6=k`H3c-?pJOL@,H&.m(*??T8CNO)/do-O$`\^EEYo(;?+QXB]1&,AoK]D"5D]p/R><cdflu/`j1HG3@1-C\`[C2O<7A(u6N^"AZ+X=C%:dj-f\fUhr9&Nf@JPE=)+"g3_(Bi"`\`C1U?AWMbiW\*^M-^pMr!>G._u::+;J9mW&@l>rRL`'#D^:572uS5!F<JOOIA+h?.MbJ$/=DK2D%o+onc0>"F#gj>knd<%S78(4o$fj!e*Ul3a7J(7^:+abkl[]A)#-uDGGQeG<o/4H5@N(`8M*RUDbj5Ui;%5$-eiKDfO=oLNq$N`hOX`Hp#p/G:=#<;N'?ZWn&.A%'e[ff,r(G+j^s,?H45"e0eAT58Hk<=3pXs7l3?(nFBfPM#QCanT$qM].8*N>J57]3mU]O7B0C3(7@I$e7hu!qMrb?OO/,CX3nS_ocQ0u]Xo'44a_lgjkWe#;-]7~>endstream
+endobj
+30 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1991
+>>
+stream
+Gb!#\>BALX'RnB330.U*Wj[;/4?;>14XGbj-ek3N`O,k_@q=.Km'+6RO(;^mD-FEZbU,+h=OoK&hfl6O6,R&8rCp;mQP$mFdQscBbs=:F$.0%Vkj7aoigPm>omjP1r]'\0?X4JFf4P.9K=I4?*ACcn]5GrK'j.>.9\hE5cS>dPp'P%R^IRY(G[aM*Z;J-jfVYG(B+H(D:b:Z3I;`Yk`A!.'b8*Jrk]f[hZ5$0n4\V//(u/K6At?pV9>Q?+9A&Mc.tDBa5)8>TLjkNpO/5_^cdjmIV,A!tO#DAR#audI]cE-.'>q8$KME_e\MhFo7$k\cr6u12>$i79"+qFg`VV.m\jgG1%:VmW3qlqtN.M&BnSmdjpLo4=n:pp:0Yi=3R.G0I9`#V7U;T)JaJo\Ik"P1q8&<!!K%k:t69B=N[C>-0iM^nbcr5h$;B53V@jT%s"(*T7?7qp$@Sp`W`H+mC5)3mp+><MAM`?@RVC[!D@(lB+nYCVjr7GK522TjcHjYa8e"kIH99k2g3)ARl";:Jp^_:FufX;/OJMB@1$aIn-Q@L`IkSEQRLks`*2$4Gr?#!Jrg)mT*iaMq5(,&nMq5WN`k'6u6=Y`)a0$/bCo/TT+'?LaA9]]?A<.)jl^*CJ)/9na6NrX8kI*URXG"K^3-5Q-'XdH'`&>:@&Mi2,f`I81'ifZT0D:2^,lZ^WH^jjEo^>]YXmO3*^Z)k%81!D\-U)"AQbQ,b`MG59tR@SQ<D=!^6A6d8ilSS]I[q:jK*Guh]%$rsR/*ae1;&7'#V$<Rp>7g5FMUd=Q<.t\/9u4tRUWS-$MAj)Hc'20f=rXKC*[SMOUZu]qJZgJ95`pX'I*4;l,nT;FZ/h:CY2Y+I]]-&L]#dlOL_D+3B>p[B;FumNZ4qSM02Q$u-:OL[QJu&9[+MFFNDY8BX[6SeZm:mVX>h8&8X^>J.S+LZe]h6J&?mc`*>S!Aa_\jIrqAf'l5"BrJDD@aJI9^7rI\gc!GC#>8(Rquh8Z0Ug=d*WT<F0cgo2QTJ1Ok!ORHQsD]Ul-6Vs'f-BW0WY2?9pC_J-_7A"^!jQue$HE\(2A^m)bX/J>VT;YJ&M_"g/H&kQ.nQI)aig^:#?%2\.%[/LhM9ZkQWH-l#\,/lH=:p%#*uZ`!JY->GB1k]FNOE65FLB^P3M%]\A,`^S\9Nq=[SKT/<i)\t6,3$1ng$Bc1SMn!qo3L(q=No836jli(9?LR49&>6HVPWoA.kCp`JeEF38ZWXJ5qeOR"cmD0RIZX\#^hFTANf_DT>iXe/o3Kn1MUll4'I'7d0\a<miTo1!!l3Wa;di3H@.!'J&[\<K%&D<iaegcgtr<I28`drRjaa<<WkEfYmhc>c7RDE$K)YTD:r-%f*j4]s9-"8g%L2!aSLq&o%d,\iS'*/Nh3qm3>M9?tc%d?MS#c1Rg=TM0,h,i3tDXe;3ql_lWQFLQ6PJbd)HA95b66d/^)sa&WqK*O:h]KH0<f?q_cB;(AhT@j?oIP2hnV&$fK_CYq_6c7Tm&Em7SN.D$$>=R&hfl;=Wf:cXTl[DgF*^7P]4;adqE&!7"<)1$]3=B$&io\*RBlg0=>1DUe:?86Qi*Vr:Q(js`04=iFLD<T")rUW!59m:i/(&d)cI<fH*hJa<"2=hpY]MWXuIX7p#q[7<:*WFG?*_-&0f)L:[KNhT=0Ir39WV8%;-<!LKIXu<E5c.)^6uk'R4p<+V+m,RpQ/b'P8SlSNIH13d`CFFa@338%0s;H_V^Y_J`*?[_;AEb?`2f0I88<5RDIA&++HoW)2ZmfXO];FoK=[EiabgS;%]<7+[bjMdk:K6&VX^B854Z_FGM]_LeuV*m&]rB17Xc;bWVJ'lrZp1o$^a-!'Y7l:n_0iNQP<j\=Z1b2#:<(U0t:i$#kYrKds+a74u2itgS=VnW4>:l?GX4uo*'<8@C"+`\>W'?P8@6G_:8.q)L+=a"N)%<1udMGV1Ek'@8kCInnR>+Zd]d&_qBNCWm#/~>endstream
 endobj
 xref
-0 9
+0 31
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000121 00000 n 
-0000000191 00000 n 
-0000000266 00000 n 
-0000000408 00000 n 
-0000005287 00000 n 
-0000005429 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000502 00000 n 
+0000000682 00000 n 
+0000000871 00000 n 
+0000001106 00000 n 
+0000001302 00000 n 
+0000001498 00000 n 
+0000001695 00000 n 
+0000001892 00000 n 
+0000002110 00000 n 
+0000002328 00000 n 
+0000002549 00000 n 
+0000002770 00000 n 
+0000002991 00000 n 
+0000003222 00000 n 
+0000003453 00000 n 
+0000003806 00000 n 
+0000004159 00000 n 
+0000004366 00000 n 
+0000004556 00000 n 
+0000004763 00000 n 
+0000004970 00000 n 
+0000005308 00000 n 
+0000005378 00000 n 
+0000005709 00000 n 
+0000005776 00000 n 
+0000007818 00000 n 
 trailer
-<< /Root 1 0 R /Size 9 >>
+<<
+/ID 
+[<b0323f3facabca9a80372c04b8cf277e><b0323f3facabca9a80372c04b8cf277e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 27 0 R
+/Root 26 0 R
+/Size 31
+>>
 startxref
-10704
+9901
 %%EOF

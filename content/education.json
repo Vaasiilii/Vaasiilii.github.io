@@ -1,7 +1,7 @@
 [
   {
     "period": "2026–present",
-    "qualification": "Postgraduate studies — Construction Technology and Organisation",
+    "qualification": "Postgraduate Studies — Construction Technology and Management",
     "institution": "Saint Petersburg State University of Architecture and Civil Engineering",
     "details": "Research in lifecycle management and digital methods for infrastructure",
     "subjects": [
@@ -20,7 +20,7 @@
     "period": "2020–2026",
     "qualification": "Specialist Degree with Honours — Civil and Structural Engineering",
     "institution": "Saint Petersburg State University of Architecture and Civil Engineering",
-    "details": "Qualification: Engineer (Civil and Structural) · Major: Construction of Bridges and Tunnels · 6 years, full-time · 360 ECTS · ISCED level 7 (Master or equivalent) · GPA 4.93/5.00",
+    "details": "Construction of Bridges and Tunnels · GPA 4.93/5.00",
     "subjects": [
       "Steel and reinforced-concrete bridge design",
       "Bridge inspection and testing",
@@ -36,13 +36,18 @@
     "diploma_url": "/media/docs/Andreev_European_Diploma_Supplement_public_verified.pdf",
     "show_diploma": true,
     "visible": true,
-    "diploma_label": "European Diploma Supplement"
+    "diploma_label": "European Diploma Supplement",
+    "qualification_details": [
+      "Qualification: Engineer (Civil and Structural)",
+      "Six-year, full-time Specialist programme; 360 ECTS",
+      "ISCED level 7: Master or equivalent"
+    ]
   },
   {
     "period": "2024–2025",
     "qualification": "Professional Retraining — Programming for BIM Platforms",
     "institution": "Peter the Great St. Petersburg Polytechnic University",
-    "details": "Professional retraining diploma · Qualification: Programmer · Programme: Programming for BIM Platforms",
+    "details": "Qualification: Programmer",
     "subjects": [
       "Programming for BIM platforms",
       "Information modelling and workflow automation"
@@ -51,16 +56,20 @@
       "BIM workflows and information modelling",
       "Automation of tasks within information-modelling environments"
     ],
-    "diploma_url": "/media/docs/Diploma_BIM_SPbPU_public_verified_compressed.pdf",
+    "diploma_url": "/media/docs/Diploma_BIM_SPbPU_public_verified_compressed.pdf?v=20261206-light",
     "show_diploma": true,
     "visible": true,
-    "diploma_label": "Professional Retraining Diploma — Programming for BIM Platforms"
+    "diploma_label": "Professional Retraining Diploma — Programming for BIM Platforms",
+    "qualification_details": [
+      "Professional retraining diploma",
+      "Programme: Programming for BIM Platforms"
+    ]
   },
   {
     "period": "2020–2022",
     "qualification": "Professional Retraining — Professional Translation",
     "institution": "Saint Petersburg State University of Architecture and Civil Engineering",
-    "details": "Professional retraining diploma · Qualification: Translator · Programme: Translation in Professional Communication · 1,824 academic hours",
+    "details": "Qualification: Translator",
     "subjects": [
       "Professional English",
       "Technical translation in engineering and construction"
@@ -69,9 +78,14 @@
       "Technical terminology and bilingual engineering communication",
       "Translation of professional documentation"
     ],
-    "diploma_url": "/media/docs/Diploma_Translator_SPbGASU_public_verified_compressed.pdf",
+    "diploma_url": "/media/docs/Diploma_Translator_SPbGASU_public_verified_compressed.pdf?v=20261206-light",
     "show_diploma": true,
     "visible": true,
-    "diploma_label": "Professional Retraining Diploma — Professional Translation"
+    "diploma_label": "Professional Retraining Diploma — Professional Translation",
+    "qualification_details": [
+      "Professional retraining diploma",
+      "Programme: Translation in Professional Communication",
+      "1,824 academic hours"
+    ]
   }
 ]

@@ -131,7 +131,8 @@
     "calculation_note": "The intermediate-support pile utilisation is 0.973, close to the calculated pile resistance; it should not be interpreted as a large reserve.",
     "recognition": "Nominee awarded a Silver Certificate — Golden Trezzini Awards 2026, Best Project of Building or Facility by Student.",
     "recognition_url": "https://www.goldtrezzini.ru/en/nominees/alarchin-bridge-en",
-    "software_used": "PARIS — structural analysis; AutoCAD — technical drawings"
+    "software_used": "PARIS — structural analysis; AutoCAD — technical drawings",
+    "showcase_order": 1
   },
   {
     "slug": "orthotropic-deck-bridge-superstructure",
@@ -336,7 +337,8 @@
       "media/images/orto-visualization-02.webp",
       "media/images/orto-visualization-03.webp",
       "media/images/orto-visualization-04.webp"
-    ]
+    ],
+    "showcase_order": 4
   },
   {
     "slug": "excavation-plaxis-geotechnical-model",
@@ -838,7 +840,7 @@
     "methods": "Variant comparison · finite-element modelling · load combinations · pile-foundation design · prestressed-concrete cap beam · reinforced-concrete columns",
     "challenge": "Develop and compare three alternatives for intermediate pier No. 4 and three alternatives for abutment No. 9. Select feasible arrangements and verify the selected intermediate support under permanent, traffic, pedestrian and environmental actions.",
     "approach": "Compared three intermediate-pier schemes and three abutment schemes. Selected intermediate-pier Variant 1, a precast-monolithic three-column arrangement with a prestressed cap beam, based on the report's cost and constructability assessment. Selected abutment Variant 1, a backfilled trestle-type support, because it had the lowest reported construction cost; Variant 3 used only 0.98 m³ less concrete but was reported as four times more expensive. Collected permanent actions, A14 and N14 traffic loads, pedestrian loading, braking, wind, ice and vessel-impact actions. Built SOFiSTiK calculation models for the cap beam and pier columns and checked the pile foundation, cap beam and columns.",
-    "outcome": "For the selected intermediate support, the report states that the pile-foundation settlement is 0.687 cm against an allowable 8.62 cm. The cap-beam shear-resistance check and pier-column section-strength check are also reported as satisfied. The selected pier and abutment arrangements are documented in the drawing album.",
+    "outcome": "Selected the pier and abutment arrangements and developed the drawing album. The selected pile foundation has a calculated settlement of 0.687 cm against an allowable 8.62 cm; the cap-beam shear and pier-column strength checks satisfy the stated criteria.",
     "cover_image": "media/images/bridge-support-visualisation-pier.webp",
     "image_alt": "Three-dimensional visualisation of the selected intermediate bridge pier, Variant 1.",
     "gallery": [
@@ -1060,7 +1062,7 @@
     "role": "Structural design, structural analysis and preparation of working drawings.",
     "challenge": "Develop a stable timber structural system for a temporary chapel within the historic cemetery setting, coordinating the roof structure, spatial bracing, connection details and a foundation solution without deep excavation.",
     "approach": "Developed the timber post-and-beam frame, roof trusses and ridge beams, longitudinal and transverse bracing, dome framing and steel connection details. Prepared structural calculation diagrams for three truss models (F1–F3) and detailed drawing sheets covering layouts, sections, joints and truss elements.",
-    "outcome": "Produced a coordinated structural drawing package and calculation illustrations for the timber frame and roof system. The published portfolio materials are limited to structural design outputs; the explanatory note is not included.",
+    "outcome": "Prepared the structural drawing set for the timber frame and roof, including bracing, trusses, connections and shallow foundations.",
     "methods": "Timber frame design · roof trusses · structural bracing · connection detailing · shallow foundations",
     "calculations": [
       {
@@ -1110,7 +1112,7 @@
       }
     ],
     "calculation_software": "LIRA-SAPR 2021 — structural analysis and internal-force diagrams for timber trusses F1–F3.",
-    "calculation_summary": "The calculation illustrations show bending moments, axial forces and shear forces for three truss models (F1, F2 and F3). The portfolio presents the available analysis diagrams without publishing the explanatory note or unverified numerical summaries.",
+    "calculation_summary": "Bending-moment, axial-force and shear-force diagrams for timber truss models F1–F3.",
     "drawings": [
       {
         "label": "Timber post and wall-plate layout",
@@ -1186,7 +1188,10 @@
     "show_media": true,
     "gallery_carousel": true,
     "software_used": "LIRA-SAPR 2021 — structural analysis; AutoCAD (DWG) — drawings",
-    "cover_image": "media/images/timber-chapel-force-F1-M.webp"
+    "cover_image": "media/images/timber-chapel-force-F1-M.webp",
+    "project_stage": "Working documentation",
+    "year": "2026",
+    "construction_status": "Built"
   },
   {
     "slug": "fish-processing-facility-internal-gallery",
@@ -1197,7 +1202,7 @@
     "role": "Structural design of the internal pedestrian gallery, including the structural analysis and working drawings.",
     "challenge": "Fit the elevated pedestrian route into the existing industrial building while preserving the operating envelope required for a scissor lift beneath the gallery and between surrounding structures.",
     "approach": "Coordinated the gallery layout with the existing building constraints and equipment movement. Developed the steel supporting frame, bracing, staircases, platforms, guardrails and connection details. Prepared a finite-element model and structural analysis illustrations in SOFiSTiK.",
-    "outcome": "Developed a coordinated steel-gallery arrangement and a drawing package covering the structural layout, sections, stairs, platforms, bracing and connection details. The key design constraint was maintaining space for scissor-lift operation.",
+    "outcome": "Prepared the steel-gallery layout, structural calculations and working drawings for the supporting frame, stairs, platforms, bracing and connections. The layout preserves the required scissor-lift operating space.",
     "methods": "Finite-element modelling · industrial gallery design · equipment-clearance coordination · steel detailing",
     "calculations": [
       {
@@ -1286,7 +1291,10 @@
       "url": "media/images/fish-processing-gallery-sofistik-model.webp",
       "caption": "SOFiSTiK finite-element model of the internal steel pedestrian gallery"
     },
-    "cover_image": "media/images/fish-processing-gallery-sofistik-model.webp"
+    "cover_image": "media/images/fish-processing-gallery-sofistik-model.webp",
+    "project_stage": "Working documentation",
+    "year": "2025",
+    "construction_status": "Not built"
   },
   {
     "slug": "container-tipper-hangar",
@@ -1299,7 +1307,7 @@
     "methods": "Steel-frame finite-element analysis · roof-truss analysis · connection detailing · reinforced-concrete base slab",
     "challenge": "Develop a structural arrangement within a constrained industrial site while accounting for adjacent road widening and the existing sewer alignment.",
     "approach": "Developed the column layout, structural framing and roof-truss arrangement; analysed the steel frame in SCAD Office; detailed steel connections and the reinforced-concrete base slab. Prepared calculation illustrations for axial forces, bending moments, shear forces and deformations.",
-    "outcome": "Prepared a six-sheet structural drawing package and calculation illustrations for the steel frame and roof system. The available material does not include a final equipment-clearance verification or comparative site-layout assessment.",
+    "outcome": "Prepared a six-sheet structural drawing set and analysis models for the steel frame, roof trusses, connections and foundation slab.",
     "cover_image": "media/images/container-tipper-hangar-deformed-model.webp",
     "image_alt": "Finite-element deformation view of the container tipper hangar steel frame",
     "calculations": [
@@ -1393,7 +1401,10 @@
         "location": "l = 8.60 m · α = 6.82% · φ = 0.754"
       }
     ],
-    "calculation_note": "B2 is excluded pending verification: the file name refers to 50×5, the worksheet heading states 100×100×5, but the entered section properties A = 8.36 cm², W = 10.79 cm³ and i = 1.8 cm match the 50×50×5 section used for SG1. Confirm the intended profile and recalculate before using this result. Values shown above are transcribed from the submitted Mathcad 14.1 worksheets; they are not an independent structural verification."
+    "calculation_note": "B2 is excluded pending verification: the file name refers to 50×5, the worksheet heading states 100×100×5, but the entered section properties A = 8.36 cm², W = 10.79 cm³ and i = 1.8 cm match the 50×50×5 section used for SG1. Confirm the intended profile and recalculate before using this result. Values shown above are transcribed from the submitted Mathcad 14.1 worksheets; they are not an independent structural verification.",
+    "showcase_order": 5,
+    "project_stage": "Working documentation",
+    "scope_note": "Equipment-clearance verification and comparative site-layout assessment are outside the evidence presented here."
   },
   {
     "slug": "industrial-floor-assessment",
@@ -1406,7 +1417,7 @@
     "methods": "Existing-structure assessment · load collection · reinforced-concrete beam and slab checks · internal-force analysis",
     "challenge": "Assess the existing floor at level +5.500 for temporary loading from a transport trolley carrying an additional section of freeze-drying equipment.",
     "approach": "Collected permanent and trolley loads; analysed the existing beams Bm1 and Bm2 and the 150 mm reinforced-concrete slab; extracted bending moments and shear forces; compared the calculated actions with the reported section resistances.",
-    "outcome": "The technical report recommends replacing the four-roller, two-axle trolley with a six-roller, three-axle trolley because the slab bending check Mx has the lowest reported reserve (20%).",
+    "outcome": "Recommended a six-roller, three-axle trolley in place of the four-roller, two-axle trolley. Slab bending Mx governs the assessment, with a 20% reserve in the reported check.",
     "cover_image": "media/images/floor-assessment-slab-bending-mx.webp",
     "image_alt": "Bending-moment result Mx for the existing reinforced-concrete floor slab",
     "calculations": [
@@ -1509,6 +1520,8 @@
         "caption": "Existing slab strip between Bm2 and Bm4 — loading layout (Fig. 2.1.3)",
         "white_canvas": true
       }
-    ]
+    ],
+    "showcase_order": 2,
+    "project_stage": "Working documentation"
   }
 ]

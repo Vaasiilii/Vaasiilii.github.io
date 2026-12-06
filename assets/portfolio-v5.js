@@ -82,7 +82,7 @@ function setupDisclosures(){
    if(section)section.openPanel();
  };
  document.addEventListener('click',event=>{
-  const anchor=event.target.closest('a[href^="#"]');if(!anchor||anchor.hasAttribute('data-confirm-project'))return;
+  const anchor=event.target.closest('a[href^="#"]');if(!anchor)return;
   const targetId=decodeURIComponent(anchor.getAttribute('href').slice(1));
   const target=document.getElementById(targetId);if(!target)return;
   const section=target.closest('[data-collapsible]');if(section)section.openPanel();
@@ -92,16 +92,6 @@ function setupDisclosures(){
 }
 const safeId=s=>String(s||'').replace(/[^a-zA-Z0-9_-]/g,'');
 function setupProjectNavigation(){
- const dialog=document.createElement('dialog');
- dialog.className='project-navigation-dialog';
- dialog.setAttribute('aria-labelledby','project-navigation-title');
- dialog.innerHTML='<div class="project-navigation-dialog__content"><span class="project-navigation-dialog__eyebrow">RELATED PROJECT</span><h2 id="project-navigation-title">Open this project?</h2><p class="project-navigation-dialog__message"></p><div class="project-navigation-dialog__actions"><button type="button" class="project-navigation-dialog__button" data-project-navigation-cancel>Cancel</button><button type="button" class="project-navigation-dialog__button is-primary" data-project-navigation-open>Open project</button></div></div>';
- document.body.append(dialog);
- const message=$('.project-navigation-dialog__message',dialog);
- const cancel=$('[data-project-navigation-cancel]',dialog);
- const open=$('[data-project-navigation-open]',dialog);
- let pendingId='',trigger=null,closeReason='cancel';
- const close=()=>{if(typeof dialog.close==='function'&&dialog.open)dialog.close();else dialog.removeAttribute('open')};
  const scrollToProject=id=>{
   const entry=document.getElementById(id);
   if(!entry||!entry.matches('details.project-entry'))return;
@@ -109,33 +99,13 @@ function setupProjectNavigation(){
   const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   requestAnimationFrame(()=>entry.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}));
  };
- document.addEventListener('click',event=>{
-  const anchor=event.target.closest('a[data-confirm-project]');if(!anchor)return;
-  const href=anchor.getAttribute('href')||'';if(!href.startsWith('#project-'))return;
-  event.preventDefault();pendingId=href.slice(1);trigger=anchor;closeReason='cancel';
-  message.textContent='Do you want to open "'+(anchor.dataset.projectTitle||'this project')+'" in the Projects section?';
-  if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
-  cancel.focus();
- });
- cancel.addEventListener('click',close);
- open.addEventListener('click',()=>{
-  const id=pendingId;if(!id)return;
-  closeReason='navigate';close();
-  if(location.hash!=='#'+id)history.pushState(null,'','#'+id);
-  scrollToProject(id);pendingId='';
- });
- dialog.addEventListener('click',event=>{if(event.target===dialog){closeReason='cancel';close()}});
- dialog.addEventListener('close',()=>{
-  if(closeReason!=='navigate'&&trigger&&document.contains(trigger))trigger.focus();
-  trigger=null;pendingId='';closeReason='cancel';
- });
  const openFromHash=()=>{
   const id=decodeURIComponent(location.hash.replace(/^#/,''));if(id.startsWith('project-'))scrollToProject(id);
  };
  window.addEventListener('hashchange',openFromHash);
  document.addEventListener('click',event=>{
   const anchor=event.target.closest('a[href^="#project-"]');
-  if(!anchor||anchor.hasAttribute('data-confirm-project'))return;
+  if(!anchor)return;
   const id=decodeURIComponent(anchor.getAttribute('href').slice(1));
   requestAnimationFrame(()=>scrollToProject(id));
  });
@@ -169,11 +139,12 @@ function setupRotatingMedia(){
 }
 function intro(p,projects,pubs){return '<section id="home" class="intro-section"><div class="intro-grid"><div class="intro-main"><div class="intro-label">'+E('ACADEMIC & ENGINEERING PORTFOLIO')+'</div><h1>'+E(p.name||'Vasilii Andreev')+'</h1><p class="profession">'+E(p.professional_title||'Civil & Structural Engineer')+'</p><p class="intro-scope">'+E(p.intro_scope||'Structural design of buildings and bridges')+'</p><p class="research-status">'+E(p.postgraduate_label||'Postgraduate Researcher')+'</p></div>'+showcase(projects,pubs)+'</div><div class="intro-foot"><span class="intro-spacer"></span><a class="text-link" href="#research">Explore '+uiIcon('down')+'</a>'+(p.show_cv===true?link(p.resume_url,'Academic CV','text-link'):'')+'</div></section>'}
 function mergeWorks(projects,pubs){
- let pr=(projects||[]).filter(x=>x.visible!==false).map(x=>({...x,entryType:'project'}));
- let pu=(pubs||[]).filter(x=>x.visible!==false&&x.type!=='Conference abstract'&&x.show_media===true&&url(x.cover_image)).map(x=>({...x,entryType:'publication'}));
- const combined=[];
- for(let i=0;i<Math.max(pr.length,pu.length);i++){if(pr[i])combined.push(pr[i]);if(pu[i])combined.push(pu[i])}
- return combined;
+ const eligible=[
+  ...(projects||[]).filter(x=>x.visible!==false).map(x=>({...x,entryType:'project'})),
+  ...(pubs||[]).filter(x=>x.visible!==false&&x.type!=='Conference abstract').map(x=>({...x,entryType:'publication'}))
+ ].filter(x=>x.show_media===true&&url(x.cover_image));
+ const selected=eligible.filter(x=>Number.isFinite(x.showcase_order));
+ return (selected.length?selected.sort((a,b)=>a.showcase_order-b.showcase_order):eligible).slice(0,6);
 }
 function showcase(projects,pubs){
  const items=mergeWorks(projects,pubs);if(!items.length)return '';
@@ -235,7 +206,7 @@ function research(p,pubs){
  const paperCards=papers.map(renderPaper).join('');
  const abstractCards=abstracts.map(renderPaper).join('');
  const abstractSection=abstractCards?'<div class="subsection-head conference-abstract-head" id="conference-abstracts"><h3>Conference abstracts</h3></div><ol class="paper-list paper-list-abstracts">'+abstractCards+'</ol>':'';
- return '<section class="site-section" id="research">'+heading('I','Research')+'<div class="topic-list" id="research-areas">'+topics+'</div><div class="subsection-head" id="publications"><h3>Publications</h3></div><ol class="paper-list">'+paperCards+'</ol>'+abstractSection+'</section>'
+ return '<section class="site-section" id="research">'+heading('I','Research')+(p.research_question?'<div class="research-direction"><h3>Proposed PhD research</h3><p class="research-question">'+E(p.research_question)+'</p>'+(p.research_context?'<p>'+E(p.research_context)+'</p>':'')+'</div>':'')+'<div class="topic-list" id="research-areas">'+topics+'</div><div class="subsection-head" id="publications"><h3>Publications</h3></div><ol class="paper-list">'+paperCards+'</ol>'+abstractSection+'</section>'
 }
 function floorAssessmentResults(x){
  const rows=x.calculation_results||[];
@@ -373,7 +344,7 @@ function mediaOf(x){
 function projects(rows){
  const visible=(rows||[]).filter(x=>x.visible!==false);
  const group=kind=>visible.filter(x=>x.kind===kind).map((x,i)=>{
-  const facts=[['Contribution',x.role],['Context',x.challenge],['Approach',x.approach],['Outcome',x.outcome],['Recognition',x.recognition],['Methods',x.methods],['Software used',x.software_used]].filter(y=>y[1]);
+  const facts=[['Contribution',x.role],['Project stage',x.project_stage],['Construction status',x.construction_status],['Context',x.challenge],['Approach',x.approach],['Outcome',x.outcome],['Scope',x.scope_note],['Recognition',x.recognition],['Methods',x.methods],['Software used',x.software_used]].filter(y=>y[1]);
   const detail=facts.map(([k,v])=>'<div class="project-fact"><dt>'+E(k)+'</dt><dd>'+E(short(v))+'</dd></div>').join('');
   const recognitionLink=url(x.recognition_url)?'<p class="project-recognition-source"><a href="'+E(url(x.recognition_url))+'" target="_blank" rel="noopener noreferrer">Official award entry '+uiIcon('external')+'</a></p>':'';
   const externalLinks=(x.external_links||[]).filter(d=>url(d.url)).map(d=>'<p class="project-recognition-source"><a href="'+E(url(d.url))+'" target="_blank" rel="noopener noreferrer">'+E(d.label||'Project reference')+' '+uiIcon('external')+'</a></p>').join('');
@@ -390,7 +361,7 @@ function education(rows){
   const ongoing=x.in_progress===true||/present|current|ongoing/i.test(x.period||'');
   const images=ongoing?'':documentGallery(x.diploma_images,'Diploma');
   const doc=ongoing?'':images?images:x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview">'+educationPdfViewer(url(x.diploma_url),x.diploma_label||'Diploma')+'<a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open '+E(x.diploma_label||'diploma')+' '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
-  const learning='<div class="education-learning">'+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div>';
+  const learning='<div class="education-learning">'+(x.qualification_details?.length?'<h4>Qualification</h4><ul>'+x.qualification_details.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul>':'')+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div>';
   const summary='<summary><span class="education-date">'+E(x.period)+'</span><span class="edu-primary"><span class="education-title">'+E(x.qualification)+'</span><span class="education-institution">'+E(x.institution)+'</span><span class="education-description">'+E(short(x.details))+'</span></span><span class="plus" aria-hidden="true"></span></summary>';
   return '<details class="education-entry'+(doc?' has-education-document':'')+'" id="education-item-'+(i+1)+'">'+summary+'<div class="education-expanded'+(ongoing?' is-ongoing':'')+'">'+learning+(doc?'<div class="education-diploma">'+doc+'</div>':'')+'</div></details>';
  }).join('');
@@ -405,7 +376,7 @@ function software(rows,projects){
    if(project){
     const href='#project-'+safeId(project.slug);
     const views=item.slides?.length?item.slides:[item];
-    return '<a class="software-project-card" href="'+E(href)+'" data-confirm-project data-project-title="'+E(project.title)+'" aria-label="'+E('Open project: '+project.title)+'"><span class="software-project-image" data-rotating-media>'+rotatingMedia(views,caption)+'</span><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>View project '+uiIcon('right')+'</small></span></a>';
+    return '<a class="software-project-card" href="'+E(href)+'" aria-label="'+E('Open project: '+project.title)+'"><span class="software-project-image" data-rotating-media>'+rotatingMedia(views,caption)+'</span><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>View project '+uiIcon('right')+'</small></span></a>';
    }
    return '<div class="software-project-card is-image-only"><button type="button" class="software-project-image software-project-image-button" data-lightbox-src="'+E(src)+'" data-lightbox-caption="'+E(caption)+'" data-lightbox-alt="'+E(caption)+'" aria-label="'+E('Open image: '+caption)+'"><img src="'+E(src)+'" alt="'+E(caption)+'" loading="lazy"></button><span class="software-project-caption"><span class="software-project-caption-title">'+E(caption)+'</span><small>Open image</small></span></div>';
   }).join('');
@@ -415,14 +386,14 @@ function software(rows,projects){
   const source=url(d.url),project=projectBySlug.get(d.project_slug),label=short(d.label||'Technical drawing');
   if(!source)return '';
   const dest=project?'#project-'+safeId(project.slug):source;
-  const attrs=project?' data-confirm-project data-project-title="'+E(project.title)+'"':' target="_blank" rel="noopener noreferrer"';
+  const attrs=project?'':' target="_blank" rel="noopener noreferrer"';
   return '<a class="project-document-card project-drawing-preview-card software-drawing-preview-card" href="'+E(dest)+'"'+attrs+' aria-label="'+E((project?'Open project: ':'Open PDF: ')+label)+'"><span class="project-drawing-preview-frame" data-pdf-preview="'+E(source)+'"><canvas hidden aria-hidden="true"></canvas><span class="project-drawing-preview-status" aria-hidden="true">Loading drawing preview…</span></span><span class="project-drawing-preview-caption"><span class="project-document-title">'+E(label)+'</span><span class="project-document-open">'+(project?'View project '+uiIcon('right'):'PDF '+uiIcon('external'))+'</span></span></a>';
  };
  const drawingPreviews=(items,grouped)=>{
   if(!items?.length)return '';
   if(grouped){
    const groups=new Map();items.forEach(d=>{const k=d.project_slug||'other';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(d)});
-   return Array.from(groups).map(([slug,drawings])=>'<details class="software-drawing-group"><summary><span>'+E(projectBySlug.get(slug)?.title||'Technical drawings')+'</span><small>'+drawings.length+' sheets</small><span class="plus"></span></summary>'+carouselMarkup(drawings.map(drawingCard).join(''),drawings.length,'Drawing examples','drawing-carousel')+'</details>').join('');
+   return Array.from(groups).map(([slug,drawings])=>'<details class="software-drawing-group"><summary><span>'+E(projectBySlug.get(slug)?.title||'Technical drawings')+'</span><small>'+drawings.length+' '+(drawings.length===1?'sheet':'sheets')+'</small><span class="plus"></span></summary>'+carouselMarkup(drawings.map(drawingCard).join(''),drawings.length,'Drawing examples','drawing-carousel')+'</details>').join('');
   }
   return '<div class="project-document-grid project-drawing-grid software-drawing-grid">'+items.map(drawingCard).join('')+'</div>';
  };
@@ -432,7 +403,7 @@ function software(rows,projects){
   const combined=x.name==='Tekla Structures'&&drawings?'<div class="software-tekla-layout">'+gallery+drawings+'</div>':gallery+drawings;
   return '<details class="software-entry" id="software-item-'+(i+1)+'"><summary><span class="software-index">'+String(i+1).padStart(2,'0')+'</span><span class="software-summary"><span class="software-name">'+E(x.name)+'</span><span class="software-desc">'+E(short(x.description))+'</span></span><span class="software-category">'+E(x.category)+'</span><span class="plus" aria-hidden="true"></span></summary><div class="software-expanded"><p>'+E(short(x.methods||''))+'</p>'+combined+'</div></details>';
  }).join('');
- return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla Structures · SOFiSTiK · SCAD Office · LIRA-SAPR 2021 · PLAXIS 2D · PARIS','<p class="software-navigation-note">Select a project image or drawing to open its related case after confirmation. Standalone examples open directly.</p><div class="software-list">'+list+'</div>');
+ return collapsible('VI','Software & methods','software','AutoCAD · Revit · Tekla Structures · SOFiSTiK · SCAD Office · LIRA-SAPR 2021 · PLAXIS 2D · PARIS','<div class="software-list">'+list+'</div>');
 }
 function about(p){
  const groups=(p.about_sections||[]).filter(x=>x.title||x.body||x.points?.length);
@@ -458,7 +429,9 @@ function additional(rows,options={}){
   const keyFacts=(x.highlights||[]).map(t=>'<li>'+E(short(t))+'</li>').join('');
   const evidence=events?'<ol class="regatta-list">'+events+'</ol>':refs?'<ul class="additional-evidence">'+refs+'</ul>':'';
   const evidenceLabel=x.evidence_label||(isSailing?'Competition archive':'Articles & applications');
-  const certificate=settings.id==='achievements'?'<div class="achievement-certificate">'+(documentGallery(x.certificate_images,'Certificate')||(url(x.certificate_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.certificate_url))+'#toolbar=0" title="Award certificate: '+E(x.title)+'" loading="lazy"></iframe><a href="'+E(url(x.certificate_url))+'" target="_blank" rel="noopener noreferrer">Open full certificate '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder"><span class="diploma-paper" aria-hidden="true"></span><span>Certificate to be added</span></div>'))+'</div>':'';
+  const certificateImages=settings.id==='achievements'?documentGallery(x.certificate_images,'Certificate'):'';
+  const certificatePdf=settings.id==='achievements'&&url(x.certificate_url)?'<div class="education-diploma-preview">'+educationPdfViewer(url(x.certificate_url),'Award certificate: '+x.title)+'<a href="'+E(url(x.certificate_url))+'" target="_blank" rel="noopener noreferrer">Open full certificate '+uiIcon('external')+'</a></div>':'';
+  const certificate=certificateImages||certificatePdf?'<div class="achievement-certificate">'+(certificateImages||certificatePdf)+'</div>':'';
   return '<article class="additional-card '+(isSailing?'additional-sailing':'')+'" id="'+E(settings.id+'-item-'+(i+1))+'"><h3>'+E(x.title)+'</h3><p>'+E(short(x.description))+'</p>'+(keyFacts?'<ul class="additional-highlights">'+keyFacts+'</ul>':'')+(evidence?'<details class="evidence-disclosure"><summary><span>'+E(evidenceLabel)+'</span><span class="archive-count">'+(isSailing?(x.regattas||[]).length:links.length)+' entries</span><span class="plus" aria-hidden="true"></span></summary><div class="evidence-panel">'+evidence+'</div></details>':'')+certificate+'</article>';
  }).join('');
  return collapsible(settings.roman,settings.title,settings.id,settings.lead,'<div class="additional-grid">'+cards+'</div>');
@@ -537,7 +510,7 @@ function setupSectionMenus(){
   const ancestors=[];for(let node=target;node;node=node.parentElement)ancestors.unshift(node);
   ancestors.forEach(node=>{if(node.matches('[data-collapsible]'))node.openPanel?.();if(node.matches('details'))node.open=true});
  }
- document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hasAttribute('data-confirm-project'))return;reveal(a.hash.slice(1))},true);
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;reveal(a.hash.slice(1))},true);
  if(location.hash)reveal(location.hash.slice(1));
 }
 function setupAutoCollapse(){
@@ -746,7 +719,7 @@ function setupDrawingPreviews(){
    frame.style.aspectRatio=String(natural.width)+' / '+String(natural.height);
    canvas.hidden=false;status.hidden=true;frame.classList.add('is-preview-ready');
   }catch(error){
-   canvas.hidden=true;status.textContent=frame.closest('[data-confirm-project]')?'Preview unavailable — view project':'Preview unavailable — open the PDF';
+   canvas.hidden=true;status.textContent=frame.closest('a[href^="#project-"]')?'Preview unavailable — view project':'Preview unavailable — open the PDF';
    frame.classList.add('is-preview-unavailable');
    console.warn('Drawing preview unavailable:',error);
   }finally{
@@ -816,7 +789,7 @@ async function main(){
  safeInit('navigation',()=>navigation());
  safeInit('automatic project collapse',()=>setupAutoCollapse());
  safeInit('rotating media',()=>setupRotatingMedia());
- if(location.hash){requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView())}
+ if(location.hash){requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start',behavior:'instant'}))}
  }catch(err){console.error(err);$('#app').innerHTML='<section class="site-section"><h2>Content unavailable</h2><p>Check portfolio content files.</p></section>'}
 }
 main();
