@@ -170,7 +170,7 @@ function setupRotatingMedia(){
 function intro(p,projects,pubs){return '<section id="home" class="intro-section"><div class="intro-grid"><div class="intro-main"><div class="intro-label">'+E('ACADEMIC & ENGINEERING PORTFOLIO')+'</div><h1>'+E(p.name||'Vasilii Andreev')+'</h1><p class="profession">'+E(p.professional_title||'Civil & Structural Engineer')+'</p><p class="intro-scope">'+E(p.intro_scope||'Structural design of buildings and bridges')+'</p><p class="research-status">'+E(p.postgraduate_label||'Postgraduate Researcher')+'</p></div>'+showcase(projects,pubs)+'</div><div class="intro-foot"><span class="intro-spacer"></span><a class="text-link" href="#research">Explore '+uiIcon('down')+'</a>'+(p.show_cv===true?link(p.resume_url,'Academic CV','text-link'):'')+'</div></section>'}
 function mergeWorks(projects,pubs){
  let pr=(projects||[]).filter(x=>x.visible!==false).map(x=>({...x,entryType:'project'}));
- let pu=(pubs||[]).filter(x=>x.visible!==false&&x.type!=='Conference abstract').map(x=>({...x,entryType:'publication'}));
+ let pu=(pubs||[]).filter(x=>x.visible!==false&&x.type!=='Conference abstract'&&x.show_media===true&&url(x.cover_image)).map(x=>({...x,entryType:'publication'}));
  const combined=[];
  for(let i=0;i<Math.max(pr.length,pu.length);i++){if(pr[i])combined.push(pr[i]);if(pu[i])combined.push(pu[i])}
  return combined;
@@ -180,7 +180,7 @@ function showcase(projects,pubs){
  const slides=items.map((x,i)=>{
   const paper=x.entryType==='publication',type=paper?'PUBLICATION':'PROJECT';
   const views=x.show_media===true?(x.showcase_images?.length?x.showcase_images:[x.cover_image||x.gallery?.[0]?.url||x.analysis_model?.url||x.calculations?.[0]?.url].filter(Boolean)):[];
-  const photo=views.length?rotatingMedia(views,x.title,'showcase-image'):'<div class="showcase-canvas '+(paper?'canvas-publication':'canvas-project')+'" aria-hidden="true"><span class="canvas-motif"></span></div>';
+  const photo=views.length?rotatingMedia(views,(paper?'First page: ':'')+x.title,'showcase-image'):'<div class="showcase-canvas '+(paper?'canvas-publication':'canvas-project')+'" aria-hidden="true"><span class="canvas-motif"></span></div>';
   const excerpt=paper?short(x.venue):short(x.summary);
   const dest=paper?'#publication-'+(safeId(x.slug)||String((pubs||[]).filter(y=>y.visible!==false).findIndex(y=>y.title===x.title)+1)):'#project-'+safeId(x.slug);
   const external='';
@@ -389,7 +389,7 @@ function education(rows){
   const competences=(x.competencies||[]).map(s=>'<li>'+E(short(s))+'</li>').join('');
   const ongoing=x.in_progress===true||/present|current|ongoing/i.test(x.period||'');
   const images=ongoing?'':documentGallery(x.diploma_images,'Diploma');
-  const doc=ongoing?'':images?images:x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview"><iframe src="'+E(url(x.diploma_url))+'#toolbar=1&navpanes=0&view=FitH" title="'+E(x.diploma_label||'Diploma')+': '+E(x.qualification)+'" loading="lazy"></iframe><a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open '+E(x.diploma_label||'diploma')+' '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
+  const doc=ongoing?'':images?images:x.show_diploma===true&&url(x.diploma_url)?'<div class="education-diploma-preview">'+educationPdfViewer(url(x.diploma_url),x.diploma_label||'Diploma')+'<a href="'+E(url(x.diploma_url))+'" target="_blank" rel="noopener noreferrer">Open '+E(x.diploma_label||'diploma')+' '+uiIcon('external')+'</a></div>':'<div class="education-diploma-placeholder" aria-label="Diploma preview not uploaded"><span class="diploma-paper" aria-hidden="true"></span><span>Diploma to be added</span></div>';
   const learning='<div class="education-learning">'+(courses?'<h4>Selected subjects / research areas</h4><ul>'+courses+'</ul>':'')+(competences?'<h4>Competencies</h4><ul>'+competences+'</ul>':'')+'</div>';
   const summary='<summary><span class="education-date">'+E(x.period)+'</span><span class="edu-primary"><span class="education-title">'+E(x.qualification)+'</span><span class="education-institution">'+E(x.institution)+'</span><span class="education-description">'+E(short(x.details))+'</span></span><span class="plus" aria-hidden="true"></span></summary>';
   return '<details class="education-entry'+(doc?' has-education-document':'')+'" id="education-item-'+(i+1)+'">'+summary+'<div class="education-expanded'+(ongoing?' is-ongoing':'')+'">'+learning+(doc?'<div class="education-diploma">'+doc+'</div>':'')+'</div></details>';
@@ -811,6 +811,7 @@ async function main(){
  safeInit('evidence lightbox',()=>setupEvidenceLightbox());
  safeInit('evidence carousels',()=>setupEvidenceCarousels());
  safeInit('drawing previews',()=>setupDrawingPreviews());
+ safeInit('education PDF readers',()=>setupEducationPdfViewers());
  safeInit('back to top',()=>setupTopLink());
  safeInit('navigation',()=>navigation());
  safeInit('automatic project collapse',()=>setupAutoCollapse());

@@ -206,3 +206,12 @@
 - Steel Staircase is no longer a standalone Projects entry. Its two model views remain under Tekla Structures as image-only examples and open in the lightbox.
 - Revit examples include ten bridge-support drawing PDFs: intermediate-pier and abutment variants, cap-beam prestressing and formwork, cap-beam reinforcement, and pier-column reinforcement. The first page of each PDF is rendered as a preview; selecting a card opens the full PDF.
 - Bridge-support project methods distinguish Revit drawing preparation from SOFiSTiK structural analysis. The calculation-software field remains SOFiSTiK.
+
+
+## PDF и обложки публикаций
+
+Предпросмотр дипломов в Education использует `assets/education-pdf-viewer.js`: светлая панель, страницы, масштаб, подгонка по ширине, скачивание. Исходный PDF доступен по ссылке под просмотрщиком.
+
+Для обложек публикаций используйте только реальные страницы или рисунки из соответствующей работы. `cover_source` хранит исходный файл и страницу, `asset-manifest.json` — соответствие изображения источнику. Не добавляйте нарисованные схемы или условные обложки вместо материалов автора. Публикации без подтвержденного изображения остаются в Research, но пропускаются витриной Selected works.
+
+Выпадающие меню подстраиваются под содержимое; длинные названия ограничены шириной и переносятся. Для коротких меню не задавайте широкую фиксированную панель.

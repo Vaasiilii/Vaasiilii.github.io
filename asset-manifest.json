@@ -706,5 +706,40 @@
     "source": "bridge-support-sheet-11-column-reinforcement.pdf",
     "site_path": "media/docs/bridge-support-sheet-11-column-reinforcement.pdf",
     "size_mb": 0.104
+  },
+  {
+    "project": "publications",
+    "source": "Article_4_Andreev_V_Approbation of the algorithm for evaluating.pdf",
+    "source_page": 1,
+    "site_path": "media/images/publication-alarchin-assessment-page-1.webp",
+    "size_mb": 0.311
+  },
+  {
+    "project": "publications",
+    "source": "Article_3_Andreev_V_Algorithm for evaluating the effectiveness.pdf",
+    "source_page": 1,
+    "site_path": "media/images/publication-bridge-lifecycle-framework-page-1.webp",
+    "size_mb": 0.303
+  },
+  {
+    "project": "publications",
+    "source": "Article_6_Digital twin technology economic advantages.pdf",
+    "source_page": 1,
+    "site_path": "media/images/publication-digital-twin-system-page-1.webp",
+    "size_mb": 0.269
+  },
+  {
+    "project": "publications",
+    "source": "Article_1_.pdf",
+    "source_page": 1,
+    "site_path": "media/images/publication-capital-construction-lifecycle-page-1.webp",
+    "size_mb": 0.289
+  },
+  {
+    "project": "publications",
+    "source": "Article_2_.pdf",
+    "source_page": 1,
+    "site_path": "media/images/publication-facility-lifecycle-index-page-1.webp",
+    "size_mb": 0.142
   }
 ]

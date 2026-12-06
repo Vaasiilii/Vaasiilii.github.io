@@ -2,7 +2,7 @@
   {
     "title": "Testing an Algorithm for Assessing the Efficiency and Effectiveness of Bridge Life-Cycle Management: The Alarchin Bridge Case Study",
     "authors": "V. K. Andreev, E. N. Kornylev",
-    "venue": "Ekonomika Stroitelstva (Economics of Construction), 8 (2026), pp. 411–415",
+    "venue": "Ekonomika Stroitelstva (Economics of Construction), 8 (2026), pp. 615–618",
     "year": "2026",
     "type": "Journal",
     "status": "Published",
@@ -13,13 +13,18 @@
     "source_label": "Journal article page",
     "abstract": "The assessment algorithm is tested using inspection data for Alarchin Bridge in Saint Petersburg. Five groups of operational indicators are combined into a weighted index. The resulting index of 0.28 indicates low lifecycle-management performance, consistent with the inspection report's findings and the need for urgent rehabilitation.",
     "researchgate_url": "",
-    "cover_image": "/media/images/publication-alarchin-assessment.svg",
-    "show_media": true
+    "cover_image": "/media/images/publication-alarchin-assessment-page-1.webp",
+    "show_media": true,
+    "cover_source": {
+      "file": "Article_4_Andreev_V_Approbation of the algorithm for evaluating.pdf",
+      "page": 1,
+      "method": "Original PDF page raster"
+    }
   },
   {
     "title": "An Algorithm for Assessing the Efficiency and Effectiveness of a Life-Cycle Management System for Bridge Structures",
     "authors": "V. K. Andreev, E. N. Kornylev",
-    "venue": "Ekonomika Stroitelstva (Economics of Construction), 7 (2026), pp. 704–709",
+    "venue": "Ekonomika Stroitelstva (Economics of Construction), 7 (2026), pp. 704–708",
     "year": "2026",
     "type": "Journal",
     "status": "Published",
@@ -30,8 +35,13 @@
     "source_label": "Journal article page",
     "abstract": "The paper adapts a lifecycle-management assessment algorithm to bridge operation. Weighted, normalised indicators cover traffic safety, deck condition, structural condition, inspections and monitoring, and heritage requirements. The method defines thresholds and targets over a ten-year evaluation horizon to support maintenance and repair decisions.",
     "researchgate_url": "",
-    "cover_image": "/media/images/publication-bridge-lifecycle-framework.svg",
-    "show_media": true
+    "cover_image": "/media/images/publication-bridge-lifecycle-framework-page-1.webp",
+    "show_media": true,
+    "cover_source": {
+      "file": "Article_3_Andreev_V_Algorithm for evaluating the effectiveness.pdf",
+      "page": 1,
+      "method": "Original PDF page raster"
+    }
   },
   {
     "title": "An Algorithm for Assessing the Efficiency and Effectiveness of a Life-Cycle Management System for Civil and Industrial Facilities",
@@ -47,8 +57,8 @@
     "source_label": "Conference information",
     "researchgate_url": "",
     "abstract": "The paper develops an integral assessment approach for life-cycle management systems at the operation stage. It uses normalized indicators and weighted aggregation to compare the current and target state of civil and industrial facilities, with separate priorities for industrial processes and equipment reliability and for the safety, accessibility and service quality of civil facilities.",
-    "cover_image": "/media/images/publication-civil-industrial-profiles.svg",
-    "show_media": true
+    "cover_image": "",
+    "show_media": false
   },
   {
     "title": "Digital Twin Technology: Economic Advantages",
@@ -64,8 +74,13 @@
     "source_label": "Read article PDF",
     "abstract": "The paper reviews digital twins in civil infrastructure, including bridges, buildings and smart cities. It considers sensor-based monitoring, early defect detection, repair optimisation and the costs of implementation, from data collection and instrumentation to digital platforms and staff training.",
     "researchgate_url": "https://www.researchgate.net/publication/414670840_Digital_twin_technology_economic_advantages",
-    "cover_image": "/media/images/publication-digital-twin-system.svg",
-    "show_media": true
+    "cover_image": "/media/images/publication-digital-twin-system-page-1.webp",
+    "show_media": true,
+    "cover_source": {
+      "file": "Article_6_Digital twin technology economic advantages.pdf",
+      "page": 1,
+      "method": "Original PDF page raster"
+    }
   },
   {
     "title": "Digitalization of Capital Construction in Russia: Life-Cycle Management, Standards and Vulnerabilities",
@@ -81,8 +96,13 @@
     "source_label": "Read article PDF",
     "abstract": "The paper examines lifecycle management in capital construction in Russia and abroad, focusing on regulatory requirements for information modelling and data handover. Case studies include integrated building management at Lakhta Center and remote monitoring and inspection of wind turbines.",
     "researchgate_url": "https://www.researchgate.net/publication/415165081_Digitalization_of_Capital_Construction_in_Russia_Life-Cycle_Management_Standards_and_Vulnerabilities",
-    "cover_image": "/media/images/publication-capital-construction-lifecycle.svg",
-    "show_media": true
+    "cover_image": "/media/images/publication-capital-construction-lifecycle-page-1.webp",
+    "show_media": true,
+    "cover_source": {
+      "file": "Article_1_.pdf",
+      "page": 1,
+      "method": "Original PDF page raster"
+    }
   },
   {
     "title": "An Algorithm for Assessing the Efficiency and Effectiveness of a Facility Life-Cycle Management System",
@@ -98,8 +118,13 @@
     "source_label": "Proceedings PDF",
     "abstract": "The paper proposes an integral index for assessing a facility life-cycle management system at the operation stage. Nine indicators are grouped into three blocks—Product, Production and Equipment, and Planned Modernization—then normalized to a 0–1 scale and weighted. The method compares current and target states over an approximately ten-year horizon to support management decisions.",
     "researchgate_url": "https://www.researchgate.net/publication/415165551_Algorithm_for_Assessing_the_Efficiency_and_Effectiveness_of_a_Facility_Life-Cycle_Management_System",
-    "cover_image": "/media/images/publication-facility-lifecycle-index.svg",
-    "show_media": true
+    "cover_image": "/media/images/publication-facility-lifecycle-index-page-1.webp",
+    "show_media": true,
+    "cover_source": {
+      "file": "Article_2_.pdf",
+      "page": 1,
+      "method": "Original PDF page raster"
+    }
   },
   {
     "title": "An Algorithm for Assessing the Effectiveness and Performance of the Life-Cycle Management System for Civil and Industrial Facilities",
