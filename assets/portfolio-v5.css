@@ -1812,3 +1812,8 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
   opacity:0;visibility:hidden;pointer-events:none;transform:translateY(5px)
  }
 }
+
+
+/* Publication preview artwork: preserve complete article diagrams instead of cropping them. */
+.showcase-slide[data-item-type="PUBLICATION"] .showcase-image-region{background:#f1f3f0}
+.showcase-slide[data-item-type="PUBLICATION"] .showcase-image-region .showcase-image{object-fit:contain;padding:clamp(12px,2vw,30px)}
