@@ -35,7 +35,8 @@
     ],
     "diploma_url": "/media/docs/Andreev_European_Diploma_Supplement_public_verified.pdf",
     "show_diploma": true,
-    "visible": true
+    "visible": true,
+    "diploma_label": "European Diploma Supplement"
   },
   {
     "period": "2024–2025",
@@ -52,7 +53,8 @@
     ],
     "diploma_url": "/media/docs/Diploma_BIM_SPbPU_public_verified_compressed.pdf",
     "show_diploma": true,
-    "visible": true
+    "visible": true,
+    "diploma_label": "Professional Retraining Diploma — Programming for BIM Platforms"
   },
   {
     "period": "2020–2022",
@@ -69,6 +71,7 @@
     ],
     "diploma_url": "/media/docs/Diploma_Translator_SPbGASU_public_verified_compressed.pdf",
     "show_diploma": true,
-    "visible": true
+    "visible": true,
+    "diploma_label": "Professional Retraining Diploma — Professional Translation"
   }
 ]
