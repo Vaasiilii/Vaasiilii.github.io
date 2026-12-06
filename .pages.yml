@@ -373,6 +373,7 @@ content:
             options:
               media: images
           - {name: caption, label: Caption, type: string}
+      - {name: diploma_label, label: Document label shown to visitors, type: string}
       - name: diploma_url
         label: Upload diploma for expanded panel
         type: file
