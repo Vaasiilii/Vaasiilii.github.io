@@ -1857,3 +1857,5 @@ details.evidence-disclosure[open]>summary .plus::after{transform:rotate(60deg)}
  .education-entry.has-diploma .education-diploma-preview{height:auto;min-height:0}
  .education-entry.has-diploma .education-diploma-preview iframe{height:420px;min-height:420px;flex:none}
 }
+
+.education-entry.has-diploma:not([open])>:not(summary){display:none}
