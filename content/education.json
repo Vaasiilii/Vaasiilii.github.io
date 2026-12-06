@@ -33,8 +33,8 @@
       "Condition assessment and preparation of engineering documentation",
       "Design and verification of bridge rehabilitation schemes"
     ],
-    "diploma_url": "",
-    "show_diploma": false,
+    "diploma_url": "/media/docs/Andreev_European_Diploma_Supplement_public_verified.pdf",
+    "show_diploma": true,
     "visible": true
   },
   {
@@ -50,8 +50,8 @@
       "BIM workflow understanding",
       "Automation of tasks within information-modelling environments"
     ],
-    "diploma_url": "",
-    "show_diploma": false,
+    "diploma_url": "/media/docs/Diploma_BIM_SPbPU_public_verified_compressed.pdf",
+    "show_diploma": true,
     "visible": true
   },
   {
@@ -67,8 +67,8 @@
       "Technical terminology and bilingual engineering communication",
       "Translation of professional documentation"
     ],
-    "diploma_url": "",
-    "show_diploma": false,
+    "diploma_url": "/media/docs/Diploma_Translator_SPbGASU_public_verified_compressed.pdf",
+    "show_diploma": true,
     "visible": true
   }
 ]
