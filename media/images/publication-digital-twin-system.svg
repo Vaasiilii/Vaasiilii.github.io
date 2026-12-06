@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#f1f3f0"/><g font-family="Inter,Arial,sans-serif"><text x="100" y="82" fill="#3f5961" font-size="24" font-weight="650" letter-spacing="4">DIGITAL TWIN / SYSTEM LOOP</text><text x="1500" y="82" fill="#788b8b" font-size="18" text-anchor="end" letter-spacing="2">REDRAWN FROM FIG. 1</text><path d="M100 120H1500" stroke="#cbd4d0" stroke-width="2"/></g>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#658b89"/></marker></defs>
+<g font-family="Inter,Arial,sans-serif" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <rect x="110" y="320" width="330" height="170" rx="22" fill="#e4ebe7" stroke="#bdcbc5" stroke-width="2"/>
+ <rect x="560" y="320" width="360" height="170" rx="22" fill="#dfe9e5" stroke="#b7c9c1" stroke-width="2"/>
+ <rect x="1110" y="205" width="350" height="145" rx="22" fill="#e7ece8" stroke="#c4d0ca" stroke-width="2"/>
+ <rect x="1110" y="475" width="350" height="145" rx="22" fill="#e7ece8" stroke="#c4d0ca" stroke-width="2"/>
+ <rect x="440" y="625" width="190" height="105" rx="18" fill="#e7ece8" stroke="#c4d0ca" stroke-width="2"/>
+ <rect x="700" y="625" width="190" height="105" rx="18" fill="#e7ece8" stroke="#c4d0ca" stroke-width="2"/>
+ <path d="M440 405H560" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M650 490V625" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M700 678H630" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M890 405H1110" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M920 440C1010 440 1010 545 1110 545" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M1285 350V475" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+ <path d="M740 320C740 165 275 165 275 320" stroke="#658b89" stroke-width="4" marker-end="url(#arr)"/>
+</g>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+ <text x="275" y="390" fill="#304c52" font-size="30" font-weight="600">PHYSICAL ASSET</text><text x="275" y="435" fill="#6c7d7c" font-size="21">Building · bridge · equipment</text>
+ <text x="740" y="390" fill="#304c52" font-size="30" font-weight="600">VIRTUAL MODEL</text><text x="740" y="435" fill="#6c7d7c" font-size="21">Digital representation</text>
+ <text x="1285" y="265" fill="#304c52" font-size="27" font-weight="600">DIAGNOSTICS</text><text x="1285" y="305" fill="#6c7d7c" font-size="21">Planning · decisions</text>
+ <text x="1285" y="535" fill="#304c52" font-size="27" font-weight="600">SMART ALGORITHMS</text><text x="1285" y="575" fill="#6c7d7c" font-size="21">AI · analytics · prediction</text>
+ <text x="535" y="688" fill="#304c52" font-size="24" font-weight="600">SENSORS</text><text x="795" y="688" fill="#304c52" font-size="24" font-weight="600">DATA</text>
+ <text x="500" y="590" fill="#7b8d89" font-size="17">measurement</text><text x="685" y="765" fill="#7b8d89" font-size="17">data stream</text>
+ <text x="800" y="175" fill="#7b8d89" font-size="18" letter-spacing="2">FEEDBACK TO THE PHYSICAL ASSET</text>
+</g></svg>
