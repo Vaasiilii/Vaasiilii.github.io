@@ -470,6 +470,12 @@ content:
             options:
               media: images
           - {name: caption, label: Caption, type: string}
+      - name: certificate_url
+        label: Official award certificate PDF
+        type: file
+        options:
+          media: docs
+          extensions: [pdf]
       - name: links
         label: Verified sources
         type: object
