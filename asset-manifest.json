@@ -747,5 +747,13 @@
     "source": "media/images/alarchin-visual-2.webp (original visualisation)",
     "site_path": "media/images/portfolio-social-preview.jpg",
     "size_mb": 0.599
+  },
+  {
+    "project": "alarchin",
+    "source": "Trezini_Diplom_Andreev_Alarchin_eng.pdf",
+    "site_path": "media/docs/trezzini-alarchin-silver-certificate-en.pdf",
+    "size_mb": 3.408,
+    "bytes": 3407853,
+    "git_sha": "550d28c9e7476f837b8a8fac0262234c6360f2ef"
   }
 ]
