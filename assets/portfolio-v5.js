@@ -513,6 +513,88 @@ function setupSectionMenus(){
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;reveal(a.hash.slice(1))},true);
  if(location.hash)reveal(location.hash.slice(1));
 }
+function setupAutoCollapse(){
+ const selector='details.project-entry,details.case-panel,details.project-media-disclosure';
+ const elements=$$(selector),seen=new WeakSet();
+ let lastY=window.scrollY,movingDown=false,timer,holdUntil=0,adjusting=false,pressed=false;
+ const visible=el=>{
+  if(!el.open||!el.getClientRects().length)return false;
+  const box=el.getBoundingClientRect();
+  return box.top<window.innerHeight&&box.bottom>0;
+ };
+ elements.forEach(el=>{if(visible(el))seen.add(el)});
+ // Track what has actually been read without measuring every disclosure on every scroll.
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+   if(entry.isIntersecting&&entry.target.open)seen.add(entry.target);
+  }));
+  elements.forEach(el=>observer.observe(el));
+ }
+ document.addEventListener('toggle',event=>{
+  if(event.target.matches?.(selector)&&visible(event.target))seen.add(event.target);
+ },true);
+ function schedule(){
+  clearTimeout(timer);timer=setTimeout(collapseCompleted,180);
+ }
+ function collapseCompleted(){
+  clearTimeout(timer);
+  if(adjusting||pressed||!movingDown||document.querySelector('dialog[open]'))return;
+  if(performance.now()<holdUntil){timer=setTimeout(collapseCompleted,holdUntil-performance.now()+20);return}
+  const header=$('.site-header')?.getBoundingClientRect().bottom||80;
+  const candidates=elements.filter(el=>{
+   if(!el.open||!el.getClientRects().length)return false;
+   const box=el.getBoundingClientRect();
+   if(box.top<window.innerHeight&&box.bottom>header)seen.add(el);
+   // Keep a focused control safe, but allow an offscreen summary to remain focused.
+   const active=document.activeElement;
+   return seen.has(el)&&box.bottom<header-40&&
+    (!el.contains(active)||active===el.querySelector(':scope > summary'));
+  });
+  const completed=candidates.filter(el=>!candidates.some(parent=>parent!==el&&parent.contains(el)));
+  if(!completed.length)return;
+  // A following element is independent of the content being removed, even in nested panels.
+  let node=completed[completed.length-1],anchor;
+  while(node&&node!==document.body){
+   for(let next=node.nextElementSibling;next;next=next.nextElementSibling){
+    if(next.getClientRects().length){anchor=next;break}
+   }
+   if(anchor)break;node=node.parentElement;
+  }
+  if(!anchor)return;
+  const before=anchor.getBoundingClientRect().top;
+  const roots=[document.documentElement,document.body];
+  const styles=roots.map(root=>['overflow-anchor','scroll-behavior'].map(property=>({
+   property,value:root.style.getPropertyValue(property),priority:root.style.getPropertyPriority(property)
+  })));
+  adjusting=true;
+  roots.forEach(root=>{root.style.setProperty('overflow-anchor','none');root.style.setProperty('scroll-behavior','auto')});
+  completed.forEach(el=>{el.open=false;seen.delete(el)});
+  // Compensate the actual displacement, including any native scroll anchoring/clamping.
+  const displacement=anchor.getBoundingClientRect().top-before;
+  if(Math.abs(displacement)>.5)window.scrollBy({top:displacement,left:0,behavior:'instant'});
+  lastY=window.scrollY;movingDown=false;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   roots.forEach((root,i)=>styles[i].forEach(({property,value,priority})=>{
+    if(value)root.style.setProperty(property,value,priority);else root.style.removeProperty(property);
+   }));
+   lastY=window.scrollY;adjusting=false;
+  }));
+ }
+ const hold=()=>{holdUntil=performance.now()+1400;clearTimeout(timer)};
+ document.addEventListener('click',event=>{if(event.target.closest('a[href^="#"],summary'))hold()},true);
+ window.addEventListener('hashchange',hold);
+ window.addEventListener('pointerdown',()=>{pressed=true;clearTimeout(timer)},{passive:true});
+ window.addEventListener('pointerup',()=>{pressed=false;schedule()},{passive:true});
+ window.addEventListener('pointercancel',()=>{pressed=false;schedule()},{passive:true});
+ window.addEventListener('scroll',()=>{
+  const y=window.scrollY,delta=y-lastY;lastY=y;
+  if(adjusting)return;
+  if(Math.abs(delta)>.5)movingDown=delta>0;
+  schedule();
+ },{passive:true});
+ // Native scrollend handles trackpad/touch inertia; the debounce also supports older browsers.
+ window.addEventListener('scrollend',collapseCompleted,{passive:true});
+}
 function navigation(){
  const aside=document.createElement('nav');
  aside.className='side-index';
@@ -771,6 +853,7 @@ async function main(){
  safeInit('education PDF readers',()=>setupEducationPdfViewers());
  safeInit('back to top',()=>setupTopLink());
  safeInit('navigation',()=>navigation());
+ safeInit('automatic project collapse',()=>setupAutoCollapse());
  safeInit('rotating media',()=>setupRotatingMedia());
  if(location.hash){requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start',behavior:'instant'}))}
  }catch(err){console.error(err);$('#app').innerHTML='<section class="site-section"><h2>Content unavailable</h2><p>Check portfolio content files.</p></section>'}
